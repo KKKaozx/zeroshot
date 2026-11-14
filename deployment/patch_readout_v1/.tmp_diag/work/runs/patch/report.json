@@ -1,0 +1,331 @@
+{
+  "format": "patch-readout-report-v1",
+  "config": "patch.json",
+  "target": "command8",
+  "seed": 42,
+  "completed_steps": 400,
+  "planned_steps": 400,
+  "training_seconds": 228.95533680915833,
+  "total_seconds": 233.76617908477783,
+  "trainable_parameters": 23702983,
+  "results": {
+    "train": {
+      "metrics": {
+        "single": {
+          "first_position_normalized": 0.3739876801204919,
+          "first_rotation_deg": 0.003752180575402501,
+          "path_position_normalized": 0.3738440224689933,
+          "path_rotation_deg": 0.0048563152457576034,
+          "endpoint_position_normalized": 0.3723242209976732,
+          "endpoint_rotation_deg": 0.003614717610844625,
+          "gripper_accuracy": 0.53125
+        },
+        "point": {
+          "first_position_normalized": 0.2454091808138571,
+          "first_rotation_deg": 0.0015644499016152873,
+          "path_position_normalized": 0.2449657859287433,
+          "path_rotation_deg": 0.0018563028506082832,
+          "endpoint_position_normalized": 0.2453856949302701,
+          "endpoint_rotation_deg": 0.0015437683165432734,
+          "gripper_accuracy": 0.53125
+        },
+        "marginal": {
+          "first_position_normalized": 0.3433966032990947,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.34324568758557705,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.34340182215176474,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": 0.46875
+        },
+        "zero": {
+          "first_position_normalized": 0.26236575163067855,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.26233058916782553,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.26249096617505613,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": null
+        },
+        "train_mean": {
+          "first_position_normalized": 0.2612170009408152,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.26120369393838205,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.2614145929293475,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": 0.53125
+        }
+      },
+      "bootstrap95_minus_zero": {
+        "single": {
+          "first_position_normalized": [
+            0.07928364474248009,
+            0.14390344627613957
+          ],
+          "first_rotation_deg": [
+            0.003408139837370574,
+            0.004104036039111893
+          ],
+          "path_position_normalized": [
+            0.07907522532777413,
+            0.14390679384796132
+          ],
+          "path_rotation_deg": [
+            0.004727694330794104,
+            0.0049911772197328555
+          ],
+          "endpoint_position_normalized": [
+            0.07702080193955092,
+            0.14228296289397158
+          ],
+          "endpoint_rotation_deg": [
+            0.0033345625850945085,
+            0.003920964174497643
+          ]
+        },
+        "point": {
+          "first_position_normalized": [
+            -0.0455253425511501,
+            0.010672084568876332
+          ],
+          "first_rotation_deg": [
+            0.0013308139301477081,
+            0.001836606519371088
+          ],
+          "path_position_normalized": [
+            -0.04554253377120456,
+            0.010251189306039125
+          ],
+          "path_rotation_deg": [
+            0.001788189940784501,
+            0.0019226534749575655
+          ],
+          "endpoint_position_normalized": [
+            -0.04586146939759029,
+            0.01093330735753164
+          ],
+          "endpoint_rotation_deg": [
+            0.001341183110905964,
+            0.0017511279814669955
+          ]
+        }
+      },
+      "skill": {
+        "single": {
+          "first_position_normalized": {
+            "vs_zero": -0.42544397580877447,
+            "vs_marginal": -0.08908380725814191
+          },
+          "first_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "path_position_normalized": {
+            "vs_zero": -0.4250874198655774,
+            "vs_marginal": -0.08914412034903574
+          },
+          "path_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "endpoint_position_normalized": {
+            "vs_zero": -0.4184267993031383,
+            "vs_marginal": -0.08422319562744307
+          },
+          "endpoint_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          }
+        },
+        "point": {
+          "first_position_normalized": {
+            "vs_zero": 0.06462951323269706,
+            "vs_marginal": 0.2853476753813189
+          },
+          "first_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "path_position_normalized": {
+            "vs_zero": 0.06619435154004527,
+            "vs_marginal": 0.2863252335321209
+          },
+          "path_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "endpoint_position_normalized": {
+            "vs_zero": 0.06516518070712751,
+            "vs_marginal": 0.2854269281604944
+          },
+          "endpoint_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          }
+        }
+      },
+      "position_gate_passed": false
+    },
+    "validation": {
+      "metrics": {
+        "single": {
+          "first_position_normalized": 0.3869856064626336,
+          "first_rotation_deg": 0.00356400965663929,
+          "path_position_normalized": 0.38697057740413293,
+          "path_rotation_deg": 0.004901777241465169,
+          "endpoint_position_normalized": 0.3859588735997101,
+          "endpoint_rotation_deg": 0.003953184362314043,
+          "gripper_accuracy": 0.4583333333333333
+        },
+        "point": {
+          "first_position_normalized": 0.28652368839245695,
+          "first_rotation_deg": 0.0015549710820193894,
+          "path_position_normalized": 0.28615453906553334,
+          "path_rotation_deg": 0.0018444559780572193,
+          "endpoint_position_normalized": 0.286069885531967,
+          "endpoint_rotation_deg": 0.0014791679967247698,
+          "gripper_accuracy": 0.4583333333333333
+        },
+        "marginal": {
+          "first_position_normalized": 0.37824718554237985,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.37816238132589675,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.37796310651135073,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": 0.4791666666666667
+        },
+        "zero": {
+          "first_position_normalized": 0.2820352280889096,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.28180643245109527,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.2817500343552683,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": null
+        },
+        "train_mean": {
+          "first_position_normalized": 0.2828717707546747,
+          "first_rotation_deg": 0.0,
+          "path_position_normalized": 0.2826408516160705,
+          "path_rotation_deg": 0.0,
+          "endpoint_position_normalized": 0.28259114754907594,
+          "endpoint_rotation_deg": 0.0,
+          "gripper_accuracy": 0.4583333333333333
+        }
+      },
+      "bootstrap95_minus_zero": {
+        "single": {
+          "first_position_normalized": [
+            0.06977091749629921,
+            0.13899042562388483
+          ],
+          "first_rotation_deg": [
+            0.0032630792599012007,
+            0.003878997126269111
+          ],
+          "path_position_normalized": [
+            0.06939009982267032,
+            0.13936583228540844
+          ],
+          "path_rotation_deg": [
+            0.004801336131606776,
+            0.005006419055308311
+          ],
+          "endpoint_position_normalized": [
+            0.06876590697007597,
+            0.1379661269760124
+          ],
+          "endpoint_rotation_deg": [
+            0.003718383774413295,
+            0.004199464589640323
+          ]
+        },
+        "point": {
+          "first_position_normalized": [
+            -0.014657406827979556,
+            0.02263530087311723
+          ],
+          "first_rotation_deg": [
+            0.0013833637539928177,
+            0.0017375337075308266
+          ],
+          "path_position_normalized": [
+            -0.014802402021167017,
+            0.022438106237975163
+          ],
+          "path_rotation_deg": [
+            0.001794637010531626,
+            0.0018960584290839567
+          ],
+          "endpoint_position_normalized": [
+            -0.014666242429367083,
+            0.022335746922924456
+          ],
+          "endpoint_rotation_deg": [
+            0.001325382297496273,
+            0.0016340453142136809
+          ]
+        }
+      },
+      "skill": {
+        "single": {
+          "first_position_normalized": {
+            "vs_zero": -0.3721179764842679,
+            "vs_marginal": -0.0231024083040392
+          },
+          "first_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "path_position_normalized": {
+            "vs_zero": -0.3731786532987953,
+            "vs_marginal": -0.023292100201382393
+          },
+          "path_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "endpoint_position_normalized": {
+            "vs_zero": -0.36986273837695904,
+            "vs_marginal": -0.021154887740661543
+          },
+          "endpoint_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          }
+        },
+        "point": {
+          "first_position_normalized": {
+            "vs_zero": -0.015914537818418895,
+            "vs_marginal": 0.2424961788371217
+          },
+          "first_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "path_position_normalized": {
+            "vs_zero": -0.015429408678216294,
+            "vs_marginal": 0.24330247217549628
+          },
+          "path_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          },
+          "endpoint_position_normalized": {
+            "vs_zero": -0.015332211712356436,
+            "vs_marginal": 0.24312748889057
+          },
+          "endpoint_rotation_deg": {
+            "vs_zero": null,
+            "vs_marginal": null
+          }
+        }
+      },
+      "position_gate_passed": false
+    }
+  },
+  "position_gate_passed_both_roles": false,
+  "scope": "Bridge源端离线指标；不是任务成功率，也不是零样本迁移证明。checkpoint=最终端点。"
+}

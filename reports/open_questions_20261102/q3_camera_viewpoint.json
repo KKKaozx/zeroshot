@@ -1,0 +1,791 @@
+{
+  "size": 256,
+  "cameras": [
+    "agentview",
+    "frontview",
+    "birdview",
+    "sideview",
+    "robot0_robotview",
+    "robot0_eye_in_hand",
+    "shoulder_left_high",
+    "shoulder_left_low",
+    "shoulder_right_high",
+    "behind_high"
+  ],
+  "shoulder_offsets_back_left_up_m": {
+    "shoulder_left_high": [
+      0.3,
+      0.5,
+      0.95
+    ],
+    "shoulder_left_low": [
+      0.3,
+      0.5,
+      0.65
+    ],
+    "shoulder_right_high": [
+      0.3,
+      -0.5,
+      0.95
+    ],
+    "behind_high": [
+      0.45,
+      0.0,
+      1.1
+    ]
+  },
+  "scenes": 40,
+  "bridge_dev_to_train_nearest_cls_cosine": 0.84454745054245,
+  "by_camera": {
+    "agentview": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.4461905360221863,
+      "by_suite": {
+        "libero_goal": 0.4346455931663513,
+        "libero_object": 0.39671245217323303,
+        "libero_spatial": 0.49177631735801697,
+        "libero_10": 0.4616280198097229
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.0032568800381375823,
+          "contrast_ci95_m": [
+            -0.010379321976114618,
+            0.004109784433566972
+          ],
+          "contrast_fraction_positive": 0.5,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": -0.013442197015250037,
+          "exploratory_best_axis_cosine": 0.39983613587348615,
+          "exploratory_best_axis_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.4774030214714793,
+          "exploratory_label_permutation_p": 0.315,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.041818871404538924
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.0009457458853279717,
+          "contrast_ci95_m": [
+            -0.007791940782375647,
+            0.005761876448740375
+          ],
+          "contrast_fraction_positive": 0.45,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.07156402176108603,
+          "exploratory_best_axis_cosine": 0.140837009080623,
+          "exploratory_best_axis_matrix": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.26704647273942966,
+          "exploratory_label_permutation_p": 0.91,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03207326030948563
+        }
+      }
+    },
+    "frontview": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.4523305892944336,
+      "by_suite": {
+        "libero_goal": 0.44551515579223633,
+        "libero_object": 0.43190255761146545,
+        "libero_spatial": 0.4573841094970703,
+        "libero_10": 0.4745205342769623
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.0030519893047449235,
+          "contrast_ci95_m": [
+            -0.007395715594864973,
+            0.0012113598119802634
+          ],
+          "contrast_fraction_positive": 0.41,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": -0.06582170795124347,
+          "exploratory_best_axis_cosine": 0.4241475668725152,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.5074625090871084,
+          "exploratory_label_permutation_p": 0.22,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.031776703325555315
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.0007830907541334836,
+          "contrast_ci95_m": [
+            -0.005147584815333433,
+            0.0036613967165152242
+          ],
+          "contrast_fraction_positive": 0.45,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.09091581161690873,
+          "exploratory_best_axis_cosine": 0.17521893367174843,
+          "exploratory_best_axis_matrix": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.26773034492949643,
+          "exploratory_label_permutation_p": 0.68,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.02129757214122486
+        }
+      }
+    },
+    "birdview": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.29964202642440796,
+      "by_suite": {
+        "libero_goal": 0.3160276710987091,
+        "libero_object": 0.23706069588661194,
+        "libero_spatial": 0.3180316388607025,
+        "libero_10": 0.32744818925857544
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.001609949036774794,
+          "contrast_ci95_m": [
+            -0.007933732463239826,
+            0.005252488384386714
+          ],
+          "contrast_fraction_positive": 0.41,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": -0.03684919009204117,
+          "exploratory_best_axis_cosine": 0.41408185097457056,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.5108674161465581,
+          "exploratory_label_permutation_p": 0.24,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.049718008544958024
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": 1.8949936261392076e-06,
+          "contrast_ci95_m": [
+            -0.005267643001202668,
+            0.005113803437564421
+          ],
+          "contrast_fraction_positive": 0.6,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.09601887781852154,
+          "exploratory_best_axis_cosine": 0.11041770275320094,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.2698677146059089,
+          "exploratory_label_permutation_p": 1.0,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03151770688740169
+        }
+      }
+    },
+    "sideview": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.37220704555511475,
+      "by_suite": {
+        "libero_goal": 0.37213024497032166,
+        "libero_object": 0.2998659610748291,
+        "libero_spatial": 0.39094528555870056,
+        "libero_10": 0.42588672041893005
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.00791270450101371,
+          "contrast_ci95_m": [
+            -0.01135809181001125,
+            -0.004388035472616859
+          ],
+          "contrast_fraction_positive": 0.34,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": -0.22357447762443347,
+          "exploratory_best_axis_cosine": 0.2738828127704707,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.4765963739730878,
+          "exploratory_label_permutation_p": 0.97,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03906332493750224
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.0008208146619485254,
+          "contrast_ci95_m": [
+            -0.007379206872547561,
+            0.006212213186148558
+          ],
+          "contrast_fraction_positive": 0.4666666666666667,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.08984498581070907,
+          "exploratory_best_axis_cosine": 0.10106453802490543,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.25269159158021964,
+          "exploratory_label_permutation_p": 1.0,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.0346790074087492
+        }
+      }
+    },
+    "robot0_robotview": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.41960057616233826,
+      "by_suite": {
+        "libero_goal": 0.47836002707481384,
+        "libero_object": 0.3061332106590271,
+        "libero_spatial": 0.531277060508728,
+        "libero_10": 0.3626319468021393
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.005873143410151593,
+          "contrast_ci95_m": [
+            -0.013869088696076864,
+            0.002266554195792585
+          ],
+          "contrast_fraction_positive": 0.46,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": 0.07386665876343748,
+          "exploratory_best_axis_cosine": 0.447559164584035,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.47226211855705896,
+          "exploratory_label_permutation_p": 0.11,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.055016354107827944
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": 0.0011333038499899755,
+          "contrast_ci95_m": [
+            -0.005507166414207678,
+            0.008054137057286762
+          ],
+          "contrast_fraction_positive": 0.5166666666666667,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": 0.035999076111549046,
+          "exploratory_best_axis_cosine": 0.16613871400339114,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.2937823353279649,
+          "exploratory_label_permutation_p": 0.85,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.042461327916744875
+        }
+      }
+    },
+    "robot0_eye_in_hand": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.3296991288661957,
+      "by_suite": {
+        "libero_goal": 0.34969305992126465,
+        "libero_object": 0.2817240357398987,
+        "libero_spatial": 0.3430972397327423,
+        "libero_10": 0.3442821204662323
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": 0.0029873024828036866,
+          "contrast_ci95_m": [
+            -0.000758463473285328,
+            0.006698220908128579
+          ],
+          "contrast_fraction_positive": 0.6,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": 0.025260214879052553,
+          "exploratory_best_axis_cosine": 0.18325322435467686,
+          "exploratory_best_axis_matrix": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.457295452381679,
+          "exploratory_label_permutation_p": 1.0,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.04071475721921545
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": 0.0013937981479465423,
+          "contrast_ci95_m": [
+            -0.005012803121101298,
+            0.007946976880538009
+          ],
+          "contrast_fraction_positive": 0.5166666666666667,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": 0.05064762172755944,
+          "exploratory_best_axis_cosine": 0.10235479925975559,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.26859161506552554,
+          "exploratory_label_permutation_p": 1.0,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03409467115446896
+        }
+      }
+    },
+    "shoulder_left_high": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.4642251133918762,
+      "by_suite": {
+        "libero_goal": 0.5212745070457458,
+        "libero_object": 0.42018985748291016,
+        "libero_spatial": 0.46160048246383667,
+        "libero_10": 0.4538355767726898
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.005316009017584873,
+          "contrast_ci95_m": [
+            -0.007577126943620127,
+            -0.0028916556733516252
+          ],
+          "contrast_fraction_positive": 0.33,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": -0.16286019441923044,
+          "exploratory_best_axis_cosine": 0.31306098701201795,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.47052241847752413,
+          "exploratory_label_permutation_p": 0.68,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.027509423345841177
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.000878095015702141,
+          "contrast_ci95_m": [
+            -0.005925001495403603,
+            0.0041979508137273405
+          ],
+          "contrast_fraction_positive": 0.5,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.024319917441068283,
+          "exploratory_best_axis_cosine": 0.19053958478041044,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.28131510719136643,
+          "exploratory_label_permutation_p": 0.58,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.02799260579844898
+        }
+      }
+    },
+    "shoulder_left_low": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.43517571687698364,
+      "by_suite": {
+        "libero_goal": 0.45216888189315796,
+        "libero_object": 0.4187629222869873,
+        "libero_spatial": 0.44136038422584534,
+        "libero_10": 0.42841067910194397
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": 0.004949654096431269,
+          "contrast_ci95_m": [
+            0.002260963434753782,
+            0.007502409149255083
+          ],
+          "contrast_fraction_positive": 0.61,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": 0.10752523773144343,
+          "exploratory_best_axis_cosine": 0.24962775459681769,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.4971891401602641,
+          "exploratory_label_permutation_p": 0.965,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.028307506931773318
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.000533397677446155,
+          "contrast_ci95_m": [
+            -0.007302581422544346,
+            0.006425294649845888
+          ],
+          "contrast_fraction_positive": 0.5333333333333333,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": 0.004479623624950664,
+          "exploratory_best_axis_cosine": 0.21307307814824838,
+          "exploratory_best_axis_matrix": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.28637434794297245,
+          "exploratory_label_permutation_p": 0.395,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03065475429992294
+        }
+      }
+    },
+    "shoulder_right_high": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.44375625252723694,
+      "by_suite": {
+        "libero_goal": 0.4279555380344391,
+        "libero_object": 0.40770167112350464,
+        "libero_spatial": 0.48882460594177246,
+        "libero_10": 0.45054325461387634
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": 0.010970400352857266,
+          "contrast_ci95_m": [
+            0.006144498096208096,
+            0.015652937723838783
+          ],
+          "contrast_fraction_positive": 0.63,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": 0.31670525807428507,
+          "exploratory_best_axis_cosine": 0.4533018065540299,
+          "exploratory_best_axis_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.532456715921595,
+          "exploratory_label_permutation_p": 0.185,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.05597539070640714
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.0008567000245868202,
+          "contrast_ci95_m": [
+            -0.005123738774500108,
+            0.0037634255180010634
+          ],
+          "contrast_fraction_positive": 0.5166666666666667,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.09152148090912611,
+          "exploratory_best_axis_cosine": 0.15361348063935362,
+          "exploratory_best_axis_matrix": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.27952964249882406,
+          "exploratory_label_permutation_p": 0.895,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.02777657487075376
+        }
+      }
+    },
+    "behind_high": {
+      "libero_to_bridge_train_nearest_cls_cosine": 0.4133208394050598,
+      "by_suite": {
+        "libero_goal": 0.45572662353515625,
+        "libero_object": 0.3403966724872589,
+        "libero_spatial": 0.43816184997558594,
+        "libero_10": 0.4189983010292053
+      },
+      "direction_B3": {
+        "libero_goal": {
+          "pairs": 100,
+          "contrast_mean_m": -0.004512259106896662,
+          "contrast_ci95_m": [
+            -0.008903487132265098,
+            9.892155053628434e-06
+          ],
+          "contrast_fraction_positive": 0.35,
+          "cosine_pairs": 100,
+          "cosine_mean_assumed_axes": 0.019802763379088952,
+          "exploratory_best_axis_cosine": 0.29931307748011704,
+          "exploratory_best_axis_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.5126378160518369,
+          "exploratory_label_permutation_p": 0.735,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.03200072938659511
+        },
+        "libero_object": {
+          "pairs": 60,
+          "contrast_mean_m": -0.00047747954647694296,
+          "contrast_ci95_m": [
+            -0.005679360230996901,
+            0.005320936842269826
+          ],
+          "contrast_fraction_positive": 0.55,
+          "cosine_pairs": 60,
+          "cosine_mean_assumed_axes": -0.06102146735507268,
+          "exploratory_best_axis_cosine": 0.1914455351764111,
+          "exploratory_best_axis_matrix": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "exploratory_label_permutation_best_cosine_p95": 0.27461409144173454,
+          "exploratory_label_permutation_p": 0.545,
+          "mean_endpoint_offset_from_instruction_mean_m": 0.026526823492978146
+        }
+      }
+    }
+  }
+}

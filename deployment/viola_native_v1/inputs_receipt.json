@@ -1,0 +1,1945 @@
+{
+  "format": "viola-native-supervised-inputs-v1",
+  "package": "viola_native_v1",
+  "tasks": {
+    "sort": "put the butter and the cream cheese in the bin",
+    "stack": "move the butter and the cream cheese to the target region"
+  },
+  "source_supervised_only": true,
+  "libero_data_used": false,
+  "zero_shot_target": "LIBERO-90 living-room pick-and-place (local, later)",
+  "formal_matrix_admitted": false,
+  "sources": {
+    "sort": {
+      "path": "E:\\dataset\\VIOLA-dataset\\sort\\augmented_demo.hdf5",
+      "sha256": "c3abbd4ae161a027ec73d237318ed3d882df628f88d7dbd5bd872d66c4a945aa"
+    },
+    "stack": {
+      "path": "E:\\dataset\\VIOLA-dataset\\stack\\augmented_demo.hdf5",
+      "sha256": "d5ee29dbea81ce0b4af696a2a1b428e398d14281c17f8170a811e8130170ec06"
+    }
+  },
+  "train_demos": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "development_demos": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "frame_stride": 2,
+  "image_orientation": "VIOLA stored upright; flipped once here so prepare_pixels flip yields upright, same as LIBERO raw OpenGL",
+  "observation_action_alignment": "Same lag pattern as LIBERO demos (eef-step vs action correlation); same causal_chunks: target starts action[i+1]",
+  "train_frames": 17669,
+  "development_frames": 4428,
+  "frames_per_task": {
+    "sort": 8984,
+    "stack": 13113
+  },
+  "training_updates": 8192,
+  "inputs_sha256": "12dae03dee370f75e51172f73938b081c3627953440cbfca8efd7dc52f35fa68",
+  "inputs_bytes": 341784655,
+  "plan_sha256": "f4500ebacb3c824ce81ce2be5e5f143e605b3c8963d8aedd6fb858c3268dcde4",
+  "normalizer_sha256": "6326fc915ecc7ad84bd3c8c6991c6e337cafde9f2ec9abb20bd4de40db28b810",
+  "text_parameter_names": [
+    "text_model.embeddings.position_embedding.weight",
+    "text_model.embeddings.token_embedding.weight",
+    "text_model.encoder.layers.0.layer_norm1.bias",
+    "text_model.encoder.layers.0.layer_norm1.weight",
+    "text_model.encoder.layers.0.layer_norm2.bias",
+    "text_model.encoder.layers.0.layer_norm2.weight",
+    "text_model.encoder.layers.0.mlp.fc1.bias",
+    "text_model.encoder.layers.0.mlp.fc1.weight",
+    "text_model.encoder.layers.0.mlp.fc2.bias",
+    "text_model.encoder.layers.0.mlp.fc2.weight",
+    "text_model.encoder.layers.0.self_attn.k_proj.bias",
+    "text_model.encoder.layers.0.self_attn.k_proj.weight",
+    "text_model.encoder.layers.0.self_attn.out_proj.bias",
+    "text_model.encoder.layers.0.self_attn.out_proj.weight",
+    "text_model.encoder.layers.0.self_attn.q_proj.bias",
+    "text_model.encoder.layers.0.self_attn.q_proj.weight",
+    "text_model.encoder.layers.0.self_attn.v_proj.bias",
+    "text_model.encoder.layers.0.self_attn.v_proj.weight",
+    "text_model.encoder.layers.1.layer_norm1.bias",
+    "text_model.encoder.layers.1.layer_norm1.weight",
+    "text_model.encoder.layers.1.layer_norm2.bias",
+    "text_model.encoder.layers.1.layer_norm2.weight",
+    "text_model.encoder.layers.1.mlp.fc1.bias",
+    "text_model.encoder.layers.1.mlp.fc1.weight",
+    "text_model.encoder.layers.1.mlp.fc2.bias",
+    "text_model.encoder.layers.1.mlp.fc2.weight",
+    "text_model.encoder.layers.1.self_attn.k_proj.bias",
+    "text_model.encoder.layers.1.self_attn.k_proj.weight",
+    "text_model.encoder.layers.1.self_attn.out_proj.bias",
+    "text_model.encoder.layers.1.self_attn.out_proj.weight",
+    "text_model.encoder.layers.1.self_attn.q_proj.bias",
+    "text_model.encoder.layers.1.self_attn.q_proj.weight",
+    "text_model.encoder.layers.1.self_attn.v_proj.bias",
+    "text_model.encoder.layers.1.self_attn.v_proj.weight",
+    "text_model.encoder.layers.10.layer_norm1.bias",
+    "text_model.encoder.layers.10.layer_norm1.weight",
+    "text_model.encoder.layers.10.layer_norm2.bias",
+    "text_model.encoder.layers.10.layer_norm2.weight",
+    "text_model.encoder.layers.10.mlp.fc1.bias",
+    "text_model.encoder.layers.10.mlp.fc1.weight",
+    "text_model.encoder.layers.10.mlp.fc2.bias",
+    "text_model.encoder.layers.10.mlp.fc2.weight",
+    "text_model.encoder.layers.10.self_attn.k_proj.bias",
+    "text_model.encoder.layers.10.self_attn.k_proj.weight",
+    "text_model.encoder.layers.10.self_attn.out_proj.bias",
+    "text_model.encoder.layers.10.self_attn.out_proj.weight",
+    "text_model.encoder.layers.10.self_attn.q_proj.bias",
+    "text_model.encoder.layers.10.self_attn.q_proj.weight",
+    "text_model.encoder.layers.10.self_attn.v_proj.bias",
+    "text_model.encoder.layers.10.self_attn.v_proj.weight",
+    "text_model.encoder.layers.11.layer_norm1.bias",
+    "text_model.encoder.layers.11.layer_norm1.weight",
+    "text_model.encoder.layers.11.layer_norm2.bias",
+    "text_model.encoder.layers.11.layer_norm2.weight",
+    "text_model.encoder.layers.11.mlp.fc1.bias",
+    "text_model.encoder.layers.11.mlp.fc1.weight",
+    "text_model.encoder.layers.11.mlp.fc2.bias",
+    "text_model.encoder.layers.11.mlp.fc2.weight",
+    "text_model.encoder.layers.11.self_attn.k_proj.bias",
+    "text_model.encoder.layers.11.self_attn.k_proj.weight",
+    "text_model.encoder.layers.11.self_attn.out_proj.bias",
+    "text_model.encoder.layers.11.self_attn.out_proj.weight",
+    "text_model.encoder.layers.11.self_attn.q_proj.bias",
+    "text_model.encoder.layers.11.self_attn.q_proj.weight",
+    "text_model.encoder.layers.11.self_attn.v_proj.bias",
+    "text_model.encoder.layers.11.self_attn.v_proj.weight",
+    "text_model.encoder.layers.2.layer_norm1.bias",
+    "text_model.encoder.layers.2.layer_norm1.weight",
+    "text_model.encoder.layers.2.layer_norm2.bias",
+    "text_model.encoder.layers.2.layer_norm2.weight",
+    "text_model.encoder.layers.2.mlp.fc1.bias",
+    "text_model.encoder.layers.2.mlp.fc1.weight",
+    "text_model.encoder.layers.2.mlp.fc2.bias",
+    "text_model.encoder.layers.2.mlp.fc2.weight",
+    "text_model.encoder.layers.2.self_attn.k_proj.bias",
+    "text_model.encoder.layers.2.self_attn.k_proj.weight",
+    "text_model.encoder.layers.2.self_attn.out_proj.bias",
+    "text_model.encoder.layers.2.self_attn.out_proj.weight",
+    "text_model.encoder.layers.2.self_attn.q_proj.bias",
+    "text_model.encoder.layers.2.self_attn.q_proj.weight",
+    "text_model.encoder.layers.2.self_attn.v_proj.bias",
+    "text_model.encoder.layers.2.self_attn.v_proj.weight",
+    "text_model.encoder.layers.3.layer_norm1.bias",
+    "text_model.encoder.layers.3.layer_norm1.weight",
+    "text_model.encoder.layers.3.layer_norm2.bias",
+    "text_model.encoder.layers.3.layer_norm2.weight",
+    "text_model.encoder.layers.3.mlp.fc1.bias",
+    "text_model.encoder.layers.3.mlp.fc1.weight",
+    "text_model.encoder.layers.3.mlp.fc2.bias",
+    "text_model.encoder.layers.3.mlp.fc2.weight",
+    "text_model.encoder.layers.3.self_attn.k_proj.bias",
+    "text_model.encoder.layers.3.self_attn.k_proj.weight",
+    "text_model.encoder.layers.3.self_attn.out_proj.bias",
+    "text_model.encoder.layers.3.self_attn.out_proj.weight",
+    "text_model.encoder.layers.3.self_attn.q_proj.bias",
+    "text_model.encoder.layers.3.self_attn.q_proj.weight",
+    "text_model.encoder.layers.3.self_attn.v_proj.bias",
+    "text_model.encoder.layers.3.self_attn.v_proj.weight",
+    "text_model.encoder.layers.4.layer_norm1.bias",
+    "text_model.encoder.layers.4.layer_norm1.weight",
+    "text_model.encoder.layers.4.layer_norm2.bias",
+    "text_model.encoder.layers.4.layer_norm2.weight",
+    "text_model.encoder.layers.4.mlp.fc1.bias",
+    "text_model.encoder.layers.4.mlp.fc1.weight",
+    "text_model.encoder.layers.4.mlp.fc2.bias",
+    "text_model.encoder.layers.4.mlp.fc2.weight",
+    "text_model.encoder.layers.4.self_attn.k_proj.bias",
+    "text_model.encoder.layers.4.self_attn.k_proj.weight",
+    "text_model.encoder.layers.4.self_attn.out_proj.bias",
+    "text_model.encoder.layers.4.self_attn.out_proj.weight",
+    "text_model.encoder.layers.4.self_attn.q_proj.bias",
+    "text_model.encoder.layers.4.self_attn.q_proj.weight",
+    "text_model.encoder.layers.4.self_attn.v_proj.bias",
+    "text_model.encoder.layers.4.self_attn.v_proj.weight",
+    "text_model.encoder.layers.5.layer_norm1.bias",
+    "text_model.encoder.layers.5.layer_norm1.weight",
+    "text_model.encoder.layers.5.layer_norm2.bias",
+    "text_model.encoder.layers.5.layer_norm2.weight",
+    "text_model.encoder.layers.5.mlp.fc1.bias",
+    "text_model.encoder.layers.5.mlp.fc1.weight",
+    "text_model.encoder.layers.5.mlp.fc2.bias",
+    "text_model.encoder.layers.5.mlp.fc2.weight",
+    "text_model.encoder.layers.5.self_attn.k_proj.bias",
+    "text_model.encoder.layers.5.self_attn.k_proj.weight",
+    "text_model.encoder.layers.5.self_attn.out_proj.bias",
+    "text_model.encoder.layers.5.self_attn.out_proj.weight",
+    "text_model.encoder.layers.5.self_attn.q_proj.bias",
+    "text_model.encoder.layers.5.self_attn.q_proj.weight",
+    "text_model.encoder.layers.5.self_attn.v_proj.bias",
+    "text_model.encoder.layers.5.self_attn.v_proj.weight",
+    "text_model.encoder.layers.6.layer_norm1.bias",
+    "text_model.encoder.layers.6.layer_norm1.weight",
+    "text_model.encoder.layers.6.layer_norm2.bias",
+    "text_model.encoder.layers.6.layer_norm2.weight",
+    "text_model.encoder.layers.6.mlp.fc1.bias",
+    "text_model.encoder.layers.6.mlp.fc1.weight",
+    "text_model.encoder.layers.6.mlp.fc2.bias",
+    "text_model.encoder.layers.6.mlp.fc2.weight",
+    "text_model.encoder.layers.6.self_attn.k_proj.bias",
+    "text_model.encoder.layers.6.self_attn.k_proj.weight",
+    "text_model.encoder.layers.6.self_attn.out_proj.bias",
+    "text_model.encoder.layers.6.self_attn.out_proj.weight",
+    "text_model.encoder.layers.6.self_attn.q_proj.bias",
+    "text_model.encoder.layers.6.self_attn.q_proj.weight",
+    "text_model.encoder.layers.6.self_attn.v_proj.bias",
+    "text_model.encoder.layers.6.self_attn.v_proj.weight",
+    "text_model.encoder.layers.7.layer_norm1.bias",
+    "text_model.encoder.layers.7.layer_norm1.weight",
+    "text_model.encoder.layers.7.layer_norm2.bias",
+    "text_model.encoder.layers.7.layer_norm2.weight",
+    "text_model.encoder.layers.7.mlp.fc1.bias",
+    "text_model.encoder.layers.7.mlp.fc1.weight",
+    "text_model.encoder.layers.7.mlp.fc2.bias",
+    "text_model.encoder.layers.7.mlp.fc2.weight",
+    "text_model.encoder.layers.7.self_attn.k_proj.bias",
+    "text_model.encoder.layers.7.self_attn.k_proj.weight",
+    "text_model.encoder.layers.7.self_attn.out_proj.bias",
+    "text_model.encoder.layers.7.self_attn.out_proj.weight",
+    "text_model.encoder.layers.7.self_attn.q_proj.bias",
+    "text_model.encoder.layers.7.self_attn.q_proj.weight",
+    "text_model.encoder.layers.7.self_attn.v_proj.bias",
+    "text_model.encoder.layers.7.self_attn.v_proj.weight",
+    "text_model.encoder.layers.8.layer_norm1.bias",
+    "text_model.encoder.layers.8.layer_norm1.weight",
+    "text_model.encoder.layers.8.layer_norm2.bias",
+    "text_model.encoder.layers.8.layer_norm2.weight",
+    "text_model.encoder.layers.8.mlp.fc1.bias",
+    "text_model.encoder.layers.8.mlp.fc1.weight",
+    "text_model.encoder.layers.8.mlp.fc2.bias",
+    "text_model.encoder.layers.8.mlp.fc2.weight",
+    "text_model.encoder.layers.8.self_attn.k_proj.bias",
+    "text_model.encoder.layers.8.self_attn.k_proj.weight",
+    "text_model.encoder.layers.8.self_attn.out_proj.bias",
+    "text_model.encoder.layers.8.self_attn.out_proj.weight",
+    "text_model.encoder.layers.8.self_attn.q_proj.bias",
+    "text_model.encoder.layers.8.self_attn.q_proj.weight",
+    "text_model.encoder.layers.8.self_attn.v_proj.bias",
+    "text_model.encoder.layers.8.self_attn.v_proj.weight",
+    "text_model.encoder.layers.9.layer_norm1.bias",
+    "text_model.encoder.layers.9.layer_norm1.weight",
+    "text_model.encoder.layers.9.layer_norm2.bias",
+    "text_model.encoder.layers.9.layer_norm2.weight",
+    "text_model.encoder.layers.9.mlp.fc1.bias",
+    "text_model.encoder.layers.9.mlp.fc1.weight",
+    "text_model.encoder.layers.9.mlp.fc2.bias",
+    "text_model.encoder.layers.9.mlp.fc2.weight",
+    "text_model.encoder.layers.9.self_attn.k_proj.bias",
+    "text_model.encoder.layers.9.self_attn.k_proj.weight",
+    "text_model.encoder.layers.9.self_attn.out_proj.bias",
+    "text_model.encoder.layers.9.self_attn.out_proj.weight",
+    "text_model.encoder.layers.9.self_attn.q_proj.bias",
+    "text_model.encoder.layers.9.self_attn.q_proj.weight",
+    "text_model.encoder.layers.9.self_attn.v_proj.bias",
+    "text_model.encoder.layers.9.self_attn.v_proj.weight",
+    "text_model.final_layer_norm.bias",
+    "text_model.final_layer_norm.weight"
+  ],
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "row_bindings": [
+    {
+      "task": "sort",
+      "demo": 0,
+      "role": "train",
+      "observations": 166,
+      "samples": 83,
+      "raw_actions_sha256": "864a576d21d33e098b81e63baf5137381c8374355eab439d10e8771984b25514"
+    },
+    {
+      "task": "sort",
+      "demo": 1,
+      "role": "train",
+      "observations": 154,
+      "samples": 77,
+      "raw_actions_sha256": "e60f17bb44e8c4243fd4f54998539612b28e618637655509140afcd8c9cb09a9"
+    },
+    {
+      "task": "sort",
+      "demo": 2,
+      "role": "train",
+      "observations": 152,
+      "samples": 76,
+      "raw_actions_sha256": "a785d9b37224922b54577e6b926864352a2a9d739a62c3670529d5529c4c319d"
+    },
+    {
+      "task": "sort",
+      "demo": 3,
+      "role": "train",
+      "observations": 176,
+      "samples": 88,
+      "raw_actions_sha256": "f584b07c84c6942c546ab03e54e679ff9b80ce0605421e16fef6aed775abc91b"
+    },
+    {
+      "task": "sort",
+      "demo": 4,
+      "role": "train",
+      "observations": 190,
+      "samples": 95,
+      "raw_actions_sha256": "e340e63843874e2c5eab20974e72c8864bd5b005dd682d285334376b528784f5"
+    },
+    {
+      "task": "sort",
+      "demo": 5,
+      "role": "train",
+      "observations": 148,
+      "samples": 74,
+      "raw_actions_sha256": "ae8e8578f8c7a31568e63050343f9db13787d9da9c77cf981fc64465476061a4"
+    },
+    {
+      "task": "sort",
+      "demo": 6,
+      "role": "train",
+      "observations": 157,
+      "samples": 79,
+      "raw_actions_sha256": "e327272235ed9381807180e97ead0ef9222a16bc39072ce13e40d557c3503b8c"
+    },
+    {
+      "task": "sort",
+      "demo": 7,
+      "role": "train",
+      "observations": 240,
+      "samples": 120,
+      "raw_actions_sha256": "95a1bd85d4b297a9e01a0088caacb202253020c26063b0aaf9c4cf0191ee525d"
+    },
+    {
+      "task": "sort",
+      "demo": 8,
+      "role": "train",
+      "observations": 168,
+      "samples": 84,
+      "raw_actions_sha256": "6182d0bb74183af6e0630915e0713ef4d72ca830c6385ea9488eca750ede62de"
+    },
+    {
+      "task": "sort",
+      "demo": 9,
+      "role": "train",
+      "observations": 160,
+      "samples": 80,
+      "raw_actions_sha256": "b65fbec872b7dac947f154fe494901a22d1625b3dc2d60fc7b24e440a126a254"
+    },
+    {
+      "task": "sort",
+      "demo": 10,
+      "role": "train",
+      "observations": 153,
+      "samples": 77,
+      "raw_actions_sha256": "8fc2809436938826cb5a54b99c92961cc35fcff720d12115b17ff043211c0534"
+    },
+    {
+      "task": "sort",
+      "demo": 11,
+      "role": "train",
+      "observations": 224,
+      "samples": 112,
+      "raw_actions_sha256": "12c946c9b78d427ce3aabe443382903847201c094efbadbe7b6cbe2010c277cf"
+    },
+    {
+      "task": "sort",
+      "demo": 12,
+      "role": "train",
+      "observations": 159,
+      "samples": 80,
+      "raw_actions_sha256": "9917dd427f4cd4f3748f0f4e9989955e1f70916a91737034361d875fb3b0159a"
+    },
+    {
+      "task": "sort",
+      "demo": 13,
+      "role": "train",
+      "observations": 164,
+      "samples": 82,
+      "raw_actions_sha256": "13e7875ecab22ced37617cc933bd6cffcef603e076274ba9e351d34070c7e6a8"
+    },
+    {
+      "task": "sort",
+      "demo": 14,
+      "role": "train",
+      "observations": 328,
+      "samples": 164,
+      "raw_actions_sha256": "3f9eaeb1d39cc34d8e14527366abe5fd9e4159c9d4d092baa7405599558976d3"
+    },
+    {
+      "task": "sort",
+      "demo": 15,
+      "role": "train",
+      "observations": 169,
+      "samples": 85,
+      "raw_actions_sha256": "2390e8a326a9ff12604e48f291f74f74473410ca6b6fe0270cdc04371e230a90"
+    },
+    {
+      "task": "sort",
+      "demo": 16,
+      "role": "train",
+      "observations": 158,
+      "samples": 79,
+      "raw_actions_sha256": "6855dc289a55b694efacce9055b9dfc2901eadbccc8a5d839fc70a6f47912118"
+    },
+    {
+      "task": "sort",
+      "demo": 17,
+      "role": "train",
+      "observations": 186,
+      "samples": 93,
+      "raw_actions_sha256": "c9713ac478c34b93f0057109d6991a8d84710422cf96f0603392cc448c8ebc55"
+    },
+    {
+      "task": "sort",
+      "demo": 18,
+      "role": "train",
+      "observations": 264,
+      "samples": 132,
+      "raw_actions_sha256": "3f376b67810dfe01c0138fb42f9ee240a2b40dd961a3eb0a8cd7d02281e7b0b5"
+    },
+    {
+      "task": "sort",
+      "demo": 19,
+      "role": "train",
+      "observations": 160,
+      "samples": 80,
+      "raw_actions_sha256": "94d144615d6f4186e1d7a895c176d8eb0232edc940fb0664db067bee1d667929"
+    },
+    {
+      "task": "sort",
+      "demo": 20,
+      "role": "train",
+      "observations": 152,
+      "samples": 76,
+      "raw_actions_sha256": "84d8084ac5fd933de2420799014e045e1919d8490e93fb070c2996ada73b2eda"
+    },
+    {
+      "task": "sort",
+      "demo": 21,
+      "role": "train",
+      "observations": 178,
+      "samples": 89,
+      "raw_actions_sha256": "649dda2dd05e80b6daf821ae18ebd47cfe8f37479421782cf6cd181eeb81b233"
+    },
+    {
+      "task": "sort",
+      "demo": 22,
+      "role": "train",
+      "observations": 153,
+      "samples": 77,
+      "raw_actions_sha256": "712f0a605569899a96f810c4f35aba206f82f1745eaef63299a9dd8f15e6a40b"
+    },
+    {
+      "task": "sort",
+      "demo": 23,
+      "role": "train",
+      "observations": 162,
+      "samples": 81,
+      "raw_actions_sha256": "c09a8435d107aec613820ae509d34676b5bdcfb15345eeb9b29123f6dce86ee8"
+    },
+    {
+      "task": "sort",
+      "demo": 24,
+      "role": "train",
+      "observations": 173,
+      "samples": 87,
+      "raw_actions_sha256": "9c82cec4621e34a506b5cf5595268420b9dd2c9ab959ff739264adbb9866fc04"
+    },
+    {
+      "task": "sort",
+      "demo": 25,
+      "role": "train",
+      "observations": 168,
+      "samples": 84,
+      "raw_actions_sha256": "040baa436d0d9cd5668c1b61e78f79c4f7775f0428f97548901790d057378784"
+    },
+    {
+      "task": "sort",
+      "demo": 26,
+      "role": "train",
+      "observations": 296,
+      "samples": 148,
+      "raw_actions_sha256": "83b17045121a73b3dc41e79666b0d3e432f2ce39b3eb22f7372401fbf92676af"
+    },
+    {
+      "task": "sort",
+      "demo": 27,
+      "role": "train",
+      "observations": 170,
+      "samples": 85,
+      "raw_actions_sha256": "5a138fa6a50e3b5058dd5220bdf3447804d6d0aea935f8d639a8cd9e49fef472"
+    },
+    {
+      "task": "sort",
+      "demo": 28,
+      "role": "train",
+      "observations": 338,
+      "samples": 169,
+      "raw_actions_sha256": "7781abca7b196a63e536901b07638106cb56a06292f372488f8aa998183bc54b"
+    },
+    {
+      "task": "sort",
+      "demo": 29,
+      "role": "train",
+      "observations": 205,
+      "samples": 103,
+      "raw_actions_sha256": "03bb54edb2f0177c4cc73503dfe7b178baf1af67c6421d3ea20de14bf831c541"
+    },
+    {
+      "task": "sort",
+      "demo": 30,
+      "role": "train",
+      "observations": 202,
+      "samples": 101,
+      "raw_actions_sha256": "ac2e63650353f6733565d4e03724727f09f588721224816243301ee69a392f8a"
+    },
+    {
+      "task": "sort",
+      "demo": 31,
+      "role": "train",
+      "observations": 160,
+      "samples": 80,
+      "raw_actions_sha256": "2504da422637d8a11803f32730c630ae89078258a37044a5197af6484c028188"
+    },
+    {
+      "task": "sort",
+      "demo": 32,
+      "role": "train",
+      "observations": 226,
+      "samples": 113,
+      "raw_actions_sha256": "c922ce6b0b89aa57a65dc7f35f6fe8703a6963f84d772483cb456e068a5c9c15"
+    },
+    {
+      "task": "sort",
+      "demo": 33,
+      "role": "train",
+      "observations": 152,
+      "samples": 76,
+      "raw_actions_sha256": "dc821213a675ebb959854d209b53793793f4a50751008b924dd7374a313b8631"
+    },
+    {
+      "task": "sort",
+      "demo": 34,
+      "role": "train",
+      "observations": 156,
+      "samples": 78,
+      "raw_actions_sha256": "8443a51a8e542890cb07bce54df2c00af0d1853572247f3ebe628b193afe4ff6"
+    },
+    {
+      "task": "sort",
+      "demo": 35,
+      "role": "train",
+      "observations": 158,
+      "samples": 79,
+      "raw_actions_sha256": "4917b42354459c8341cacab254650df3ce990de160dfa52dadae3d58847ec952"
+    },
+    {
+      "task": "sort",
+      "demo": 36,
+      "role": "train",
+      "observations": 155,
+      "samples": 78,
+      "raw_actions_sha256": "5bf548410b534dc82b420a395e3151845fa438fe723407dba3b0aabf098d98b2"
+    },
+    {
+      "task": "sort",
+      "demo": 37,
+      "role": "train",
+      "observations": 165,
+      "samples": 83,
+      "raw_actions_sha256": "e60e01264c50877dad13fd46b2587d80c2e3556e5fe5c661e3cc9a0132f9d620"
+    },
+    {
+      "task": "sort",
+      "demo": 38,
+      "role": "train",
+      "observations": 161,
+      "samples": 81,
+      "raw_actions_sha256": "58deeaf55ccd726affeda206f772dfee85b68c3b4b114275b95d7ca72ab58273"
+    },
+    {
+      "task": "sort",
+      "demo": 39,
+      "role": "train",
+      "observations": 160,
+      "samples": 80,
+      "raw_actions_sha256": "862d7db1e18be36747996c9621794e69039e97747eeb4b9faa44fb164ea0ebbe"
+    },
+    {
+      "task": "sort",
+      "demo": 40,
+      "role": "train",
+      "observations": 198,
+      "samples": 99,
+      "raw_actions_sha256": "6139e5f811cf1020215eab1dae36404536923c3ebb784d5cfe0357a692e8a2ba"
+    },
+    {
+      "task": "sort",
+      "demo": 41,
+      "role": "train",
+      "observations": 172,
+      "samples": 86,
+      "raw_actions_sha256": "16022b0b4397fc4ee72d507bf14fe9c6b312f064e039718c60de9a27724fd719"
+    },
+    {
+      "task": "sort",
+      "demo": 42,
+      "role": "train",
+      "observations": 186,
+      "samples": 93,
+      "raw_actions_sha256": "be0283a340e08be787bc67c8cfd4536b994ebc655bc738a6bad2e2f95bd4c94c"
+    },
+    {
+      "task": "sort",
+      "demo": 43,
+      "role": "train",
+      "observations": 190,
+      "samples": 95,
+      "raw_actions_sha256": "a840c0155f2d3c767a952fd5732a1eb192e9b9fbab9f423e79b80c962b4e89e0"
+    },
+    {
+      "task": "sort",
+      "demo": 44,
+      "role": "train",
+      "observations": 194,
+      "samples": 97,
+      "raw_actions_sha256": "87496839d96f34c84b0487e164e6c88aefd1802bc70e9df3f0e468b6417f2d3d"
+    },
+    {
+      "task": "sort",
+      "demo": 45,
+      "role": "train",
+      "observations": 150,
+      "samples": 75,
+      "raw_actions_sha256": "a3c2fdffe7d5c51b8765ffae399626d311e5589fad24ae675be6d0edf7f30492"
+    },
+    {
+      "task": "sort",
+      "demo": 46,
+      "role": "train",
+      "observations": 179,
+      "samples": 90,
+      "raw_actions_sha256": "f3a9e88105bae33c7c640bc1af27c7c18d5377fbf3d1241890561a205ea6644f"
+    },
+    {
+      "task": "sort",
+      "demo": 47,
+      "role": "train",
+      "observations": 273,
+      "samples": 137,
+      "raw_actions_sha256": "c9ac67404274e146bef1246ef5bf05e723a2f308ff6d3ebdb7686769fba5956d"
+    },
+    {
+      "task": "sort",
+      "demo": 48,
+      "role": "train",
+      "observations": 165,
+      "samples": 83,
+      "raw_actions_sha256": "71060091ba628ad368ecf7858af2c0dc8fc4b2a7227f1d0f7d4e8707bd68ba00"
+    },
+    {
+      "task": "sort",
+      "demo": 49,
+      "role": "train",
+      "observations": 152,
+      "samples": 76,
+      "raw_actions_sha256": "af341dd75b25c53df7202fbbed0ccbd6faf5cb3368cac54fa2c7392ea0051fd5"
+    },
+    {
+      "task": "sort",
+      "demo": 50,
+      "role": "train",
+      "observations": 168,
+      "samples": 84,
+      "raw_actions_sha256": "45aba7554ddcbe80ea35f8a309aaa67addc0bf1d0476d2cf0edf046b3fd91cc5"
+    },
+    {
+      "task": "sort",
+      "demo": 51,
+      "role": "train",
+      "observations": 194,
+      "samples": 97,
+      "raw_actions_sha256": "432ce6ffb367c380e21b8cc76325470ed605589a65c90f119c47986880994ae9"
+    },
+    {
+      "task": "sort",
+      "demo": 52,
+      "role": "train",
+      "observations": 152,
+      "samples": 76,
+      "raw_actions_sha256": "507d7f06eb77deb11a42c31ea263f990a86b76f94d4d97de6d0443a844d0a0f9"
+    },
+    {
+      "task": "sort",
+      "demo": 53,
+      "role": "train",
+      "observations": 162,
+      "samples": 81,
+      "raw_actions_sha256": "4eec54e015ddd62ac2e1a129193c352cc9bc920e56b148af8be274b42c1c4bfd"
+    },
+    {
+      "task": "sort",
+      "demo": 54,
+      "role": "train",
+      "observations": 169,
+      "samples": 85,
+      "raw_actions_sha256": "09c8ae5f70181abda937ec58077a60dbd33f77a6a9f9ff4bf7748aa159aed69e"
+    },
+    {
+      "task": "sort",
+      "demo": 55,
+      "role": "train",
+      "observations": 139,
+      "samples": 70,
+      "raw_actions_sha256": "cc4b88b5bb1a813e308a501812cd92f40e30f10d0bd4ae9aabc7cdd2b157f4a4"
+    },
+    {
+      "task": "sort",
+      "demo": 56,
+      "role": "train",
+      "observations": 183,
+      "samples": 92,
+      "raw_actions_sha256": "f6774532a1937df843681ca41a88a4a240f94281731509c2a64e3241908f5bb2"
+    },
+    {
+      "task": "sort",
+      "demo": 57,
+      "role": "train",
+      "observations": 162,
+      "samples": 81,
+      "raw_actions_sha256": "39b2b4971213410283b028d738ddc836364d3a0725fd130b8d518a288c96df84"
+    },
+    {
+      "task": "sort",
+      "demo": 58,
+      "role": "train",
+      "observations": 214,
+      "samples": 107,
+      "raw_actions_sha256": "8599433a47938e819e3803ca55f3d3a59e639e151543eff8ad5e977d68cb92c9"
+    },
+    {
+      "task": "sort",
+      "demo": 59,
+      "role": "train",
+      "observations": 166,
+      "samples": 83,
+      "raw_actions_sha256": "3381482b6c1d3a1d59cc4a9186830db6fa41d8b1b60b9829d72ef8aba313ca28"
+    },
+    {
+      "task": "sort",
+      "demo": 60,
+      "role": "train",
+      "observations": 183,
+      "samples": 92,
+      "raw_actions_sha256": "c4923d521c74ba509dee9a8a2080bf1edb46ebbbac4ca718720891d782cb4fa6"
+    },
+    {
+      "task": "sort",
+      "demo": 61,
+      "role": "train",
+      "observations": 174,
+      "samples": 87,
+      "raw_actions_sha256": "a898cf45e0f11494273d88f9bd3d5fcad522867ccd81f66d8c47013efe967148"
+    },
+    {
+      "task": "sort",
+      "demo": 62,
+      "role": "train",
+      "observations": 176,
+      "samples": 88,
+      "raw_actions_sha256": "2cdb468cef687bee2fc82bbc937e129b603410733a345c32b667db308e380fcd"
+    },
+    {
+      "task": "sort",
+      "demo": 63,
+      "role": "train",
+      "observations": 151,
+      "samples": 76,
+      "raw_actions_sha256": "2559fdbbae327770b6f2e2d9ac83a5fdd604f8da64b8f23b2a53f0a80ae022a5"
+    },
+    {
+      "task": "sort",
+      "demo": 64,
+      "role": "train",
+      "observations": 153,
+      "samples": 77,
+      "raw_actions_sha256": "c79c2061787bdea258af6029dd5a574ba6bc8b658bcc41c6a82fec47ec358266"
+    },
+    {
+      "task": "sort",
+      "demo": 65,
+      "role": "train",
+      "observations": 165,
+      "samples": 83,
+      "raw_actions_sha256": "17bc3a1489cb341d712ee2a446c46d5ae6b1e913bd302b2e3d53176cd57c9d7b"
+    },
+    {
+      "task": "sort",
+      "demo": 66,
+      "role": "train",
+      "observations": 142,
+      "samples": 71,
+      "raw_actions_sha256": "458e2ff0776f92361ea51e53f1b57d7f29c43c8c706e13353f31e5ce38adcc79"
+    },
+    {
+      "task": "sort",
+      "demo": 67,
+      "role": "train",
+      "observations": 168,
+      "samples": 84,
+      "raw_actions_sha256": "86610dcb4e89ba4c9fbf82dd56676af7c1ca957f0b3b8bd9b859e1756463b5ca"
+    },
+    {
+      "task": "sort",
+      "demo": 68,
+      "role": "train",
+      "observations": 171,
+      "samples": 86,
+      "raw_actions_sha256": "9a0b2a5c359c294d082d6d87095f5da43d8d40ff353445faa352c5fae63bcf0d"
+    },
+    {
+      "task": "sort",
+      "demo": 69,
+      "role": "train",
+      "observations": 221,
+      "samples": 111,
+      "raw_actions_sha256": "c5eed61a7eb353c39167e2b25ed0cc4dfca37bb2433cacd3a035c1634cffd52d"
+    },
+    {
+      "task": "sort",
+      "demo": 70,
+      "role": "train",
+      "observations": 161,
+      "samples": 81,
+      "raw_actions_sha256": "9e712be46879a84d8168f2aef82267b2b807a644b59d0e98639814c1a568ddb1"
+    },
+    {
+      "task": "sort",
+      "demo": 71,
+      "role": "train",
+      "observations": 156,
+      "samples": 78,
+      "raw_actions_sha256": "c4ebb8e61a97b4d48fa3f4cc3c0062e2a2a8508f0dcbe5b77f175ca503c9bdf2"
+    },
+    {
+      "task": "sort",
+      "demo": 72,
+      "role": "train",
+      "observations": 146,
+      "samples": 73,
+      "raw_actions_sha256": "0815fce6ab05c78709c3ac9df979e5bda05c2afb69d2bb3e6e5cd2b21c8af68d"
+    },
+    {
+      "task": "sort",
+      "demo": 73,
+      "role": "train",
+      "observations": 172,
+      "samples": 86,
+      "raw_actions_sha256": "fd653add87378b72542038e54a77c3bbe665eb5c3ea936c88b67afeb6045fe9e"
+    },
+    {
+      "task": "sort",
+      "demo": 74,
+      "role": "train",
+      "observations": 169,
+      "samples": 85,
+      "raw_actions_sha256": "2c16696f4f80f54d685fc9d32243ded594ffab9a5b27a61d641d57a87a929f5b"
+    },
+    {
+      "task": "sort",
+      "demo": 75,
+      "role": "train",
+      "observations": 151,
+      "samples": 76,
+      "raw_actions_sha256": "8f953fb061116393a86f34b75456a4662e6a2eb7f917f654e2d1dec27b928909"
+    },
+    {
+      "task": "sort",
+      "demo": 76,
+      "role": "train",
+      "observations": 162,
+      "samples": 81,
+      "raw_actions_sha256": "60e0f7a44309a3ec32d1a802f5ae6d52794a769319397f92cd408cbfb9968c12"
+    },
+    {
+      "task": "sort",
+      "demo": 77,
+      "role": "train",
+      "observations": 174,
+      "samples": 87,
+      "raw_actions_sha256": "330c48f85eaf2dba1c0ab73bf5411f42eaf4028946ae5845c175ada2cce43ea4"
+    },
+    {
+      "task": "sort",
+      "demo": 78,
+      "role": "train",
+      "observations": 157,
+      "samples": 79,
+      "raw_actions_sha256": "590c1948c4df3aff9e1177069d219dc8ea74b751c119ae577d8d6e7f074c7b2f"
+    },
+    {
+      "task": "sort",
+      "demo": 79,
+      "role": "train",
+      "observations": 174,
+      "samples": 87,
+      "raw_actions_sha256": "26305776add0ba6a3a4295d29f63e520de71a5e63f6bf3a70d3a59e230789a21"
+    },
+    {
+      "task": "sort",
+      "demo": 80,
+      "role": "development",
+      "observations": 159,
+      "samples": 80,
+      "raw_actions_sha256": "efa6ba3049c22931195b0268cd5bfa46cc3828fa471458bcc69e24014ac5ee03"
+    },
+    {
+      "task": "sort",
+      "demo": 81,
+      "role": "development",
+      "observations": 237,
+      "samples": 119,
+      "raw_actions_sha256": "b17d76d334dc5204fa71bd023c31af6b2b9f4350b625ad597fadd6b03df7413e"
+    },
+    {
+      "task": "sort",
+      "demo": 82,
+      "role": "development",
+      "observations": 158,
+      "samples": 79,
+      "raw_actions_sha256": "d095572647c29f6b726448e14760c3cc49134e816c9adaeea00cbab30833fb39"
+    },
+    {
+      "task": "sort",
+      "demo": 83,
+      "role": "development",
+      "observations": 155,
+      "samples": 78,
+      "raw_actions_sha256": "d62ec03f171f37cdb6c09a23b4a4894f66528d9689b26902544942dae63a6238"
+    },
+    {
+      "task": "sort",
+      "demo": 84,
+      "role": "development",
+      "observations": 176,
+      "samples": 88,
+      "raw_actions_sha256": "7ccf6a330ed0b55e08c07a09e597797627ad1503d076b384e9ba1829d2f285cd"
+    },
+    {
+      "task": "sort",
+      "demo": 85,
+      "role": "development",
+      "observations": 208,
+      "samples": 104,
+      "raw_actions_sha256": "b5ee472866da105d434122e492fa02556863868e395691558979be4d4d81d35e"
+    },
+    {
+      "task": "sort",
+      "demo": 86,
+      "role": "development",
+      "observations": 245,
+      "samples": 123,
+      "raw_actions_sha256": "07d4a0e6d29abf18ca92e3fbe71df87e0c200285d5d828ae3c59ac3f3e208b2e"
+    },
+    {
+      "task": "sort",
+      "demo": 87,
+      "role": "development",
+      "observations": 159,
+      "samples": 80,
+      "raw_actions_sha256": "49c51c43cc1433ab290040027ba6bb30ffcedb649036a296333b85ee403c4c2d"
+    },
+    {
+      "task": "sort",
+      "demo": 88,
+      "role": "development",
+      "observations": 169,
+      "samples": 85,
+      "raw_actions_sha256": "75597cae93b7d7fdda99190c9c6cba729e79bc153a93e1fca6b8260523cf9104"
+    },
+    {
+      "task": "sort",
+      "demo": 89,
+      "role": "development",
+      "observations": 286,
+      "samples": 143,
+      "raw_actions_sha256": "5727288ecc32d13b8968ec01a4c407b90b0d1ac7c7afce44a7798290a9661094"
+    },
+    {
+      "task": "sort",
+      "demo": 90,
+      "role": "development",
+      "observations": 167,
+      "samples": 84,
+      "raw_actions_sha256": "d5cf50204b51dc471d5061bb3be338ce80d17050b34f0bf5723a2e4dd1190897"
+    },
+    {
+      "task": "sort",
+      "demo": 91,
+      "role": "development",
+      "observations": 164,
+      "samples": 82,
+      "raw_actions_sha256": "3d9ad35c0f72148da2dfc7ef5fe951e3af12548affe866571e4fc9a1fd2c539d"
+    },
+    {
+      "task": "sort",
+      "demo": 92,
+      "role": "development",
+      "observations": 268,
+      "samples": 134,
+      "raw_actions_sha256": "adbf8ea3c1b479ed191f8b1455477bddc69bd89d526cc52bb9387b34c93bb4c3"
+    },
+    {
+      "task": "sort",
+      "demo": 93,
+      "role": "development",
+      "observations": 149,
+      "samples": 75,
+      "raw_actions_sha256": "fa4d69604ff859ed5a5f537d9119efe649d0318d3def83c5e653add3793b8923"
+    },
+    {
+      "task": "sort",
+      "demo": 94,
+      "role": "development",
+      "observations": 157,
+      "samples": 79,
+      "raw_actions_sha256": "08e8c863b68bb13d21966384c4f2cf1a0626f636746f9a6418dec72ed7641f33"
+    },
+    {
+      "task": "sort",
+      "demo": 95,
+      "role": "development",
+      "observations": 151,
+      "samples": 76,
+      "raw_actions_sha256": "5269cfb0dd694a54ee37eba46ae4c6a3222ef90c6a82b90084cd423dfcbd30f0"
+    },
+    {
+      "task": "sort",
+      "demo": 96,
+      "role": "development",
+      "observations": 177,
+      "samples": 89,
+      "raw_actions_sha256": "baeeacda74a70a02c5f5a5fc021a1b49a52e68f2aca5a5369ba2fdb257324a16"
+    },
+    {
+      "task": "sort",
+      "demo": 97,
+      "role": "development",
+      "observations": 147,
+      "samples": 74,
+      "raw_actions_sha256": "f4bac526ded094614512e7c8fb82ad67f43fbe2d61379fb76a6af284e8eda586"
+    },
+    {
+      "task": "sort",
+      "demo": 98,
+      "role": "development",
+      "observations": 155,
+      "samples": 78,
+      "raw_actions_sha256": "44cbde5248f19d8557b15bc83048cb7174776f2bf4d264b5d84470befa4a993a"
+    },
+    {
+      "task": "sort",
+      "demo": 99,
+      "role": "development",
+      "observations": 182,
+      "samples": 91,
+      "raw_actions_sha256": "ae57adfdeadc033868b8c31f1caa4f953d58677b88a5a12d74065c6402bf6a4b"
+    },
+    {
+      "task": "stack",
+      "demo": 0,
+      "role": "train",
+      "observations": 255,
+      "samples": 128,
+      "raw_actions_sha256": "68425a094ca948606bd81df9046d358c29b5f5f040fde8c5cb4431280f8b2920"
+    },
+    {
+      "task": "stack",
+      "demo": 1,
+      "role": "train",
+      "observations": 248,
+      "samples": 124,
+      "raw_actions_sha256": "6f2ff7187acc83947ef1bee755f878c078c02daf268a314f5beb2cb144ec0db2"
+    },
+    {
+      "task": "stack",
+      "demo": 2,
+      "role": "train",
+      "observations": 221,
+      "samples": 111,
+      "raw_actions_sha256": "18041958a726cdc98676256a784331c1d6ea119b0ac42541169e6a2760cd5b06"
+    },
+    {
+      "task": "stack",
+      "demo": 3,
+      "role": "train",
+      "observations": 291,
+      "samples": 146,
+      "raw_actions_sha256": "ed7645e0d0dbbfde1a45e9a13afb4f4e9f0e6dad2f56d3ffda78fd50a2b6c0c7"
+    },
+    {
+      "task": "stack",
+      "demo": 4,
+      "role": "train",
+      "observations": 340,
+      "samples": 170,
+      "raw_actions_sha256": "4a7e7593f6b2d261990e437fd9c15efd1cba181380ba1946dbdeb4dbf5caeb01"
+    },
+    {
+      "task": "stack",
+      "demo": 5,
+      "role": "train",
+      "observations": 287,
+      "samples": 144,
+      "raw_actions_sha256": "27f97a71c16648e4da2a2a2d9a1a5f76537f34f0ce7811ac0855460d4e1bc36a"
+    },
+    {
+      "task": "stack",
+      "demo": 6,
+      "role": "train",
+      "observations": 229,
+      "samples": 115,
+      "raw_actions_sha256": "48fda73c2398ef447b13d77d6960c0e9695b6924986b66e27aa1461b4cb51987"
+    },
+    {
+      "task": "stack",
+      "demo": 7,
+      "role": "train",
+      "observations": 230,
+      "samples": 115,
+      "raw_actions_sha256": "d999af5d8161b5564cf3cdd32ef1eb1f6f849b6519ada88cfa86d6beaa5554e5"
+    },
+    {
+      "task": "stack",
+      "demo": 8,
+      "role": "train",
+      "observations": 406,
+      "samples": 203,
+      "raw_actions_sha256": "dedba7bb331597da77b399eb11a9d691616e2b1db37fc27e59dec76de11122cf"
+    },
+    {
+      "task": "stack",
+      "demo": 9,
+      "role": "train",
+      "observations": 238,
+      "samples": 119,
+      "raw_actions_sha256": "7b151b67b9388de61b691862397ff89dcbcb552b0a599bcfa3014bc4cc3aa044"
+    },
+    {
+      "task": "stack",
+      "demo": 10,
+      "role": "train",
+      "observations": 312,
+      "samples": 156,
+      "raw_actions_sha256": "a5f1cb6adc101017e415e40892f84a6c4c1363cd388f48a89d061e6c5f503bb6"
+    },
+    {
+      "task": "stack",
+      "demo": 11,
+      "role": "train",
+      "observations": 281,
+      "samples": 141,
+      "raw_actions_sha256": "be02f7529c6fec0d45a689df9747f4e659d47e3779746b8aeeb83fd612d01d8b"
+    },
+    {
+      "task": "stack",
+      "demo": 12,
+      "role": "train",
+      "observations": 272,
+      "samples": 136,
+      "raw_actions_sha256": "3bb397196bfc058e241d853d919a0e9ac600a8a90b08d28c647bdc7b780af33e"
+    },
+    {
+      "task": "stack",
+      "demo": 13,
+      "role": "train",
+      "observations": 267,
+      "samples": 134,
+      "raw_actions_sha256": "48009219e73c9e754311a4f256b8fb61f02e5908f9f193313fa3652a7e8c507b"
+    },
+    {
+      "task": "stack",
+      "demo": 14,
+      "role": "train",
+      "observations": 265,
+      "samples": 133,
+      "raw_actions_sha256": "8e011a6005328df1e7ec77659e4aa69eb8aa49f611df9e8d5960bc49bee887d2"
+    },
+    {
+      "task": "stack",
+      "demo": 15,
+      "role": "train",
+      "observations": 226,
+      "samples": 113,
+      "raw_actions_sha256": "66c0ab297442238a1e38dd317c6b422b94e4bea3f613de048c128414f2d29276"
+    },
+    {
+      "task": "stack",
+      "demo": 16,
+      "role": "train",
+      "observations": 289,
+      "samples": 145,
+      "raw_actions_sha256": "89f9d2711762e13c186c8651da93f2182cef4c24282889f7e3ed36df1bb30810"
+    },
+    {
+      "task": "stack",
+      "demo": 17,
+      "role": "train",
+      "observations": 228,
+      "samples": 114,
+      "raw_actions_sha256": "9f1dc836f1ebb4699f04e7e6d7b291b9a0bbfea2183a05a2e30a2994c9ab9259"
+    },
+    {
+      "task": "stack",
+      "demo": 18,
+      "role": "train",
+      "observations": 226,
+      "samples": 113,
+      "raw_actions_sha256": "f158781f2a93f855c4257a3ddf07e5e462ba93c7432834d202bf725a515af0ea"
+    },
+    {
+      "task": "stack",
+      "demo": 19,
+      "role": "train",
+      "observations": 256,
+      "samples": 128,
+      "raw_actions_sha256": "f2ef39c1d63321748dced051dcf366f14ac8708193fb10d31ed1c61a918d77a8"
+    },
+    {
+      "task": "stack",
+      "demo": 20,
+      "role": "train",
+      "observations": 240,
+      "samples": 120,
+      "raw_actions_sha256": "3a6fca637a6f5939d27ca0b7e303324c2abad306ab9026400de9838a13160f71"
+    },
+    {
+      "task": "stack",
+      "demo": 21,
+      "role": "train",
+      "observations": 249,
+      "samples": 125,
+      "raw_actions_sha256": "b99e1e95f865094850b45ea523bf423f9aaff5ca119717fb95e1238be7cdd56f"
+    },
+    {
+      "task": "stack",
+      "demo": 22,
+      "role": "train",
+      "observations": 262,
+      "samples": 131,
+      "raw_actions_sha256": "dc100944ffcdd2b408f4b94ca2e07d9ddc55038094ac4124630754a9a2478914"
+    },
+    {
+      "task": "stack",
+      "demo": 23,
+      "role": "train",
+      "observations": 237,
+      "samples": 119,
+      "raw_actions_sha256": "a5f3b3797739182ed564ed52d0ae4d99316a38bdf3cdf83656dfc155e1c3aa82"
+    },
+    {
+      "task": "stack",
+      "demo": 24,
+      "role": "train",
+      "observations": 252,
+      "samples": 126,
+      "raw_actions_sha256": "7c4ff428d024a9110325f6cb40413d68885797b8a9e39565b1913abb85715ad5"
+    },
+    {
+      "task": "stack",
+      "demo": 25,
+      "role": "train",
+      "observations": 238,
+      "samples": 119,
+      "raw_actions_sha256": "d18bef1afb6be54b14fabe8f100fe3df66e90f91677f9b8f510ffcf802d8bbe3"
+    },
+    {
+      "task": "stack",
+      "demo": 26,
+      "role": "train",
+      "observations": 246,
+      "samples": 123,
+      "raw_actions_sha256": "8a2cfc22e836731db7f2f6d5c1eb726efd92bc77677a0643aebf3a30b772cf5e"
+    },
+    {
+      "task": "stack",
+      "demo": 27,
+      "role": "train",
+      "observations": 278,
+      "samples": 139,
+      "raw_actions_sha256": "42a6885f5dc02dcaacbee089a94cb98cee88e889bb78ec1a4088118964d7d7bc"
+    },
+    {
+      "task": "stack",
+      "demo": 28,
+      "role": "train",
+      "observations": 292,
+      "samples": 146,
+      "raw_actions_sha256": "d20fc20b30be63af700b8d2cc2518d616e75371be339689fdf71c33afbdba1ad"
+    },
+    {
+      "task": "stack",
+      "demo": 29,
+      "role": "train",
+      "observations": 237,
+      "samples": 119,
+      "raw_actions_sha256": "4b6a248a4982108ca5b4a621f6b7583c43272ecc7c6dadad0c419ec25a9e9ec2"
+    },
+    {
+      "task": "stack",
+      "demo": 30,
+      "role": "train",
+      "observations": 234,
+      "samples": 117,
+      "raw_actions_sha256": "3ca5491c947f440709e0781e8ab668ca1be0e203482c7bfca5b616889df0c886"
+    },
+    {
+      "task": "stack",
+      "demo": 31,
+      "role": "train",
+      "observations": 306,
+      "samples": 153,
+      "raw_actions_sha256": "edc8bc70cf46e840a346dbf166124a97cdad2d7b1086c6a8e66e2e0febce5edc"
+    },
+    {
+      "task": "stack",
+      "demo": 32,
+      "role": "train",
+      "observations": 248,
+      "samples": 124,
+      "raw_actions_sha256": "6996402e9d3c63297751a08e46adb03d2739e36f27fc3495c656593ffe6a733c"
+    },
+    {
+      "task": "stack",
+      "demo": 33,
+      "role": "train",
+      "observations": 265,
+      "samples": 133,
+      "raw_actions_sha256": "9daef86644570c5af5f1202de33b755aa745033bf3c32e1573e185bcb6c5181a"
+    },
+    {
+      "task": "stack",
+      "demo": 34,
+      "role": "train",
+      "observations": 268,
+      "samples": 134,
+      "raw_actions_sha256": "317a442dd140df35e7298cd4a5031bdee26708563bbc6c42c33ce79041ae7022"
+    },
+    {
+      "task": "stack",
+      "demo": 35,
+      "role": "train",
+      "observations": 226,
+      "samples": 113,
+      "raw_actions_sha256": "b5e01a4ddb21a5af30cda739406d4dc50f4f9540933eba1962505a8a323ce820"
+    },
+    {
+      "task": "stack",
+      "demo": 36,
+      "role": "train",
+      "observations": 226,
+      "samples": 113,
+      "raw_actions_sha256": "77329660ae5ff119c6ec78e004bc25a7a5ee40a7c74de04722736ec0f8bedc83"
+    },
+    {
+      "task": "stack",
+      "demo": 37,
+      "role": "train",
+      "observations": 246,
+      "samples": 123,
+      "raw_actions_sha256": "0bde22204c1541b2f95d85401a03e4813f9216b9907d408e4477a0faf46e8809"
+    },
+    {
+      "task": "stack",
+      "demo": 38,
+      "role": "train",
+      "observations": 232,
+      "samples": 116,
+      "raw_actions_sha256": "92b3f9d21132bf98923eb1bbc73f3b3eec6ef46f44f2ef83d8a47c49916ccb9f"
+    },
+    {
+      "task": "stack",
+      "demo": 39,
+      "role": "train",
+      "observations": 212,
+      "samples": 106,
+      "raw_actions_sha256": "ee726b2856326bc3021ed9ba78fea05493374d0fcf9c42b4e9c658245a865a1f"
+    },
+    {
+      "task": "stack",
+      "demo": 40,
+      "role": "train",
+      "observations": 274,
+      "samples": 137,
+      "raw_actions_sha256": "27ccd502c06c5855dc6ff72741895a40c3e238e29c37413668756caf2548bcdb"
+    },
+    {
+      "task": "stack",
+      "demo": 41,
+      "role": "train",
+      "observations": 323,
+      "samples": 162,
+      "raw_actions_sha256": "9edd3274d5254861d3fd588a26fb3fa0449f27b3daa83add185d5c908f70c567"
+    },
+    {
+      "task": "stack",
+      "demo": 42,
+      "role": "train",
+      "observations": 385,
+      "samples": 193,
+      "raw_actions_sha256": "3e472fe0e5d77b59057f590b4754a2326cc444bb33d8399013504005feb307d2"
+    },
+    {
+      "task": "stack",
+      "demo": 43,
+      "role": "train",
+      "observations": 255,
+      "samples": 128,
+      "raw_actions_sha256": "fb5305a3c8e4a013d768fcdd8fcb3d54ff2ee89d4017a9be964daa3f4fd9bad7"
+    },
+    {
+      "task": "stack",
+      "demo": 44,
+      "role": "train",
+      "observations": 281,
+      "samples": 141,
+      "raw_actions_sha256": "023f906457d0eccb4a4bdad0e39ab15cc371c0ebc4de23a8f36efd78b3853dbd"
+    },
+    {
+      "task": "stack",
+      "demo": 45,
+      "role": "train",
+      "observations": 244,
+      "samples": 122,
+      "raw_actions_sha256": "4daeab7e14c652b060ee0c148e38ab569a26faf4f65cf52a6cfc33d2ed9df08e"
+    },
+    {
+      "task": "stack",
+      "demo": 46,
+      "role": "train",
+      "observations": 244,
+      "samples": 122,
+      "raw_actions_sha256": "6b2ee3f699c0bd76136a6f1e516c026727e2ede64ff31b04fce7e5f793b74702"
+    },
+    {
+      "task": "stack",
+      "demo": 47,
+      "role": "train",
+      "observations": 248,
+      "samples": 124,
+      "raw_actions_sha256": "54e0a20d73f2e25e00e8669d044425cc5e2ffb9d877473784a403c14520d72fd"
+    },
+    {
+      "task": "stack",
+      "demo": 48,
+      "role": "train",
+      "observations": 312,
+      "samples": 156,
+      "raw_actions_sha256": "72ed29ced5b229e5a55229477924d4d96573a5ff3509c44323bca30e19fd54cd"
+    },
+    {
+      "task": "stack",
+      "demo": 49,
+      "role": "train",
+      "observations": 342,
+      "samples": 171,
+      "raw_actions_sha256": "912b0b00a5d2af67a09e6ceea87e00fd204086b7f4ddd0ca969ad374b076b423"
+    },
+    {
+      "task": "stack",
+      "demo": 50,
+      "role": "train",
+      "observations": 348,
+      "samples": 174,
+      "raw_actions_sha256": "1768bbf84561ddd8297aa952a43e99f58945b5c6080d215e73fcdbd767ed7f66"
+    },
+    {
+      "task": "stack",
+      "demo": 51,
+      "role": "train",
+      "observations": 300,
+      "samples": 150,
+      "raw_actions_sha256": "bd91836dbb6be9830ab64e6f453ce1fec9c2552e173ed7cbafa16b5d98313c2c"
+    },
+    {
+      "task": "stack",
+      "demo": 52,
+      "role": "train",
+      "observations": 249,
+      "samples": 125,
+      "raw_actions_sha256": "7fb1049e8af15b25080409c85c8d7b77a52383a4e4073c222f7ee2c720fbb20d"
+    },
+    {
+      "task": "stack",
+      "demo": 53,
+      "role": "train",
+      "observations": 247,
+      "samples": 124,
+      "raw_actions_sha256": "a8dda38e1d8c29e93aadd5c1764bccefcdf39c5818eafcc206c98f11d3b12788"
+    },
+    {
+      "task": "stack",
+      "demo": 54,
+      "role": "train",
+      "observations": 235,
+      "samples": 118,
+      "raw_actions_sha256": "8f0f30ccd5de96ed6c51d201e2d693d0ea2264e67b3fde1342fb7f59ba706393"
+    },
+    {
+      "task": "stack",
+      "demo": 55,
+      "role": "train",
+      "observations": 237,
+      "samples": 119,
+      "raw_actions_sha256": "678b9cd45712fb5ecb21c1a43ce017583048847a3b3f5f595bc51c39139d2fc2"
+    },
+    {
+      "task": "stack",
+      "demo": 56,
+      "role": "train",
+      "observations": 247,
+      "samples": 124,
+      "raw_actions_sha256": "28e9cb8899802dff8978a559817f71405deb2e6daf35f33ca527366d1a92c63e"
+    },
+    {
+      "task": "stack",
+      "demo": 57,
+      "role": "train",
+      "observations": 266,
+      "samples": 133,
+      "raw_actions_sha256": "17e44eb28d4e5e3631c831e8bcf2c8d6e309d80bf7e8482ef464fb8d219393c6"
+    },
+    {
+      "task": "stack",
+      "demo": 58,
+      "role": "train",
+      "observations": 253,
+      "samples": 127,
+      "raw_actions_sha256": "4a8884325e7513ae0570bcb068e069f3de41796d8e4504ddbdf1d99b885007b3"
+    },
+    {
+      "task": "stack",
+      "demo": 59,
+      "role": "train",
+      "observations": 253,
+      "samples": 127,
+      "raw_actions_sha256": "0f496ff8321d557cf2252edf8f86176e1b88148c3981c38232082f4da637e210"
+    },
+    {
+      "task": "stack",
+      "demo": 60,
+      "role": "train",
+      "observations": 282,
+      "samples": 141,
+      "raw_actions_sha256": "4eef06323187d031981ed7738597aaa5c23637a399a20373791736982a3022d8"
+    },
+    {
+      "task": "stack",
+      "demo": 61,
+      "role": "train",
+      "observations": 222,
+      "samples": 111,
+      "raw_actions_sha256": "e9bcedc6395bcaccc82619eea4541a565765d6addfab4a413317b3d9051158cf"
+    },
+    {
+      "task": "stack",
+      "demo": 62,
+      "role": "train",
+      "observations": 243,
+      "samples": 122,
+      "raw_actions_sha256": "18575b429041a46637514be88eabaef6459ebb4a5232ef70cbcdd3a6d152886b"
+    },
+    {
+      "task": "stack",
+      "demo": 63,
+      "role": "train",
+      "observations": 256,
+      "samples": 128,
+      "raw_actions_sha256": "40c21fa070999733f003c9c3bdd0a73900960e14ef17f3bcc0e26a2711a1886a"
+    },
+    {
+      "task": "stack",
+      "demo": 64,
+      "role": "train",
+      "observations": 228,
+      "samples": 114,
+      "raw_actions_sha256": "0a789a57393599df6aa71b80e09e357db306e83f347c65a2c9837cac6bceaf87"
+    },
+    {
+      "task": "stack",
+      "demo": 65,
+      "role": "train",
+      "observations": 239,
+      "samples": 120,
+      "raw_actions_sha256": "55b01c28127c1847e01afe9955ca355ada954019145eec98d99b5d75188768e7"
+    },
+    {
+      "task": "stack",
+      "demo": 66,
+      "role": "train",
+      "observations": 235,
+      "samples": 118,
+      "raw_actions_sha256": "c98d4b3e9e2c6dd1a84db981c0619f57b61f7c9e36f4496fa1546c92e9e6443d"
+    },
+    {
+      "task": "stack",
+      "demo": 67,
+      "role": "train",
+      "observations": 280,
+      "samples": 140,
+      "raw_actions_sha256": "d1e48131afe0fd2ac56632c668c61115f047879bd86ea6be3689b6df092f75ac"
+    },
+    {
+      "task": "stack",
+      "demo": 68,
+      "role": "train",
+      "observations": 315,
+      "samples": 158,
+      "raw_actions_sha256": "f74304d5f37efcb69ca99023e70e96bd27334e672a1f3574f6e491a4d5386fb7"
+    },
+    {
+      "task": "stack",
+      "demo": 69,
+      "role": "train",
+      "observations": 208,
+      "samples": 104,
+      "raw_actions_sha256": "4cac894a0f7e2ba7dfbad2d8f720a549e60db79c5e03dd0a89617a828dc34e62"
+    },
+    {
+      "task": "stack",
+      "demo": 70,
+      "role": "train",
+      "observations": 238,
+      "samples": 119,
+      "raw_actions_sha256": "18c737d0c33b3fcb4593c463a79e1464ece9102b773c5375201b05fc382f1bdd"
+    },
+    {
+      "task": "stack",
+      "demo": 71,
+      "role": "train",
+      "observations": 247,
+      "samples": 124,
+      "raw_actions_sha256": "f729b770e3824b0fac0f500f00fd026222fb99e62a6ce694e3c265702a77765e"
+    },
+    {
+      "task": "stack",
+      "demo": 72,
+      "role": "train",
+      "observations": 220,
+      "samples": 110,
+      "raw_actions_sha256": "8bfc747c7c4ce6b95527f9f18bf8f9b8bd0319945e38692ee0835daab2d4fa87"
+    },
+    {
+      "task": "stack",
+      "demo": 73,
+      "role": "train",
+      "observations": 233,
+      "samples": 117,
+      "raw_actions_sha256": "e484d3df1657769ae2df36a2ba0eb5bf413415647de4d31d2fb49bdcdd0f6a50"
+    },
+    {
+      "task": "stack",
+      "demo": 74,
+      "role": "train",
+      "observations": 252,
+      "samples": 126,
+      "raw_actions_sha256": "1a7eb819221cbba5077900d609b7114dbfb0d98879966b8ac44029803d2aa61f"
+    },
+    {
+      "task": "stack",
+      "demo": 75,
+      "role": "train",
+      "observations": 249,
+      "samples": 125,
+      "raw_actions_sha256": "11dc7a48464b42dba710fc9b49f1d08f6dcd2d30aec7869160021dd569955f22"
+    },
+    {
+      "task": "stack",
+      "demo": 76,
+      "role": "train",
+      "observations": 263,
+      "samples": 132,
+      "raw_actions_sha256": "58efc25ec43fae1be942a232f9ea463d5d87e2220e66d2d48774fd4d03ed7b7e"
+    },
+    {
+      "task": "stack",
+      "demo": 77,
+      "role": "train",
+      "observations": 281,
+      "samples": 141,
+      "raw_actions_sha256": "58827228b0e260b2b5a727f2a8132995ac6784863ba978e4182b5f69d0fea22c"
+    },
+    {
+      "task": "stack",
+      "demo": 78,
+      "role": "train",
+      "observations": 384,
+      "samples": 192,
+      "raw_actions_sha256": "7ddb0f8ecd5bcb74cd5221e31b9102ebf22abcbc814524e5db96fd741da0904d"
+    },
+    {
+      "task": "stack",
+      "demo": 79,
+      "role": "train",
+      "observations": 240,
+      "samples": 120,
+      "raw_actions_sha256": "ece259b627d8a18ed24815402e11b6ea038bba0284ea754555c9dd5926b69be8"
+    },
+    {
+      "task": "stack",
+      "demo": 80,
+      "role": "development",
+      "observations": 248,
+      "samples": 124,
+      "raw_actions_sha256": "dc392632f6fd377450be480815c0821e3e735e9f5a5f710a11017e33116c0fa4"
+    },
+    {
+      "task": "stack",
+      "demo": 81,
+      "role": "development",
+      "observations": 258,
+      "samples": 129,
+      "raw_actions_sha256": "d35a08c1a591f423fb9b789428e27401cc327b7ef359afc192c390575c40f514"
+    },
+    {
+      "task": "stack",
+      "demo": 82,
+      "role": "development",
+      "observations": 230,
+      "samples": 115,
+      "raw_actions_sha256": "68c1fb292a8f413833dd270dca179459d4696a9021be4afc9d132b911aa6ea5d"
+    },
+    {
+      "task": "stack",
+      "demo": 83,
+      "role": "development",
+      "observations": 278,
+      "samples": 139,
+      "raw_actions_sha256": "6e86a12ee2b86ad3b452e4572003adcacddfd61f5707555d5eeae73a55a1901b"
+    },
+    {
+      "task": "stack",
+      "demo": 84,
+      "role": "development",
+      "observations": 244,
+      "samples": 122,
+      "raw_actions_sha256": "030f8b584933087c091adafc126c74785a5343f065e69fb86cbb3eb94a08ab1a"
+    },
+    {
+      "task": "stack",
+      "demo": 85,
+      "role": "development",
+      "observations": 288,
+      "samples": 144,
+      "raw_actions_sha256": "cdfe33d49aa32a4add524fdd2d99155b3fe9fa332993c3529db4ccf96b3c9395"
+    },
+    {
+      "task": "stack",
+      "demo": 86,
+      "role": "development",
+      "observations": 247,
+      "samples": 124,
+      "raw_actions_sha256": "a345b1100b6505bd62582790622bc147da1e4a959d87cf008d0bdc4701f508a2"
+    },
+    {
+      "task": "stack",
+      "demo": 87,
+      "role": "development",
+      "observations": 266,
+      "samples": 133,
+      "raw_actions_sha256": "bb1286fe82e02196fedaa6cd052d2eeca71b2b3912093f2f99d86930350e4125"
+    },
+    {
+      "task": "stack",
+      "demo": 88,
+      "role": "development",
+      "observations": 236,
+      "samples": 118,
+      "raw_actions_sha256": "c9d5ca2e319392486972e5712c61154056b636c70bec91973569bd6cba2a8f01"
+    },
+    {
+      "task": "stack",
+      "demo": 89,
+      "role": "development",
+      "observations": 258,
+      "samples": 129,
+      "raw_actions_sha256": "bea1730a0ad13c902c79d7e6b7bb2197f8a1b52528c8cab07b045018876b8114"
+    },
+    {
+      "task": "stack",
+      "demo": 90,
+      "role": "development",
+      "observations": 248,
+      "samples": 124,
+      "raw_actions_sha256": "ec530f4747930568be7e2f861c2ea661bd070d43aa0af5f0d145059725a47435"
+    },
+    {
+      "task": "stack",
+      "demo": 91,
+      "role": "development",
+      "observations": 239,
+      "samples": 120,
+      "raw_actions_sha256": "52b90b637902fcbda7a4889eb9852624f0455cce21f84412d2c56ebb7d5888cb"
+    },
+    {
+      "task": "stack",
+      "demo": 92,
+      "role": "development",
+      "observations": 256,
+      "samples": 128,
+      "raw_actions_sha256": "70151a2b872fb44e6821cb1aa795f467edf0a428aa32520ef0f5d71e3b07e2e4"
+    },
+    {
+      "task": "stack",
+      "demo": 93,
+      "role": "development",
+      "observations": 261,
+      "samples": 131,
+      "raw_actions_sha256": "376cbd50927dc0377a5c4a2393941d9cc5298405bb4df61eac7792a94a8cc749"
+    },
+    {
+      "task": "stack",
+      "demo": 94,
+      "role": "development",
+      "observations": 359,
+      "samples": 180,
+      "raw_actions_sha256": "009c31bf4231f6f5ae88cf47be81dfdd7785bf921cfe052223af2b64dfa4c808"
+    },
+    {
+      "task": "stack",
+      "demo": 95,
+      "role": "development",
+      "observations": 245,
+      "samples": 123,
+      "raw_actions_sha256": "e48524fc6d1c82fa6876f78e360461a6c85cb42513ad17f0dca3e3dbf94ba43c"
+    },
+    {
+      "task": "stack",
+      "demo": 96,
+      "role": "development",
+      "observations": 234,
+      "samples": 117,
+      "raw_actions_sha256": "6aecfc8b52789d96b451fdf3a1f3d5036ee0e21703d143caa921eef40992eb82"
+    },
+    {
+      "task": "stack",
+      "demo": 97,
+      "role": "development",
+      "observations": 229,
+      "samples": 115,
+      "raw_actions_sha256": "1cebbfa3c086047d2a7c4d16dca47aa30daf4b68173c28520da4894865653eb3"
+    },
+    {
+      "task": "stack",
+      "demo": 98,
+      "role": "development",
+      "observations": 279,
+      "samples": 140,
+      "raw_actions_sha256": "d9cfc8b55bcacf0a08e9ce3fce11c162e12502e6d92bd154138051eda91e3ca6"
+    },
+    {
+      "task": "stack",
+      "demo": 99,
+      "role": "development",
+      "observations": 263,
+      "samples": 132,
+      "raw_actions_sha256": "bbf6b091af82cafa04b2077e5000dbef1d5e3a4030dd27d1d5985d1e34fb75f9"
+    }
+  ],
+  "model_loaded": false,
+  "new_encoder_forwards": 0,
+  "simulation_steps": 0,
+  "elapsed_seconds": 131.51500000001397
+}

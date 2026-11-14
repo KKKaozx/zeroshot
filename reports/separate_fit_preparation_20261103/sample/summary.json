@@ -1,0 +1,102 @@
+{
+  "bridge": {
+    "shard": "bridge_data_v2-train.tfrecord-00000-of-01024",
+    "episodes": 7,
+    "empty_text_skipped": 2,
+    "sample_frames": 218,
+    "hz_nominal": 5,
+    "gripper_polarity": "open_positive",
+    "median_step_m": 0.01520402290469687,
+    "end_displacement_3p2s_m": {
+      "median": 0.10027103871107101,
+      "p90": 0.1818201243877411
+    },
+    "held_fraction_mean": 0.27293577981651373,
+    "texts": [
+      "Place the pot on the front edge of the table",
+      "close oven",
+      "move a yellow object from middle of the table to edge of the table",
+      "put banana in colander",
+      "put the red block on top of the blue block",
+      "remove the silver lid and put it to the left side of the table"
+    ]
+  },
+  "fractal": {
+    "shard": "fractal20220817_data-train.tfrecord-00000-of-01024",
+    "episodes": 3,
+    "empty_text_skipped": 0,
+    "sample_frames": 206,
+    "hz_nominal": 3,
+    "gripper_polarity": "close_positive",
+    "median_step_m": 0.018808783528259338,
+    "end_displacement_3p2s_m": {
+      "median": 0.12497833371162415,
+      "p90": 0.3178918957710266
+    },
+    "held_fraction_mean": 0.08009708737864078,
+    "texts": [
+      "close middle drawer",
+      "pick apple from white bowl",
+      "pick rxbar chocolate from bottom drawer and place on counter"
+    ]
+  },
+  "bc_z": {
+    "shard": "bc_z-train.tfrecord-00000-of-00512",
+    "episodes": 4,
+    "empty_text_skipped": 0,
+    "sample_frames": 252,
+    "hz_nominal": 10,
+    "gripper_polarity": "close_positive",
+    "median_step_m": 0.003698014282100256,
+    "end_displacement_3p2s_m": {
+      "median": 0.05353502184152603,
+      "p90": 0.17458386719226837
+    },
+    "held_fraction_mean": 0.1185515873015873,
+    "texts": [
+      "place apple in paper cup",
+      "place eraser in paper cup",
+      "wipe table surface with sponge",
+      "wipe tray with sponge"
+    ]
+  },
+  "language_table": {
+    "shard": "language_table-train.tfrecord-00000-of-01024",
+    "episodes": 13,
+    "empty_text_skipped": 0,
+    "sample_frames": 221,
+    "hz_nominal": 5,
+    "gripper_polarity": null,
+    "median_step_m": 0.03211603487079595,
+    "end_displacement_3p2s_m": {
+      "median": 0.12140783667564392,
+      "p90": 0.27319589257240295
+    },
+    "held_fraction_mean": 0.45899321266968324,
+    "texts": [
+      "adjust the heart to the diagonal left of the green circle",
+      "move blue triangle towards the top left",
+      "move the green star to the top left",
+      "move the yellow heart to the right side of the yellow hexagon",
+      "move the yellow hexagon towards the top left of the board",
+      "place your arm to the bottom left of the cube"
+    ]
+  },
+  "fanuc": {
+    "shard": "fanuc_manipulation-close_drawer.tfrecord-00000-of-00002",
+    "episodes": 10,
+    "empty_text_skipped": 0,
+    "sample_frames": 482,
+    "hz_nominal": 10,
+    "gripper_polarity": "unknown",
+    "median_step_m": 0.009999997913837433,
+    "end_displacement_3p2s_m": {
+      "median": 0.13654425740242004,
+      "p90": 0.28427058458328247
+    },
+    "held_fraction_mean": 0.17634854771784234,
+    "texts": [
+      "Close the drawer."
+    ]
+  }
+}

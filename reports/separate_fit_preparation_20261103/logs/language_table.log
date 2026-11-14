@@ -1,0 +1,106 @@
+language_table: shards read 1, episodes 20, frames 276
+language_table: shards read 2, episodes 40, frames 655
+language_table: shards read 3, episodes 60, frames 949
+language_table: shards read 4, episodes 80, frames 1264
+language_table: shards read 5, episodes 100, frames 1633
+language_table: shards read 6, episodes 120, frames 1928
+language_table: shards read 7, episodes 140, frames 2238
+language_table: shards read 8, episodes 160, frames 2548
+language_table: shards read 9, episodes 180, frames 2942
+language_table: shards read 10, episodes 200, frames 3187
+language_table: shards read 11, episodes 220, frames 3473
+language_table: shards read 12, episodes 240, frames 3786
+language_table: shards read 13, episodes 260, frames 4154
+language_table: shards read 14, episodes 280, frames 4474
+language_table: shards read 15, episodes 300, frames 4801
+language_table: shards read 16, episodes 320, frames 5080
+language_table: shards read 17, episodes 340, frames 5405
+language_table: shards read 18, episodes 360, frames 5717
+language_table: shards read 19, episodes 380, frames 5977
+language_table: shards read 20, episodes 400, frames 6239
+language_table: shards read 21, episodes 420, frames 6511
+language_table: shards read 22, episodes 440, frames 6849
+language_table: shards read 23, episodes 460, frames 7133
+language_table: shards read 24, episodes 480, frames 7518
+language_table: shards read 25, episodes 500, frames 7779
+language_table: shards read 26, episodes 520, frames 8159
+language_table: shards read 27, episodes 540, frames 8484
+language_table: shards read 28, episodes 560, frames 8837
+language_table: shards read 29, episodes 580, frames 9067
+language_table: shards read 30, episodes 600, frames 9372
+language_table: shards read 31, episodes 620, frames 9718
+language_table: shards read 32, episodes 640, frames 10071
+language_table: shards read 33, episodes 660, frames 10369
+language_table: shards read 34, episodes 680, frames 10608
+language_table: shards read 35, episodes 700, frames 10906
+language_table: shards read 36, episodes 720, frames 11196
+language_table: shards read 37, episodes 740, frames 11529
+language_table: shards read 38, episodes 760, frames 11895
+language_table: shards read 39, episodes 780, frames 12241
+language_table: shards read 40, episodes 800, frames 12516
+language_table: shards read 41, episodes 820, frames 12816
+language_table: shards read 42, episodes 840, frames 13181
+language_table: shards read 43, episodes 860, frames 13516
+language_table: shards read 44, episodes 880, frames 13816
+language_table: shards read 45, episodes 900, frames 14136
+language_table: shards read 46, episodes 920, frames 14552
+language_table: shards read 47, episodes 940, frames 14926
+language_table: shards read 48, episodes 960, frames 15241
+language_table: shards read 49, episodes 980, frames 15542
+language_table: shards read 50, episodes 1000, frames 15777
+language_table: shards read 51, episodes 1020, frames 16024
+language_table: shards read 52, episodes 1040, frames 16415
+language_table: shards read 53, episodes 1060, frames 16718
+language_table: shards read 54, episodes 1080, frames 17011
+language_table: shards read 55, episodes 1100, frames 17298
+language_table: shards read 56, episodes 1120, frames 17591
+language_table: shards read 57, episodes 1140, frames 17991
+language_table: shards read 58, episodes 1160, frames 18282
+language_table: shards read 59, episodes 1180, frames 18647
+language_table: shards read 60, episodes 1200, frames 18936
+language_table: shards read 61, episodes 1220, frames 19396
+{
+  "format": "separate-fit-inputs-v1",
+  "dataset": "language_table",
+  "spec": {
+    "root": "E:/dataset/language_table_0.1.0/0.1.0",
+    "pattern": "language_table-train.tfrecord-*",
+    "image": "steps/observation/rgb",
+    "text": "steps/observation/instruction",
+    "hz": 5,
+    "position": [
+      "steps/observation/effector_translation",
+      2,
+      2
+    ],
+    "gripper": null
+  },
+  "label": "future EEF displacement at 0.2..3.2 s (nominal clock, linear interpolation, held after end) + close-positive gripper",
+  "seed": 42,
+  "per_shard_cap": 20,
+  "episodes": {
+    "train": 1011,
+    "heldout": 187,
+    "read_but_unused": 22,
+    "skipped_no_text": 0
+  },
+  "train_frames": 15998,
+  "heldout_frames": 3009,
+  "unique_texts": 1125,
+  "heldout_texts_seen_in_train": 0.0918918918918919,
+  "end_displacement_m_median": {
+    "train": 0.08924976736307144,
+    "heldout": 0.09023179113864899
+  },
+  "held_fraction": 0.4771400010522439,
+  "training_updates": 8192,
+  "batch_size": 16,
+  "inputs_sha256": "a88bc28f3dc23fda483d1d9c593bc5c0f86c13f38c256374bf57cc0b3dc5854a",
+  "inputs_bytes": 755583137,
+  "plan_sha256": "3512450ae508101b35d58fa6b680bce79de1c9a7fad5dd6b3c610ab8229cf5dd",
+  "normalizer_sha256": "5c4bbcc91f6db036a124564c0f8650c3e8c9c5f2a6497eb1021517b3cf0be9d3",
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "libero_data_used": false,
+  "model_loaded": false,
+  "elapsed_seconds": 69.14000000001397
+}

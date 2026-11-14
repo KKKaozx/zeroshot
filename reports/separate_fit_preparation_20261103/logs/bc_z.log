@@ -1,0 +1,64 @@
+bc_z: shards read 1, episodes 20, frames 1586
+bc_z: shards read 2, episodes 40, frames 2968
+bc_z: shards read 3, episodes 60, frames 4438
+bc_z: shards read 4, episodes 80, frames 5773
+bc_z: shards read 5, episodes 100, frames 7157
+bc_z: shards read 6, episodes 120, frames 8415
+bc_z: shards read 7, episodes 140, frames 9642
+bc_z: shards read 8, episodes 160, frames 11194
+bc_z: shards read 9, episodes 180, frames 12621
+bc_z: shards read 10, episodes 200, frames 14131
+bc_z: shards read 11, episodes 220, frames 15405
+bc_z: shards read 12, episodes 240, frames 16690
+bc_z: shards read 13, episodes 260, frames 18156
+bc_z: shards read 14, episodes 280, frames 19491
+{
+  "format": "separate-fit-inputs-v1",
+  "dataset": "bc_z",
+  "spec": {
+    "root": "D:/ntu_related/dissertation/dataset/OpenX/bc_z_1.0.0/1.0.0",
+    "pattern": "bc_z-train.tfrecord-*",
+    "image": "steps/observation/image",
+    "text": "steps/observation/natural_language_instruction",
+    "hz": 10,
+    "position": [
+      "steps/observation/present/xyz",
+      3,
+      3
+    ],
+    "gripper": [
+      "steps/observation/present/sensed_close",
+      1,
+      0,
+      "close_positive"
+    ]
+  },
+  "label": "future EEF displacement at 0.2..3.2 s (nominal clock, linear interpolation, held after end) + close-positive gripper",
+  "seed": 42,
+  "per_shard_cap": 20,
+  "episodes": {
+    "train": 233,
+    "heldout": 42,
+    "read_but_unused": 5,
+    "skipped_no_text": 0
+  },
+  "train_frames": 16000,
+  "heldout_frames": 3082,
+  "unique_texts": 79,
+  "heldout_texts_seen_in_train": 0.875,
+  "end_displacement_m_median": {
+    "train": 0.08243489265441895,
+    "heldout": 0.08156615495681763
+  },
+  "held_fraction": 0.1208435960591133,
+  "training_updates": 8192,
+  "batch_size": 16,
+  "inputs_sha256": "a083ec083f1a19e549ca99bbe71721353beff55bfea07450206eedfcfe590f61",
+  "inputs_bytes": 654647928,
+  "plan_sha256": "eff46522f2180b73a9ee921be2fe94446fb68c2508f3e51f3717ca08419680b6",
+  "normalizer_sha256": "d85271eab20d09c4a4a41070b5420d7b360afa3177843615c1d80717b7e5956f",
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "libero_data_used": false,
+  "model_loaded": false,
+  "elapsed_seconds": 30.18800000002375
+}

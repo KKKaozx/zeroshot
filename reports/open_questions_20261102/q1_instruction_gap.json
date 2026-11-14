@@ -1,0 +1,155 @@
+{
+  "bridge_train_unique": 842,
+  "bridge_dev_unique": 59,
+  "libero_unique": 112,
+  "feature": {
+    "mean": "masked mean of CLIP last_hidden_state (what the policy readout pools)",
+    "pooled": "CLIP pooler_output"
+  },
+  "bridge_dev": {
+    "exact_match_fraction": 0.3559322033898305,
+    "mean": {
+      "nearest_cosine_mean": 0.9198768138885498,
+      "nearest_cosine_p10": 0.8095948457717895,
+      "nearest_cosine_excluding_identical_mean": 0.8735924363136292
+    },
+    "examples_lowest": [
+      {
+        "instruction": "touched the cloth",
+        "nearest_bridge": "unfold the cloth",
+        "cosine": 0.651
+      },
+      {
+        "instruction": "take the brown thing out of the drawer and put on the left side of the table",
+        "nearest_bridge": "put the brown basket in the silver pot at the bottom right burner",
+        "cosine": 0.711
+      },
+      {
+        "instruction": "pick the blue doll to the bottom middle and moved the red pot behind",
+        "nearest_bridge": "put the blue object on the bottom left burner",
+        "cosine": 0.763
+      },
+      {
+        "instruction": "pick up box cutter and put into drawer",
+        "nearest_bridge": "pick up scissors and put into drawer",
+        "cosine": 0.766
+      },
+      {
+        "instruction": "move a pan",
+        "nearest_bridge": "move something",
+        "cosine": 0.785
+      }
+    ],
+    "examples_median": [
+      {
+        "instruction": "move the orange cloth to the bottom right corner of the table",
+        "nearest_bridge": "Move the orange cloth to the far left edge of the table",
+        "cosine": 0.955
+      },
+      {
+        "instruction": "move the green cloth to the upper right corner of the stove",
+        "nearest_bridge": "move the green cloth to the left corner of the table",
+        "cosine": 0.956
+      },
+      {
+        "instruction": "fold the cloth half from bottom left to the top right",
+        "nearest_bridge": "fold the cloth from bottom left to top right",
+        "cosine": 0.956
+      }
+    ],
+    "pooled": {
+      "nearest_cosine_mean": 0.888230562210083,
+      "nearest_cosine_p10": 0.7197003602981568,
+      "nearest_cosine_excluding_identical_mean": 0.8378910422325134
+    },
+    "word_coverage": 0.9847826086956522,
+    "unseen_words": [
+      "berry",
+      "bottm",
+      "drag",
+      "drycleaner",
+      "half",
+      "straw",
+      "touched"
+    ]
+  },
+  "libero": {
+    "exact_match_fraction": 0.0,
+    "mean": {
+      "nearest_cosine_mean": 0.7409623861312866,
+      "nearest_cosine_p10": 0.6759112536907196,
+      "nearest_cosine_excluding_identical_mean": 0.7409623861312866
+    },
+    "examples_lowest": [
+      {
+        "instruction": "stack the black bowl at the front on the black bowl in the middle",
+        "nearest_bridge": "Put the bowl near the two green items.",
+        "cosine": 0.564
+      },
+      {
+        "instruction": "stack the middle black bowl on the back black bowl",
+        "nearest_bridge": "Put the bowl on the orange rectangle.",
+        "cosine": 0.585
+      },
+      {
+        "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "nearest_bridge": "Pick up the pot and place it on the left of the yellow bottle",
+        "cosine": 0.656
+      },
+      {
+        "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+        "nearest_bridge": "Put the pot on the bottom right of the stove.",
+        "cosine": 0.661
+      },
+      {
+        "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+        "nearest_bridge": "put the white object in the right burner",
+        "cosine": 0.661
+      }
+    ],
+    "examples_median": [
+      {
+        "instruction": "pick up the book and place it in the back compartment of the caddy",
+        "nearest_bridge": "pick up the lid and put it on the bottom right corner of the counter",
+        "cosine": 0.728
+      },
+      {
+        "instruction": "pick up the black bowl on the stove and place it on the plate",
+        "nearest_bridge": "Pick up the pot and place it on the left of the yellow cloth",
+        "cosine": 0.728
+      },
+      {
+        "instruction": "pick up the orange juice and put it in the basket",
+        "nearest_bridge": "Put the orange in the pot.",
+        "cosine": 0.729
+      }
+    ],
+    "pooled": {
+      "nearest_cosine_mean": 0.6689138412475586,
+      "nearest_cosine_p10": 0.5601934969425202,
+      "nearest_cosine_excluding_identical_mean": 0.6689138412475586
+    },
+    "word_coverage": 0.9433962264150944,
+    "unseen_words": [
+      "alphabet",
+      "bbq",
+      "butter",
+      "caddy",
+      "compartment",
+      "cookie",
+      "cream",
+      "dressing",
+      "frying",
+      "juice",
+      "ketchup",
+      "milk",
+      "moka",
+      "pots",
+      "pudding",
+      "ramekin",
+      "salad",
+      "them",
+      "wine"
+    ]
+  }
+}

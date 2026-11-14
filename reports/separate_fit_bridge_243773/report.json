@@ -1,0 +1,48 @@
+{
+  "execution_complete": true,
+  "dataset": "bridge",
+  "libero_data_used": false,
+  "formal_matrix_admitted": false,
+  "optimizer_updates": 8192,
+  "encoder_updates": 0,
+  "proprio_inputs": "all zero",
+  "errors": [],
+  "new_frames_encoded": 19032,
+  "encoding_seconds": 295.01956504723057,
+  "initial_state_sha256": "43e558ef72f905c237aeaeab0805beddfef578611fff400c2ce8aec0df972430",
+  "final_state_sha256": "11628b37201e73527e79a5914e0ab1817c5abc6334f45507b25059aef00de45b",
+  "policy_sha256": "73db9e2c4a1ec84b9a3a0860c213c0813a50a8c2682152f18a389c977f52ddaa",
+  "metrics": {
+    "train": {
+      "endpoint_error_m": 0.09786833077669144,
+      "no_motion_error_m": 0.09250049293041229,
+      "train_mean_error_m": 0.09327254667510519,
+      "ratio_to_no_motion": 1.058030366897583,
+      "ratio_to_train_mean": 1.0492726345040697,
+      "direction_cosine": 0.48635134100914,
+      "moving_windows": 113,
+      "windows": 128,
+      "draws": 3,
+      "dims": 3,
+      "gripper_accuracy": 0.86083984375,
+      "scope": "Offline in-dataset only; no task success, no checkpoint selection"
+    },
+    "heldout": {
+      "endpoint_error_m": 0.1323925256729126,
+      "no_motion_error_m": 0.10425162315368652,
+      "train_mean_error_m": 0.10450606864968262,
+      "ratio_to_no_motion": 1.269932508468628,
+      "ratio_to_train_mean": 1.266840551783733,
+      "direction_cosine": 0.27906519174575806,
+      "moving_windows": 118,
+      "windows": 128,
+      "draws": 3,
+      "dims": 3,
+      "gripper_accuracy": 0.71044921875,
+      "scope": "Offline in-dataset only; no task success, no checkpoint selection"
+    }
+  },
+  "peak_reserved_gib": 22.51171875,
+  "elapsed_seconds": 1500.2955387639813,
+  "elapsed_scope": "After CPU admission; includes loading/encoding/training/offline sampling; before final verifier/ZIP"
+}

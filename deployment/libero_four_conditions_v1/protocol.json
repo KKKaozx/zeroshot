@@ -1,0 +1,73 @@
+{
+  "format": "libero-four-conditions-protocol-v1",
+  "date": "2026-11-12",
+  "purpose": "Four language-augmentation conditions within LIBERO (teacher email 8, priority 1); target-supervised, not zero-shot",
+  "plan": "docs/LIBERO_FOUR_CONDITIONS_PLAN_20261108.md",
+  "suites": [
+    "libero_spatial",
+    "libero_object",
+    "libero_goal",
+    "libero_10"
+  ],
+  "conditions": {
+    "none": "original instruction, original actions",
+    "paraphrase": "uniform over original + 5 training paraphrases, original actions",
+    "counterfactual": "with p=0.2 a donor instruction impossible in this scene (scheme a), target = zero motion + hold current gripper for all 16 steps; otherwise original",
+    "combined": "counterfactual with p=0.2 as above; otherwise paraphrase choice"
+  },
+  "p_counterfactual": 0.2,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "pairing": "same batch plan and same counterfactual/paraphrase/donor random numbers across the four conditions for a given seed",
+  "paraphrase_bank": "reports/libero_paraphrase_bank_20261112/libero_paraphrase_bank_v1.json (user confirmed 2026-11-12); only the 5 training paraphrases are in this package",
+  "counterfactual_table": "reports/libero_counterfactual_table_20261112/counterfactual_table_v1.json (scheme a, user 2026-11-12)",
+  "updates": {
+    "libero_spatial": 60000,
+    "libero_object": 60000,
+    "libero_goal": 60000,
+    "libero_10": 110000
+  },
+  "updates_source": "pilot job 1733730 chose 60k; LIBERO-10 110k = same passes (user 2026-11-12)",
+  "online_encoding_suites": [
+    "libero_10"
+  ],
+  "feature_bank": "Spatial/Object/Goal: all DINO tokens encoded once per job, fp16 on the A40 (30-36 GiB). LIBERO-10: first 66,000 of 137,590 frames encoded once (about 32 GiB), the rest encoded on the fly each update (fp32 then fp16, same numerics)",
+  "demos_per_task": 50,
+  "all_demos_train": true,
+  "target_supervised": true,
+  "zero_shot": false,
+  "checkpoint": "policy_final.pt only; latest.pt every 5000 updates for resume, deleted after completion",
+  "model": {
+    "context_dim": 1024,
+    "text_dim": 768,
+    "adapter_layers": 8,
+    "attention_dim": 512,
+    "heads": 8,
+    "dropout": 0.1,
+    "down_dims": [
+      256,
+      512,
+      1024
+    ],
+    "step_embed_dim": 128
+  },
+  "inputs": "agentview_rgb raw OpenGL 128, flip once, 224 bilinear; CLIP text of the task instruction; 7 joints + 2 fingers standardised",
+  "action_contract": "native_osc_pose7_close_positive_20hz_v1",
+  "observation_alignment": "obs[i] is post action[i], so the first target is action[i+1]",
+  "chunk_size": 16,
+  "execute_before_reobserve": 4,
+  "batch_size": 16,
+  "optimizer": "Adam lr 1e-4, no decay, clip norm 1.0",
+  "dino_assets": "dinov2_large_frozen_assets_20261023",
+  "clip_assets": "baseline_setup/clip-vit-large-patch14-v1",
+  "local_dino_assets": "D:/ntu_related/dissertation/Zero_shot/baselines/dinov2_large_frozen_assets_20261023",
+  "local_clip_assets": "D:/ntu_related/dissertation/hf_cache/models--openai--clip-vit-large-patch14/snapshots/32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "gpu_bank_frames": {
+    "libero_10": 66000
+  },
+  "output_folder": "libero-4cond-v1",
+  "cluster_limits": "QOS msc: at most 5 submitted and 2 running jobs per user, 2 A40s, 40 GiB memory per A40"
+}

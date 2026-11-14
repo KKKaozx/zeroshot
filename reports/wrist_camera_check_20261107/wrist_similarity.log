@@ -1,0 +1,76 @@
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s]Loading weights:  17%|¨€¨ƒ        | 34/196 [00:00<00:00, 330.51it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 196/196 [00:00<00:00, 992.97it/s]
+[transformers] [1mCLIPTextModel LOAD REPORT[0m from: D:\ntu_related\dissertation\hf_cache\models--openai--clip-vit-large-patch14\snapshots\32bd64288804d66eefd0ccbe215aa642df71cc41
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+vision_model.encoder.layers.{0...23}.layer_norm2.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.bias              | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.weight            | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.weight            | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+vision_model.embeddings.class_embedding                        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.weight | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.weight        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm2.weight        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.bias              | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+visual_projection.weight                                       | UNEXPECTED |  | 
+logit_scale                                                    | UNEXPECTED |  | 
+vision_model.pre_layrnorm.bias                                 | UNEXPECTED |  | 
+vision_model.post_layernorm.bias                               | UNEXPECTED |  | 
+vision_model.embeddings.patch_embedding.weight                 | UNEXPECTED |  | 
+vision_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_projection.weight                                         | UNEXPECTED |  | 
+vision_model.post_layernorm.weight                             | UNEXPECTED |  | 
+vision_model.pre_layrnorm.weight                               | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   7%|¨ƒ         | 29/439 [00:00<00:01, 264.37it/s]Loading weights:  30%|¨€¨€¨€       | 133/439 [00:00<00:00, 700.37it/s]Loading weights:  47%|¨€¨€¨€¨€¨ƒ     | 205/439 [00:00<00:00, 388.36it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 256/439 [00:00<00:00, 325.31it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 555.50it/s]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794030063.166944   30904 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794030065.864120   30904 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794030067.110460   30904 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1794030068.371085   21432 tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+EMBEDDED fanuc
+EMBEDDED libero
+EMBEDDED viola_sim
+{
+ "rule": "docs/WRIST_VIEW_SIMILARITY_CHECK_20261107.md",
+ "bank_size": 2000,
+ "method": "mean over query frames of nearest-neighbour DINO CLS cosine (same as q6)",
+ "cross": {
+  "external": {
+   "libero_to_fanuc": 0.4196700155735016,
+   "fanuc_to_libero": 0.45019787549972534,
+   "libero_to_viola_sim": 0.7059332728385925
+  },
+  "wrist": {
+   "libero_to_fanuc": 0.2804400324821472,
+   "fanuc_to_libero": 0.2511265277862549,
+   "libero_to_viola_sim": 0.5364153981208801
+  }
+ },
+ "self": {
+  "external": {
+   "fanuc": 0.8546185493469238,
+   "libero": 0.9489495158195496,
+   "viola_sim": 0.9441192746162415
+  },
+  "wrist": {
+   "fanuc": 0.7173384428024292,
+   "libero": 0.8634150624275208,
+   "viola_sim": 0.831250011920929
+  }
+ },
+ "wrist_minus_external_libero_to_fanuc": -0.13922998309135437,
+ "wrist_clearly_closer": false
+}
+WRITTEN D:\ntu_related\dissertation\Zero_shot\reports\wrist_camera_check_20261107\wrist_similarity.json

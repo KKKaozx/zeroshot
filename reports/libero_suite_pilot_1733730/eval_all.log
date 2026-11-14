@@ -1,0 +1,534 @@
+=== eval 30000 start Wed Nov 11 14:07:06     2026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   9%|¨         | 40/439 [00:00<00:01, 370.58it/s]Loading weights:  18%|¨€¨‚        | 78/439 [00:00<00:01, 288.85it/s]Loading weights:  25%|¨€¨€¨…       | 108/439 [00:00<00:01, 257.26it/s]Loading weights:  33%|¨€¨€¨€¨†      | 146/439 [00:00<00:00, 296.16it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 761.85it/s]
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 148, in <module>
+    main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in main
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in <listcomp>
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\problems\libero_living_room_tabletop_manipulation.py", line 42, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\bddl_base_domain.py", line 135, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\manipulation\manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\robot_env.py", line 214, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 137, in __init__
+    self._initialize_sim()
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 230, in _initialize_sim
+    self.sim = MjSim.from_xml_string(xml)
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\utils\binding_utils.py", line 1072, in from_xml_string
+    model = mujoco.MjModel.from_xml_string(xml)
+ValueError: Error: engine error: Could not allocate memory
+RETRY 30000 task 8 (parallel 10 failed)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   7%|¨ƒ         | 31/439 [00:00<00:01, 281.60it/s]Loading weights:  15%|¨€¨…        | 64/439 [00:00<00:01, 287.74it/s]Loading weights:  34%|¨€¨€¨€¨†      | 148/439 [00:00<00:00, 521.65it/s]Loading weights:  61%|¨€¨€¨€¨€¨€¨€    | 266/439 [00:00<00:00, 728.04it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 859.43it/s]
+TASK 8 episodes 0-4: 0/5 success  118 s
+TASK 8 episodes 5-9: 3/5 success  218 s
+TASK 8 episodes 10-14: 1/5 success  334 s
+TASK 8 episodes 15-19: 2/5 success  444 s
+TASK 8 episodes 20-24: 2/5 success  552 s
+TASK 8 episodes 25-29: 2/5 success  664 s
+TASK 8 episodes 30-34: 0/5 success  784 s
+TASK 8 episodes 35-39: 2/5 success  895 s
+TASK 8 episodes 40-44: 3/5 success  1000 s
+TASK 8 episodes 45-49: 1/5 success  1116 s
+TASK_DONE 8 LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate 16/50
+EVALUATED 81/450 (18.0%) over 9 tasks
+PARALLEL 30000 task 8 = 5
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   9%|¨         | 39/439 [00:00<00:01, 359.96it/s]Loading weights:  17%|¨€¨ƒ        | 75/439 [00:00<00:01, 325.23it/s]Loading weights:  26%|¨€¨€¨„       | 113/439 [00:00<00:00, 347.48it/s]Loading weights:  34%|¨€¨€¨€¨…      | 151/439 [00:00<00:00, 350.77it/s]Loading weights:  43%|¨€¨€¨€¨€¨†     | 187/439 [00:00<00:00, 306.99it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 717.30it/s]
+TASK 9 episodes 0-9: 1/10 success  149 s
+TASK 9 episodes 10-19: 0/10 success  304 s
+TASK 9 episodes 20-29: 1/10 success  455 s
+TASK 9 episodes 30-39: 0/10 success  609 s
+TASK 9 episodes 40-49: 1/10 success  759 s
+TASK_DONE 9 STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy 3/50
+EVALUATED 84/500 (16.8%) over 10 tasks
+WARNING: Nan, Inf or huge value in QACC at DOF 13. The simulation is unstable. Time = 5.6900.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.5240.
+
+PARALLEL 30000 task 9 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   8%|¨‚         | 36/439 [00:00<00:01, 331.24it/s]Loading weights:  16%|¨€¨ƒ        | 72/439 [00:00<00:01, 342.60it/s]Loading weights:  24%|¨€¨€¨…       | 107/439 [00:00<00:01, 321.95it/s]Loading weights:  33%|¨€¨€¨€¨†      | 147/439 [00:00<00:00, 350.21it/s]Loading weights:  43%|¨€¨€¨€¨€¨†     | 187/439 [00:00<00:00, 357.08it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 691.95it/s]
+EVALUATED 84/500 (16.8%) over 10 tasks
+=== eval 30000 done Wed Nov 11 14:40:19     2026
+=== eval 60000 start Wed Nov 11 14:40:19     2026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   5%|¨„         | 22/439 [00:00<00:02, 188.85it/s]Loading weights:  10%|¨€         | 46/439 [00:00<00:01, 206.09it/s]Loading weights:  33%|¨€¨€¨€¨†      | 147/439 [00:00<00:00, 545.20it/s]Loading weights:  46%|¨€¨€¨€¨€¨ƒ     | 204/439 [00:00<00:00, 416.27it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 715.83it/s]
+TASK 0 episodes 0-9: 6/10 success  145 s
+TASK 0 episodes 10-19: 4/10 success  297 s
+TASK 0 episodes 20-29: 2/10 success  454 s
+TASK 0 episodes 30-39: 7/10 success  596 s
+TASK 0 episodes 40-49: 2/10 success  753 s
+TASK_DONE 0 KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it 21/50
+EVALUATED 21/50 (42.0%) over 1 tasks
+PARALLEL 60000 task 0 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  11%|¨€         | 47/439 [00:00<00:00, 467.06it/s]Loading weights:  21%|¨€¨€¨‡       | 94/439 [00:00<00:00, 438.67it/s]Loading weights:  31%|¨€¨€¨€¨‡      | 138/439 [00:00<00:00, 427.14it/s]Loading weights:  41%|¨€¨€¨€¨€      | 181/439 [00:00<00:00, 398.70it/s]Loading weights:  51%|¨€¨€¨€¨€¨€     | 222/439 [00:00<00:00, 319.73it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 670.39it/s]
+TASK 1 episodes 0-9: 2/10 success  161 s
+TASK 1 episodes 10-19: 3/10 success  315 s
+TASK 1 episodes 20-29: 1/10 success  481 s
+TASK 1 episodes 30-39: 1/10 success  641 s
+TASK 1 episodes 40-49: 2/10 success  803 s
+TASK_DONE 1 KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it 9/50
+EVALUATED 30/100 (30.0%) over 2 tasks
+PARALLEL 60000 task 1 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  12%|¨€¨‡        | 53/439 [00:00<00:00, 511.81it/s]Loading weights:  26%|¨€¨€¨„       | 115/439 [00:00<00:00, 569.50it/s]Loading weights:  39%|¨€¨€¨€¨      | 172/439 [00:00<00:00, 371.16it/s]Loading weights:  49%|¨€¨€¨€¨€¨     | 215/439 [00:00<00:00, 345.73it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 663.60it/s]
+TASK 2 episodes 0-9: 7/10 success  133 s
+TASK 2 episodes 10-19: 9/10 success  253 s
+TASK 2 episodes 20-29: 9/10 success  377 s
+TASK 2 episodes 30-39: 9/10 success  499 s
+TASK 2 episodes 40-49: 9/10 success  623 s
+TASK_DONE 2 KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet 43/50
+EVALUATED 73/150 (48.7%) over 3 tasks
+PARALLEL 60000 task 2 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   6%|¨„         | 26/439 [00:00<00:01, 243.73it/s]Loading weights:  12%|¨€¨‡        | 52/439 [00:00<00:01, 232.96it/s]Loading weights:  19%|¨€¨        | 84/439 [00:00<00:01, 248.69it/s]Loading weights:  40%|¨€¨€¨€¨      | 174/439 [00:00<00:00, 479.23it/s]Loading weights:  51%|¨€¨€¨€¨€¨€     | 224/439 [00:00<00:00, 466.24it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 715.20it/s]
+TASK 3 episodes 0-9: 3/10 success  163 s
+TASK 3 episodes 10-19: 2/10 success  344 s
+TASK 3 episodes 20-29: 2/10 success  517 s
+TASK 3 episodes 30-39: 4/10 success  687 s
+TASK 3 episodes 40-49: 4/10 success  848 s
+TASK_DONE 3 KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet 15/50
+EVALUATED 88/200 (44.0%) over 4 tasks
+PARALLEL 60000 task 3 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   7%|¨ƒ         | 31/439 [00:00<00:01, 275.07it/s]Loading weights:  18%|¨€¨‚        | 81/439 [00:00<00:00, 363.44it/s]Loading weights:  28%|¨€¨€¨‚       | 122/439 [00:00<00:00, 381.78it/s]Loading weights:  46%|¨€¨€¨€¨€¨„     | 203/439 [00:00<00:00, 541.96it/s]Loading weights:  59%|¨€¨€¨€¨€¨€¨    | 259/439 [00:00<00:00, 467.40it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 743.39it/s]
+TASK 4 episodes 0-9: 5/10 success  134 s
+TASK 4 episodes 10-19: 6/10 success  269 s
+TASK 4 episodes 20-29: 5/10 success  406 s
+TASK 4 episodes 30-39: 6/10 success  537 s
+TASK 4 episodes 40-49: 10/10 success  658 s
+TASK_DONE 4 KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet 32/50
+EVALUATED 120/250 (48.0%) over 5 tasks
+PARALLEL 60000 task 4 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   8%|¨‚         | 33/439 [00:00<00:01, 316.92it/s]Loading weights:  15%|¨€¨…        | 65/439 [00:00<00:01, 315.48it/s]Loading weights:  22%|¨€¨€¨‡       | 97/439 [00:00<00:01, 261.28it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 142/439 [00:00<00:00, 325.97it/s]Loading weights:  46%|¨€¨€¨€¨€¨„     | 202/439 [00:00<00:00, 413.02it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 679.38it/s]
+TASK 5 episodes 0-9: 5/10 success  131 s
+TASK 5 episodes 10-19: 6/10 success  257 s
+TASK 5 episodes 20-29: 6/10 success  386 s
+TASK 5 episodes 30-39: 6/10 success  531 s
+TASK 5 episodes 40-49: 9/10 success  654 s
+TASK_DONE 5 KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet 32/50
+EVALUATED 152/300 (50.7%) over 6 tasks
+PARALLEL 60000 task 5 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   8%|¨‚         | 34/439 [00:00<00:01, 329.88it/s]Loading weights:  15%|¨€¨„        | 67/439 [00:00<00:01, 285.83it/s]Loading weights:  26%|¨€¨€¨„       | 115/439 [00:00<00:00, 362.68it/s]Loading weights:  35%|¨€¨€¨€¨…      | 153/439 [00:00<00:00, 367.69it/s]Loading weights:  44%|¨€¨€¨€¨€¨†     | 192/439 [00:00<00:00, 370.57it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨„    | 245/439 [00:00<00:00, 421.34it/s]Loading weights:  96%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 420/439 [00:00<00:00, 842.52it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 594.09it/s]
+TASK 6 episodes 0-9: 6/10 success  139 s
+TASK 6 episodes 10-19: 8/10 success  267 s
+TASK 6 episodes 20-29: 2/10 success  415 s
+TASK 6 episodes 30-39: 3/10 success  560 s
+TASK 6 episodes 40-49: 5/10 success  701 s
+TASK_DONE 6 KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf 24/50
+EVALUATED 176/350 (50.3%) over 7 tasks
+PARALLEL 60000 task 6 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  24%|¨€¨€¨…       | 106/439 [00:00<00:00, 991.95it/s]Loading weights:  47%|¨€¨€¨€¨€¨ƒ     | 206/439 [00:00<00:00, 891.47it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 296/439 [00:00<00:00, 731.59it/s]Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 372/439 [00:00<00:00, 592.80it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 743.96it/s]
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 148, in <module>
+    main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in main
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in <listcomp>
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\problems\libero_living_room_tabletop_manipulation.py", line 42, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\bddl_base_domain.py", line 135, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\manipulation\manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\robot_env.py", line 214, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 137, in __init__
+    self._initialize_sim()
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 230, in _initialize_sim
+    self.sim = MjSim.from_xml_string(xml)
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\utils\binding_utils.py", line 1072, in from_xml_string
+    model = mujoco.MjModel.from_xml_string(xml)
+ValueError: Error: engine error: Could not allocate memory
+RETRY 60000 task 7 (parallel 10 failed)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  24%|¨€¨€¨†       | 104/439 [00:00<00:00, 939.87it/s]Loading weights:  45%|¨€¨€¨€¨€¨„     | 198/439 [00:00<00:00, 859.11it/s]Loading weights:  65%|¨€¨€¨€¨€¨€¨€¨…   | 285/439 [00:00<00:00, 787.71it/s]Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 365/439 [00:00<00:00, 729.65it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 767.34it/s]
+TASK 7 episodes 0-4: 0/5 success  113 s
+TASK 7 episodes 5-9: 1/5 success  222 s
+TASK 7 episodes 10-14: 2/5 success  327 s
+TASK 7 episodes 15-19: 1/5 success  436 s
+TASK 7 episodes 20-24: 1/5 success  547 s
+TASK 7 episodes 25-29: 4/5 success  645 s
+TASK 7 episodes 30-34: 3/5 success  756 s
+TASK 7 episodes 35-39: 1/5 success  882 s
+TASK 7 episodes 40-44: 2/5 success  991 s
+TASK 7 episodes 45-49: 0/5 success  1106 s
+TASK_DONE 7 LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket 15/50
+EVALUATED 191/400 (47.8%) over 8 tasks
+PARALLEL 60000 task 7 = 5
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  29%|¨€¨€¨‚       | 126/439 [00:00<00:00, 1202.58it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨ƒ    | 247/439 [00:00<00:00, 775.55it/s] Loading weights:  76%|¨€¨€¨€¨€¨€¨€¨€¨„  | 333/439 [00:00<00:00, 676.75it/s]Loading weights:  93%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨†| 408/439 [00:00<00:00, 682.06it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 736.77it/s]
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 148, in <module>
+    main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in main
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in <listcomp>
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\problems\libero_living_room_tabletop_manipulation.py", line 42, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\bddl_base_domain.py", line 135, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\manipulation\manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\robot_env.py", line 214, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 137, in __init__
+    self._initialize_sim()
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 230, in _initialize_sim
+    self.sim = MjSim.from_xml_string(xml)
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\utils\binding_utils.py", line 1072, in from_xml_string
+    model = mujoco.MjModel.from_xml_string(xml)
+ValueError: Error: engine error: Could not allocate memory
+RETRY 60000 task 8 (parallel 10 failed)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  10%|¨€         | 44/439 [00:00<00:00, 409.82it/s]Loading weights:  26%|¨€¨€¨„       | 114/439 [00:00<00:00, 513.30it/s]Loading weights:  38%|¨€¨€¨€¨‚      | 165/439 [00:00<00:00, 365.63it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 1008.88it/s]
+TASK 8 episodes 0-4: 2/5 success  104 s
+TASK 8 episodes 5-9: 0/5 success  220 s
+TASK 8 episodes 10-14: 3/5 success  320 s
+TASK 8 episodes 15-19: 2/5 success  424 s
+TASK 8 episodes 20-24: 0/5 success  541 s
+TASK 8 episodes 25-29: 1/5 success  651 s
+TASK 8 episodes 30-34: 2/5 success  760 s
+TASK 8 episodes 35-39: 2/5 success  866 s
+TASK 8 episodes 40-44: 1/5 success  977 s
+TASK 8 episodes 45-49: 1/5 success  1090 s
+TASK_DONE 8 LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate 14/50
+EVALUATED 205/450 (45.6%) over 9 tasks
+PARALLEL 60000 task 8 = 5
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  17%|¨€¨ƒ        | 73/439 [00:00<00:00, 686.84it/s]Loading weights:  44%|¨€¨€¨€¨€¨…     | 194/439 [00:00<00:00, 964.52it/s]Loading weights:  66%|¨€¨€¨€¨€¨€¨€¨ƒ   | 291/439 [00:00<00:00, 531.71it/s]Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨„ | 375/439 [00:00<00:00, 610.57it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 732.85it/s]
+TASK 9 episodes 0-9: 1/10 success  148 s
+TASK 9 episodes 10-19: 0/10 success  300 s
+TASK 9 episodes 20-29: 0/10 success  453 s
+TASK 9 episodes 30-39: 1/10 success  602 s
+TASK 9 episodes 40-49: 1/10 success  754 s
+TASK_DONE 9 STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy 3/50
+EVALUATED 208/500 (41.6%) over 10 tasks
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.5240.
+
+PARALLEL 60000 task 9 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  36%|¨€¨€¨€¨„      | 158/439 [00:00<00:00, 1484.09it/s]Loading weights:  70%|¨€¨€¨€¨€¨€¨€¨   | 307/439 [00:00<00:00, 742.99it/s] Loading weights:  91%|¨€¨€¨€¨€¨€¨€¨€¨€¨€ | 400/439 [00:00<00:00, 707.43it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 829.73it/s]
+EVALUATED 208/500 (41.6%) over 10 tasks
+=== eval 60000 done Wed Nov 11 17:00:47     2026
+=== eval 90000 start Wed Nov 11 17:00:47     2026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  14%|¨€¨…        | 62/439 [00:00<00:00, 611.86it/s]Loading weights:  49%|¨€¨€¨€¨€¨     | 217/439 [00:00<00:00, 1106.58it/s]Loading weights:  74%|¨€¨€¨€¨€¨€¨€¨€¨…  | 327/439 [00:00<00:00, 759.39it/s] Loading weights:  94%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨…| 412/439 [00:00<00:00, 714.11it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 803.29it/s]
+TASK 0 episodes 0-9: 4/10 success  144 s
+TASK 0 episodes 10-19: 6/10 success  285 s
+TASK 0 episodes 20-29: 4/10 success  434 s
+TASK 0 episodes 30-39: 1/10 success  595 s
+TASK 0 episodes 40-49: 2/10 success  752 s
+TASK_DONE 0 KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it 17/50
+EVALUATED 17/50 (34.0%) over 1 tasks
+PARALLEL 90000 task 0 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   9%|¨         | 41/439 [00:00<00:00, 402.78it/s]Loading weights:  19%|¨€¨‚        | 82/439 [00:00<00:00, 364.23it/s]Loading weights:  43%|¨€¨€¨€¨€¨†     | 188/439 [00:00<00:00, 660.04it/s]Loading weights:  59%|¨€¨€¨€¨€¨€¨‚    | 257/439 [00:00<00:00, 537.97it/s]Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 363/439 [00:00<00:00, 665.08it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 722.93it/s]
+TASK 1 episodes 0-9: 2/10 success  157 s
+TASK 1 episodes 10-19: 4/10 success  299 s
+TASK 1 episodes 20-29: 3/10 success  447 s
+TASK 1 episodes 30-39: 6/10 success  584 s
+TASK 1 episodes 40-49: 4/10 success  731 s
+TASK_DONE 1 KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it 19/50
+EVALUATED 36/100 (36.0%) over 2 tasks
+PARALLEL 90000 task 1 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 139/439 [00:00<00:00, 1348.98it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 274/439 [00:00<00:00, 588.56it/s] Loading weights:  88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 388/439 [00:00<00:00, 693.22it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 763.03it/s]
+TASK 2 episodes 0-9: 2/10 success  153 s
+TASK 2 episodes 10-19: 3/10 success  302 s
+TASK 2 episodes 20-29: 3/10 success  449 s
+TASK 2 episodes 30-39: 5/10 success  587 s
+TASK 2 episodes 40-49: 3/10 success  735 s
+TASK_DONE 2 KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet 16/50
+EVALUATED 52/150 (34.7%) over 3 tasks
+PARALLEL 90000 task 2 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  29%|¨€¨€¨       | 129/439 [00:00<00:00, 1263.42it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 256/439 [00:00<00:00, 707.22it/s] Loading weights:  79%|¨€¨€¨€¨€¨€¨€¨€¨  | 349/439 [00:00<00:00, 755.91it/s]Loading weights:  99%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨| 434/439 [00:00<00:00, 736.64it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 771.00it/s]
+TASK 3 episodes 0-9: 9/10 success  1572 s
+TASK 3 episodes 10-19: 7/10 success  1704 s
+TASK 3 episodes 20-29: 6/10 success  1846 s
+TASK 3 episodes 30-39: 8/10 success  1974 s
+TASK 3 episodes 40-49: 6/10 success  2117 s
+TASK_DONE 3 KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet 36/50
+EVALUATED 88/200 (44.0%) over 4 tasks
+PARALLEL 90000 task 3 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  31%|¨€¨€¨€¨‡      | 138/439 [00:00<00:00, 1358.36it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 274/439 [00:00<00:00, 625.00it/s] Loading weights:  81%|¨€¨€¨€¨€¨€¨€¨€¨€¨‡ | 357/439 [00:00<00:00, 640.08it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 831.15it/s]
+TASK 4 episodes 0-9: 6/10 success  126 s
+TASK 4 episodes 10-19: 6/10 success  249 s
+TASK 4 episodes 20-29: 5/10 success  378 s
+TASK 4 episodes 30-39: 5/10 success  514 s
+TASK 4 episodes 40-49: 9/10 success  622 s
+TASK_DONE 4 KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet 31/50
+EVALUATED 119/250 (47.6%) over 5 tasks
+PARALLEL 90000 task 4 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  26%|¨€¨€¨„       | 112/439 [00:00<00:00, 990.75it/s]Loading weights:  48%|¨€¨€¨€¨€¨‚     | 212/439 [00:00<00:00, 812.17it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 295/439 [00:00<00:00, 650.42it/s]Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 363/439 [00:00<00:00, 625.41it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 748.98it/s]
+TASK 5 episodes 0-9: 6/10 success  119 s
+TASK 5 episodes 10-19: 0/10 success  275 s
+TASK 5 episodes 20-29: 3/10 success  412 s
+TASK 5 episodes 30-39: 5/10 success  541 s
+TASK 5 episodes 40-49: 5/10 success  668 s
+TASK_DONE 5 KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet 19/50
+EVALUATED 138/300 (46.0%) over 6 tasks
+PARALLEL 90000 task 5 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  18%|¨€¨‚        | 81/439 [00:00<00:00, 786.01it/s]Loading weights:  36%|¨€¨€¨€¨ƒ      | 160/439 [00:00<00:00, 635.98it/s]Loading weights:  54%|¨€¨€¨€¨€¨€¨…    | 238/439 [00:00<00:00, 655.46it/s]Loading weights:  74%|¨€¨€¨€¨€¨€¨€¨€¨…  | 324/439 [00:00<00:00, 723.01it/s]Loading weights:  91%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 401/439 [00:00<00:00, 678.62it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 722.44it/s]
+TASK 6 episodes 0-9: 3/10 success  137 s
+TASK 6 episodes 10-19: 5/10 success  267 s
+TASK 6 episodes 20-29: 5/10 success  396 s
+TASK 6 episodes 30-39: 9/10 success  505 s
+TASK 6 episodes 40-49: 5/10 success  634 s
+TASK_DONE 6 KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf 27/50
+EVALUATED 165/350 (47.1%) over 7 tasks
+PARALLEL 90000 task 6 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 139/439 [00:00<00:00, 1331.64it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 273/439 [00:00<00:00, 702.06it/s] Loading weights:  82%|¨€¨€¨€¨€¨€¨€¨€¨€¨‡ | 362/439 [00:00<00:00, 754.31it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 802.73it/s]
+TASK 7 episodes 0-9: 1/10 success  160 s
+TASK 7 episodes 10-19: 4/10 success  309 s
+TASK 7 episodes 20-29: 4/10 success  454 s
+TASK 7 episodes 30-39: 1/10 success  617 s
+TASK 7 episodes 40-49: 3/10 success  768 s
+TASK_DONE 7 LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket 13/50
+EVALUATED 178/400 (44.5%) over 8 tasks
+PARALLEL 90000 task 7 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  27%|¨€¨€¨ƒ       | 120/439 [00:00<00:00, 1028.26it/s]Loading weights:  59%|¨€¨€¨€¨€¨€¨    | 259/439 [00:00<00:00, 1142.25it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 1645.73it/s]
+TASK 8 episodes 0-9: 1/10 success  166 s
+TASK 8 episodes 10-19: 0/10 success  337 s
+TASK 8 episodes 20-29: 1/10 success  504 s
+TASK 8 episodes 30-39: 0/10 success  679 s
+TASK 8 episodes 40-49: 0/10 success  854 s
+TASK_DONE 8 LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate 2/50
+EVALUATED 180/450 (40.0%) over 9 tasks
+PARALLEL 90000 task 8 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  30%|¨€¨€¨       | 131/439 [00:00<00:00, 1138.47it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨„    | 245/439 [00:00<00:00, 817.54it/s] Loading weights:  76%|¨€¨€¨€¨€¨€¨€¨€¨„  | 332/439 [00:00<00:00, 718.57it/s]Loading weights:  93%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨†| 407/439 [00:00<00:00, 711.75it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 770.84it/s]
+TASK 9 episodes 0-9: 4/10 success  132 s
+TASK 9 episodes 10-19: 0/10 success  280 s
+TASK 9 episodes 20-29: 0/10 success  430 s
+TASK 9 episodes 30-39: 1/10 success  575 s
+TASK 9 episodes 40-49: 2/10 success  722 s
+TASK_DONE 9 STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy 7/50
+EVALUATED 187/500 (37.4%) over 10 tasks
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 5.4540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 6.4000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.5240.
+
+PARALLEL 90000 task 9 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  31%|¨€¨€¨€       | 137/439 [00:00<00:00, 1168.14it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 254/439 [00:00<00:00, 763.93it/s] Loading weights:  77%|¨€¨€¨€¨€¨€¨€¨€¨ƒ  | 338/439 [00:00<00:00, 640.41it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 756.10it/s]
+EVALUATED 187/500 (37.4%) over 10 tasks
+=== eval 90000 done Wed Nov 11 19:30:25     2026
+=== eval 120000 start Wed Nov 11 19:30:25     2026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   9%|¨         | 39/439 [00:00<00:01, 365.08it/s]Loading weights:  46%|¨€¨€¨€¨€¨ƒ     | 204/439 [00:00<00:00, 1092.78it/s]Loading weights:  72%|¨€¨€¨€¨€¨€¨€¨€¨‡  | 315/439 [00:00<00:00, 885.51it/s] Loading weights:  93%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨†| 409/439 [00:00<00:00, 764.88it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 802.74it/s]
+TASK 0 episodes 0-9: 5/10 success  141 s
+TASK 0 episodes 10-19: 5/10 success  284 s
+TASK 0 episodes 20-29: 3/10 success  433 s
+TASK 0 episodes 30-39: 3/10 success  584 s
+TASK 0 episodes 40-49: 5/10 success  728 s
+TASK_DONE 0 KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it 21/50
+EVALUATED 21/50 (42.0%) over 1 tasks
+PARALLEL 120000 task 0 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  25%|¨€¨€¨…       | 109/439 [00:00<00:00, 1083.79it/s]Loading weights:  50%|¨€¨€¨€¨€¨     | 218/439 [00:00<00:00, 687.10it/s] Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 295/439 [00:00<00:00, 649.81it/s]Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 364/439 [00:00<00:00, 627.23it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 691.33it/s]
+TASK 1 episodes 0-9: 5/10 success  140 s
+TASK 1 episodes 10-19: 2/10 success  295 s
+TASK 1 episodes 20-29: 2/10 success  450 s
+TASK 1 episodes 30-39: 1/10 success  608 s
+TASK 1 episodes 40-49: 1/10 success  769 s
+TASK_DONE 1 KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it 11/50
+EVALUATED 32/100 (32.0%) over 2 tasks
+PARALLEL 120000 task 1 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   3%|¨†         | 15/439 [00:00<00:02, 144.34it/s]Loading weights:  10%|¨€         | 46/439 [00:00<00:01, 236.05it/s]Loading weights:  40%|¨€¨€¨€¨€      | 176/439 [00:00<00:00, 686.79it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨„    | 244/439 [00:00<00:00, 671.19it/s]Loading weights:  87%|¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ | 380/439 [00:00<00:00, 911.05it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 838.39it/s]
+TASK 2 episodes 0-9: 2/10 success  155 s
+TASK 2 episodes 10-19: 3/10 success  300 s
+TASK 2 episodes 20-29: 5/10 success  436 s
+TASK 2 episodes 30-39: 5/10 success  576 s
+TASK 2 episodes 40-49: 1/10 success  733 s
+TASK_DONE 2 KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet 16/50
+EVALUATED 48/150 (32.0%) over 3 tasks
+PARALLEL 120000 task 2 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  34%|¨€¨€¨€¨†      | 148/439 [00:00<00:00, 1436.49it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 292/439 [00:00<00:00, 868.85it/s] Loading weights:  89%|¨€¨€¨€¨€¨€¨€¨€¨€¨ | 391/439 [00:00<00:00, 751.34it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 813.15it/s]
+TASK 3 episodes 0-9: 10/10 success  82 s
+TASK 3 episodes 10-19: 7/10 success  221 s
+TASK 3 episodes 20-29: 9/10 success  350 s
+TASK 3 episodes 30-39: 6/10 success  497 s
+TASK 3 episodes 40-49: 7/10 success  638 s
+TASK_DONE 3 KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet 39/50
+EVALUATED 87/200 (43.5%) over 4 tasks
+PARALLEL 120000 task 3 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  38%|¨€¨€¨€¨‚      | 168/439 [00:00<00:00, 1399.05it/s]Loading weights:  70%|¨€¨€¨€¨€¨€¨€¨€   | 308/439 [00:00<00:00, 861.13it/s] Loading weights:  92%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 404/439 [00:00<00:00, 693.21it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 834.00it/s]
+TASK 4 episodes 0-9: 10/10 success  60 s
+TASK 4 episodes 10-19: 8/10 success  176 s
+TASK 4 episodes 20-29: 7/10 success  294 s
+TASK 4 episodes 30-39: 10/10 success  375 s
+TASK 4 episodes 40-49: 10/10 success  434 s
+TASK_DONE 4 KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet 45/50
+EVALUATED 132/250 (52.8%) over 5 tasks
+PARALLEL 120000 task 4 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  33%|¨€¨€¨€¨†      | 145/439 [00:00<00:00, 1326.54it/s]Loading weights:  63%|¨€¨€¨€¨€¨€¨€¨†   | 278/439 [00:00<00:00, 847.30it/s] Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 372/439 [00:00<00:00, 753.67it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 805.70it/s]
+TASK 5 episodes 0-9: 1/10 success  153 s
+TASK 5 episodes 10-19: 2/10 success  302 s
+TASK 5 episodes 20-29: 4/10 success  434 s
+TASK 5 episodes 30-39: 0/10 success  592 s
+TASK 5 episodes 40-49: 4/10 success  724 s
+TASK_DONE 5 KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet 11/50
+EVALUATED 143/300 (47.7%) over 6 tasks
+PARALLEL 120000 task 5 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  29%|¨€¨€¨       | 128/439 [00:00<00:00, 1003.78it/s]Loading weights:  52%|¨€¨€¨€¨€¨€¨‡    | 229/439 [00:00<00:00, 799.80it/s] Loading weights:  71%|¨€¨€¨€¨€¨€¨€¨€   | 311/439 [00:00<00:00, 549.04it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 731.53it/s]
+TASK 6 episodes 0-9: 2/10 success  143 s
+TASK 6 episodes 10-19: 1/10 success  292 s
+TASK 6 episodes 20-29: 3/10 success  431 s
+TASK 6 episodes 30-39: 3/10 success  569 s
+TASK 6 episodes 40-49: 5/10 success  696 s
+TASK_DONE 6 KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf 14/50
+EVALUATED 157/350 (44.9%) over 7 tasks
+PARALLEL 120000 task 6 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  31%|¨€¨€¨€       | 136/439 [00:00<00:00, 1350.56it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 272/439 [00:00<00:00, 608.36it/s] Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 365/439 [00:00<00:00, 690.38it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 749.33it/s]
+TASK 7 episodes 0-9: 2/10 success  161 s
+TASK 7 episodes 10-19: 3/10 success  312 s
+TASK 7 episodes 20-29: 0/10 success  484 s
+TASK 7 episodes 30-39: 1/10 success  649 s
+TASK 7 episodes 40-49: 1/10 success  813 s
+TASK_DONE 7 LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket 7/50
+EVALUATED 164/400 (41.0%) over 8 tasks
+PARALLEL 120000 task 7 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 142/439 [00:00<00:00, 1361.83it/s]Loading weights:  64%|¨€¨€¨€¨€¨€¨€¨†   | 279/439 [00:00<00:00, 813.89it/s] Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 373/439 [00:00<00:00, 693.10it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 795.54it/s]
+TASK 8 episodes 0-9: 0/10 success  174 s
+TASK 8 episodes 10-19: 1/10 success  340 s
+TASK 8 episodes 20-29: 1/10 success  510 s
+TASK 8 episodes 30-39: 1/10 success  676 s
+TASK 8 episodes 40-49: 1/10 success  842 s
+TASK_DONE 8 LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate 4/50
+EVALUATED 168/450 (37.3%) over 9 tasks
+PARALLEL 120000 task 8 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  23%|¨€¨€¨†       | 100/439 [00:00<00:00, 927.28it/s]Loading weights:  44%|¨€¨€¨€¨€¨…     | 193/439 [00:00<00:00, 762.60it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 271/439 [00:00<00:00, 652.08it/s]Loading weights:  78%|¨€¨€¨€¨€¨€¨€¨€¨‚  | 341/439 [00:00<00:00, 640.51it/s]Loading weights:  95%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 418/439 [00:00<00:00, 644.31it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 704.34it/s]
+TASK 9 episodes 0-9: 3/10 success  133 s
+TASK 9 episodes 10-19: 1/10 success  278 s
+TASK 9 episodes 20-29: 2/10 success  421 s
+TASK 9 episodes 30-39: 2/10 success  565 s
+TASK 9 episodes 40-49: 1/10 success  709 s
+TASK_DONE 9 STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy 9/50
+EVALUATED 177/500 (35.4%) over 10 tasks
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.5240.
+
+PARALLEL 120000 task 9 = 10
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  36%|¨€¨€¨€¨„      | 156/439 [00:00<00:00, 1316.12it/s]Loading weights:  66%|¨€¨€¨€¨€¨€¨€¨„   | 288/439 [00:00<00:00, 878.49it/s] Loading weights:  87%|¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ | 383/439 [00:00<00:00, 725.54it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 809.82it/s]
+EVALUATED 177/500 (35.4%) over 10 tasks
+=== eval 120000 done Wed Nov 11 21:34:35     2026

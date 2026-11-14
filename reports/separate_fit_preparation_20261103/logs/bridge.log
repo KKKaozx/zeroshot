@@ -1,0 +1,77 @@
+bridge: shards read 1, episodes 20, frames 794
+bridge: shards read 2, episodes 40, frames 1506
+bridge: shards read 3, episodes 60, frames 2199
+bridge: shards read 4, episodes 80, frames 2954
+bridge: shards read 5, episodes 100, frames 3656
+bridge: shards read 6, episodes 120, frames 4439
+bridge: shards read 7, episodes 140, frames 5176
+bridge: shards read 8, episodes 160, frames 5941
+bridge: shards read 9, episodes 180, frames 6593
+bridge: shards read 10, episodes 200, frames 7219
+bridge: shards read 11, episodes 220, frames 7966
+bridge: shards read 12, episodes 240, frames 8630
+bridge: shards read 13, episodes 260, frames 9366
+bridge: shards read 14, episodes 280, frames 10051
+bridge: shards read 15, episodes 300, frames 10878
+bridge: shards read 16, episodes 320, frames 11507
+bridge: shards read 17, episodes 340, frames 12192
+bridge: shards read 18, episodes 360, frames 12886
+bridge: shards read 19, episodes 380, frames 13576
+bridge: shards read 20, episodes 400, frames 14398
+bridge: shards read 21, episodes 420, frames 15143
+bridge: shards read 22, episodes 440, frames 15946
+bridge: shards read 23, episodes 460, frames 16676
+bridge: shards read 24, episodes 480, frames 17443
+bridge: shards read 25, episodes 500, frames 18169
+bridge: shards read 26, episodes 520, frames 18829
+bridge: shards read 27, episodes 540, frames 19403
+{
+  "format": "separate-fit-inputs-v1",
+  "dataset": "bridge",
+  "spec": {
+    "root": "E:/dataset/bridge_v2_0.0.1/0.0.1",
+    "pattern": "bridge_data_v2-train.tfrecord-*",
+    "image": "steps/observation/image_0",
+    "text": "steps/language_instruction",
+    "hz": 5,
+    "position": [
+      "steps/observation/state",
+      7,
+      3
+    ],
+    "gripper": [
+      "steps/observation/state",
+      7,
+      6,
+      "open_positive"
+    ]
+  },
+  "label": "future EEF displacement at 0.2..3.2 s (nominal clock, linear interpolation, held after end) + close-positive gripper",
+  "seed": 42,
+  "per_shard_cap": 20,
+  "episodes": {
+    "train": 445,
+    "heldout": 85,
+    "read_but_unused": 10,
+    "skipped_no_text": 219
+  },
+  "train_frames": 16000,
+  "heldout_frames": 3032,
+  "unique_texts": 411,
+  "heldout_texts_seen_in_train": 0.2564102564102564,
+  "end_displacement_m_median": {
+    "train": 0.10340459644794464,
+    "heldout": 0.10261332988739014
+  },
+  "held_fraction": 0.23662450084068937,
+  "training_updates": 8192,
+  "batch_size": 16,
+  "inputs_sha256": "2b1353ec3e2c60e29b8724fa62c7dabb303ee544adc973cbe236f04daead39c5",
+  "inputs_bytes": 780595400,
+  "plan_sha256": "2601d6bd41a29ab64f5c3a4bc9f0e25f2d74d18bbfadaa0baea5b039bb28183a",
+  "normalizer_sha256": "c5eaa4e9cd578704446769c519c53ef0f913ca32c9661469486917d191f5434d",
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "libero_data_used": false,
+  "model_loaded": false,
+  "elapsed_seconds": 54.0
+}

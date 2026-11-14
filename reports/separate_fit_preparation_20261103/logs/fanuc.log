@@ -1,0 +1,106 @@
+fanuc: shards read 1, episodes 3, frames 227
+fanuc: shards read 2, episodes 8, frames 676
+fanuc: shards read 3, episodes 11, frames 1093
+fanuc: shards read 4, episodes 17, frames 1447
+fanuc: shards read 5, episodes 20, frames 1750
+fanuc: shards read 6, episodes 23, frames 2016
+fanuc: shards read 7, episodes 25, frames 2258
+fanuc: shards read 8, episodes 29, frames 2463
+fanuc: shards read 9, episodes 32, frames 2850
+fanuc: shards read 10, episodes 37, frames 3172
+fanuc: shards read 11, episodes 41, frames 3687
+fanuc: shards read 12, episodes 45, frames 4094
+fanuc: shards read 13, episodes 49, frames 4385
+fanuc: shards read 14, episodes 53, frames 4723
+fanuc: shards read 15, episodes 57, frames 5142
+fanuc: shards read 16, episodes 61, frames 5454
+fanuc: shards read 17, episodes 65, frames 6123
+fanuc: shards read 18, episodes 69, frames 6462
+fanuc: shards read 19, episodes 73, frames 6859
+fanuc: shards read 20, episodes 77, frames 7231
+fanuc: shards read 21, episodes 82, frames 7472
+fanuc: shards read 22, episodes 85, frames 7750
+fanuc: shards read 23, episodes 88, frames 8028
+fanuc: shards read 24, episodes 91, frames 8317
+fanuc: shards read 25, episodes 101, frames 8799
+fanuc: shards read 26, episodes 116, frames 9090
+fanuc: shards read 27, episodes 120, frames 9497
+fanuc: shards read 28, episodes 124, frames 10001
+fanuc: shards read 29, episodes 126, frames 10191
+fanuc: shards read 30, episodes 134, frames 10690
+fanuc: shards read 31, episodes 139, frames 11086
+fanuc: shards read 32, episodes 142, frames 11447
+fanuc: shards read 33, episodes 146, frames 11752
+fanuc: shards read 34, episodes 150, frames 12152
+fanuc: shards read 35, episodes 153, frames 12368
+fanuc: shards read 36, episodes 157, frames 12840
+fanuc: shards read 37, episodes 161, frames 13132
+fanuc: shards read 38, episodes 163, frames 13339
+fanuc: shards read 39, episodes 169, frames 13627
+fanuc: shards read 40, episodes 172, frames 13902
+fanuc: shards read 41, episodes 181, frames 14292
+fanuc: shards read 42, episodes 184, frames 14626
+fanuc: shards read 43, episodes 186, frames 14874
+fanuc: shards read 44, episodes 189, frames 15155
+fanuc: shards read 45, episodes 193, frames 15506
+fanuc: shards read 46, episodes 198, frames 15843
+fanuc: shards read 47, episodes 202, frames 16175
+fanuc: shards read 48, episodes 206, frames 16648
+fanuc: shards read 49, episodes 222, frames 16903
+fanuc: shards read 50, episodes 225, frames 17185
+fanuc: shards read 51, episodes 228, frames 17488
+fanuc: shards read 52, episodes 231, frames 17808
+fanuc: shards read 53, episodes 234, frames 18186
+fanuc: shards read 54, episodes 238, frames 18513
+fanuc: shards read 55, episodes 242, frames 18916
+fanuc: shards read 56, episodes 247, frames 19282
+{
+  "format": "separate-fit-inputs-v1",
+  "dataset": "fanuc",
+  "spec": {
+    "root": "E:/dataset/fanuc_manipulation/1.0.0",
+    "pattern": "fanuc_manipulation-*.tfrecord-*",
+    "image": "steps/observation/image",
+    "text": "steps/language_instruction",
+    "hz": 10,
+    "position": [
+      "steps/observation/end_effector_state",
+      7,
+      3
+    ],
+    "gripper": [
+      "steps/observation/state",
+      13,
+      6,
+      "close_positive"
+    ]
+  },
+  "label": "future EEF displacement at 0.2..3.2 s (nominal clock, linear interpolation, held after end) + close-positive gripper",
+  "seed": 42,
+  "per_shard_cap": 20,
+  "episodes": {
+    "train": 206,
+    "heldout": 38,
+    "read_but_unused": 3,
+    "skipped_no_text": 0
+  },
+  "train_frames": 15989,
+  "heldout_frames": 3020,
+  "unique_texts": 31,
+  "heldout_texts_seen_in_train": 1.0,
+  "end_displacement_m_median": {
+    "train": 0.10950864851474762,
+    "heldout": 0.10573747754096985
+  },
+  "held_fraction": 0.10878399705402704,
+  "training_updates": 8192,
+  "batch_size": 16,
+  "inputs_sha256": "b41f728976892b0423c96a49a1bb7c4920c2fd275b702b3296d9ed46e6ad18e0",
+  "inputs_bytes": 767098187,
+  "plan_sha256": "e07f33cca6f012d5f59dea6d5b1df5c6c55db45a5e98ce896db40940a1bec373",
+  "normalizer_sha256": "2fe63a7b7691807f111bf111efc41d86434fedb166a9660759afc8da43c95773",
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "libero_data_used": false,
+  "model_loaded": false,
+  "elapsed_seconds": 124.28200000000652
+}

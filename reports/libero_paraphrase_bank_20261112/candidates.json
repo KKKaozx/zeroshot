@@ -1,0 +1,5174 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct-GGUF Q4_K_M rev bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+ "runtime": "llama.cpp b11960 Vulkan1",
+ "system_prompt": "You rewrite short robot instructions. Each rewrite must ask the robot to do exactly the same thing in the same scene.\nRules:\n1. Keep every object name exactly as written, including all of its words (for example 'black bowl', 'cream cheese box', 'yellow and white mug', 'alphabet soup'). Do not use synonyms for objects, do not add or drop adjectives or colours.\n2. Keep every location and relation exactly: in, inside, on, on top of, next to, between, from, front, back, left, right, top, middle, bottom, center. Keep every location phrase that identifies which object is meant.\n3. Keep all steps and their order. Do not add new steps, conditions, manners (such as 'gently', 'slowly', 'carefully') or purposes.\n4. You may change verbs to ones with the same meaning (pick up -> grab, take, lift; put/place -> set, put down; turn on -> switch on; close -> shut), change the sentence structure, or use a polite request form.\n5. Each rewrite is one plain English imperative sentence or polite request. Make the rewrites differ from each other and from the original.",
+ "seeds": [
+  1,
+  2
+ ],
+ "per_call": 12,
+ "temperature": 0.8,
+ "free_words": [
+  "a",
+  "an",
+  "and",
+  "close",
+  "from",
+  "it",
+  "of",
+  "open",
+  "pick",
+  "place",
+  "push",
+  "put",
+  "the",
+  "to",
+  "turn",
+  "up"
+ ],
+ "instructions": [
+  {
+   "suite": "libero_spatial",
+   "index": 0,
+   "file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "required_words": [
+    "between",
+    "black",
+    "bowl",
+    "on",
+    "plate",
+    "ramekin"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please grab the black bowl that is situated between the plate and the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl positioned between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl located between the plate and the ramekin and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the black bowl that is in between the plate and the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly grab the black bowl that is between the plate and the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl that is between the plate and the ramekin and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl that is in between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the black bowl that is between the plate and the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl between the plate and the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl that is situated between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl, which is positioned between the plate and the ramekin, onto the plate.",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Would you kindly pick up the black bowl that lies between the plate and the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl that is in between the plate and the ramekin and set it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl, which is located between the plate and the ramekin, and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl that is between the plate and the ramekin on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please lift the black bowl that is between the plate and the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl, which is situated between the plate and the ramekin, on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that is positioned between the plate and the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl that is between the plate and the ramekin on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl between the plate and the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl, which is between the plate and the ramekin, on the plate.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 22
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 1,
+   "file": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl from table center and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "center",
+    "on",
+    "plate",
+    "table"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the black bowl from the center of the table and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl from the middle of the table and put it on the plate.",
+     "auto_problems": [
+      "missing center"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl from the center of the table and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the middle of the table and set it down on the plate.",
+     "auto_problems": [
+      "missing center"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the center of the table and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the center of the table and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl from the middle of the table and put it on the plate.",
+     "auto_problems": [
+      "missing center"
+     ]
+    },
+    {
+     "text": "Take the black bowl from the center of the table and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the middle of the table and set it on the plate?",
+     "auto_problems": [
+      "missing center"
+     ]
+    },
+    {
+     "text": "Would you please pick up the black bowl from the center of the table and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the center of the table and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly pick up the black bowl from the table's center and place it gently on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the black bowl from the center of the table and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the table's center and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the center of the table and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly pick up the black bowl from the table center and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you grab the black bowl from the center of the table and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the black bowl from the center of the table and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the center of the table and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly pick up the black bowl from the center of the table and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please pick up the black bowl from the center of the table and set it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 2,
+   "file": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "cabinet",
+    "drawer",
+    "in",
+    "on",
+    "plate",
+    "top",
+    "wooden"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please grab the black bowl from the top drawer of the wooden cabinet and set it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl from the top drawer of the wooden cabinet and put it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you pick up the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you take the black bowl from the top drawer of the wooden cabinet and set it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the top drawer of the wooden cabinet and putting it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl from the top drawer of the wooden cabinet and set it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you please pick up the black bowl from the top drawer of the wooden cabinet and put it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you take the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you grab the black bowl from the top drawer of the wooden cabinet and set it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the top drawer of the wooden cabinet and placing it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl from the top drawer of the wooden cabinet and set it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you lift the black bowl from the top drawer of the wooden cabinet and put it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please take the black bowl from the top drawer of the wooden cabinet and set it on the plate.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please get the black bowl from the top drawer of the wooden cabinet and put it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you please pick up the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind lifting the black bowl from the top drawer of the wooden cabinet and setting it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you grab the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you pick up the black bowl from the top drawer of the wooden cabinet and put it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind taking the black bowl from the top drawer of the wooden cabinet and setting it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please lift the black bowl from the top drawer of the wooden cabinet and place it on the plate?",
+     "auto_problems": [
+      "missing in"
+     ]
+    }
+   ],
+   "auto_pass": 0
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 3,
+   "file": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "box",
+    "cookie",
+    "next",
+    "on",
+    "plate"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please grab the black bowl beside the cookie box and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl that's next to the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "May I ask you to take the black bowl from next to the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the black bowl that's right next to the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl near the cookie box and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Would you kindly pick up the black bowl that's beside the cookie box and put it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you take the black bowl from next to the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl that's right next to the cookie box and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from next to the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the black bowl beside the cookie box and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you grab the black bowl that's next to the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the black bowl that's beside the cookie box and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl that is next to the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl located next to the cookie box and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl that's next to the cookie box and set it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from next to the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the black bowl that's next to the cookie box and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl beside the cookie box and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Would you mind taking the black bowl that is next to the cookie box and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl that's next to the cookie box and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from next to the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl that's next to the cookie box and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl that is next to the cookie box and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl beside the cookie box and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 4,
+   "file": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl next to the plate and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "next",
+    "on",
+    "plate"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the black bowl beside the plate and put it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Take the black bowl that is next to the plate and set it on top of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the black bowl adjacent to the plate and placing it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you pick up the black bowl near the plate and set it down on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Please grab the black bowl that is next to the plate and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl that is beside the plate and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Would you lift the black bowl next to the plate and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl that is right next to the plate and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl that is next to the plate and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl that is next to the plate and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl that is next to the plate and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl beside the plate and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl that is next to the plate and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl, which is beside the plate, on top of the plate.",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Pick up the black bowl located next to the plate and put it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl that is beside the plate and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Gently pick up the black bowl next to the plate and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the black bowl, which is next to the plate, on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please lift the black bowl that is next to the plate and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl, which is beside the plate, on the plate.",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Pick up the black bowl next to the plate and place it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl that is next to the plate and put it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 14
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 5,
+   "file": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "next",
+    "on",
+    "plate",
+    "ramekin"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please grab the black bowl beside the ramekin and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl that's next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl located next to the ramekin and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the black bowl that's beside the ramekin and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you grab the black bowl next to the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you take the black bowl that's next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl beside the ramekin and place it on the plate.",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you lift the black bowl next to the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the black bowl that's next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl beside the ramekin and place it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl that is next to the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl located next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the black bowl beside the ramekin and put it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Can you take the black bowl that's next to the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly pick up the black bowl that's beside the ramekin and put it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you please grab the black bowl next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the black bowl that's next to the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl that is next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the black bowl beside the ramekin and set it on the plate?",
+     "auto_problems": [
+      "missing next"
+     ]
+    },
+    {
+     "text": "Could you please take the black bowl next to the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the black bowl that's next to the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl that is next to the ramekin and set it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 15
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 6,
+   "file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "box",
+    "cookie",
+    "on",
+    "plate"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the black bowl that's on the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl on top of the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl that's on the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that's on the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl on the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from on top of the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the cookie box and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl from the cookie box and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the black bowl from the cookie box on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl from the cookie box and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the cookie box and put it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl from the cookie box on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the cookie box and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from on top of the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl that's on the cookie box and set it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the black bowl off the cookie box and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the cookie box and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl off the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the cookie box and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl on top of the cookie box and place it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Picking up the black bowl from the cookie box and placing it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl from the cookie box and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl that's on the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please lift the black bowl from the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the top of the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the cookie box and set it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl from the cookie box and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the top of the cookie box and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the black bowl from the cookie box and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that's on the cookie box and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the cookie box and set it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 36,
+   "seeds": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 7,
+   "file": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "on",
+    "plate",
+    "ramekin"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please pick up the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl that is on the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl off the ramekin and set it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the ramekin and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that is on the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please take the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that is on the ramekin and set it down on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl on the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the black bowl from the ramekin and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that is on the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Lift the black bowl that's on the ramekin and place it gently on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl from the ramekin and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the ramekin and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl from the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Gently lift the black bowl from the ramekin and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind grabbing the black bowl from the ramekin and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you pick up the black bowl from the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl that's on the ramekin and put it down on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the black bowl from the ramekin and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl that's on the ramekin and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl from the ramekin and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please lift the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl that's on the ramekin and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl that's on the ramekin and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the ramekin and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl that is on the ramekin and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the ramekin and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl from the ramekin on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the ramekin and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl that is on the ramekin and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the ramekin and set it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 39,
+   "seeds": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 8,
+   "file": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl on the stove and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "on",
+    "plate",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the black bowl from the stove and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the stove and set it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl on the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl from the stove and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you grab the black bowl from the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl from the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the stove and put it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl from the stove and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the stove and set it on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl on the stove and put it down on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the black bowl that is on the stove and place it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the stove and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please grab the black bowl on the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl on the stove and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you lift the black bowl from the stove and put it on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl on the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl from the stove and put it down on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl on the stove and set it on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl that's on the stove and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the black bowl from the stove and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you lift the black bowl on the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the stove and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the stove and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that's on the stove and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the black bowl from the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the stove and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the stove and putting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl off the stove and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl on the stove and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the black bowl from the stove and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the stove and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl on the stove and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the stove and put it on the plate?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 36,
+   "seeds": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "suite": "libero_spatial",
+   "index": 9,
+   "file": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+   "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "required_words": [
+    "black",
+    "bowl",
+    "cabinet",
+    "on",
+    "plate",
+    "wooden"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the black bowl from the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the wooden cabinet and put it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl that's on the wooden cabinet and placing it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl from the wooden cabinet onto the plate, please.",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Can you grab the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the black bowl from the wooden cabinet on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl from the wooden cabinet and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl on the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Lift the black bowl from the wooden cabinet and put it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl from the wooden cabinet on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the black bowl from the wooden cabinet and putting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the black bowl that's on the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl on the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the black bowl from the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the black bowl that's on the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl on the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl off the wooden cabinet and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "May I ask you to lift the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you move the black bowl from the wooden cabinet to the plate?",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Please pick up the black bowl from the wooden cabinet and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please grab the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl from the wooden cabinet and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please pick up the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl from the wooden cabinet and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "May I ask you to lift the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the black bowl from the wooden cabinet and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the wooden cabinet and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the black bowl from the wooden cabinet and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "May I request you to pick up the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the wooden cabinet and set it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the black bowl from the wooden cabinet and putting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the black bowl from the wooden cabinet and place it on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly pick up the black bowl from the wooden cabinet and place it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl that is on the wooden cabinet and set it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl that's on the wooden cabinet and place it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the black bowl that is on top of the wooden cabinet and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the black bowl from the wooden cabinet and place it on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the black bowl that's on the wooden cabinet and setting it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the black bowl from the wooden cabinet and put it on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the black bowl from the wooden cabinet and setting it on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the black bowl that is on the wooden cabinet and place it on the plate.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 46,
+   "seeds": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "hint_seeds": [
+    7,
+    8
+   ],
+   "hint": "Keep the words 'on the wooden cabinet' (or 'on top of the wooden cabinet') that say where the bowl is now. Do not change them to 'from the wooden cabinet', because that could mean inside the cabinet."
+  },
+  {
+   "suite": "libero_object",
+   "index": 0,
+   "file": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the alphabet soup and place it in the basket",
+   "required_words": [
+    "alphabet",
+    "basket",
+    "in",
+    "soup"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the alphabet soup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the alphabet soup and setting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the alphabet soup and place it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "May I ask you to lift the alphabet soup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the alphabet soup and set it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly grab the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the alphabet soup and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the alphabet soup and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please can you pick up the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly pick up the alphabet soup and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the alphabet soup and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the alphabet soup and put it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you take the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the alphabet soup and setting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick the alphabet soup up and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the alphabet soup and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the alphabet soup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the alphabet soup and place it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you pick up the alphabet soup and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please take the alphabet soup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the alphabet soup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the alphabet soup and place it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    }
+   ],
+   "auto_pass": 20
+  },
+  {
+   "suite": "libero_object",
+   "index": 1,
+   "file": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the bbq sauce and place it in the basket",
+   "required_words": [
+    "basket",
+    "bbq",
+    "in",
+    "sauce"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the bbq sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bbq sauce into the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Take the bbq sauce and set it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind placing the bbq sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Pick up the bbq sauce and put it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the bbq sauce inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please pick up the bbq sauce and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bbq sauce in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the bbq sauce into the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the bbq sauce and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the bbq sauce and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bbq sauce in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the bbq sauce and placing it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Take the bbq sauce and set it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the bbq sauce and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the bbq sauce and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you lift the bbq sauce and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the bbq sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Picking up the bbq sauce and placing it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the bbq sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the bbq sauce and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bbq sauce inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    }
+   ],
+   "auto_pass": 16
+  },
+  {
+   "suite": "libero_object",
+   "index": 2,
+   "file": "pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the butter and place it in the basket",
+   "required_words": [
+    "basket",
+    "butter",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the butter and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the butter and put it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the butter and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the butter and place it in the basket for me?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the butter and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the butter and put it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the butter and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the butter and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the butter and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the butter and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the butter and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the butter and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the butter and set it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Can you lift the butter and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the butter and put it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the butter and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the butter and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please pick up the butter and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the butter and setting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the butter and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the butter and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you grab the butter and place it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 20
+  },
+  {
+   "suite": "libero_object",
+   "index": 3,
+   "file": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the chocolate pudding and place it in the basket",
+   "required_words": [
+    "basket",
+    "chocolate",
+    "in",
+    "pudding"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the chocolate pudding and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the chocolate pudding and put it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the chocolate pudding and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the chocolate pudding and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the chocolate pudding and set it down in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the chocolate pudding in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the chocolate pudding and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the chocolate pudding and place it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please grab the chocolate pudding and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the chocolate pudding and put it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the chocolate pudding and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the chocolate pudding and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the chocolate pudding and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the chocolate pudding and put it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Take the chocolate pudding and place it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the chocolate pudding and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly grab the chocolate pudding and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the chocolate pudding in the basket by picking it up.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the chocolate pudding and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the chocolate pudding and place it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please pick up the chocolate pudding and place it in the basket.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_object",
+   "index": 4,
+   "file": "pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the cream cheese and place it in the basket",
+   "required_words": [
+    "basket",
+    "cheese",
+    "cream",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the cream cheese and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the cream cheese and setting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the cream cheese and place it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "May I ask you to lift the cream cheese and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the cream cheese and set it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly grab the cream cheese and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the cream cheese and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the cream cheese and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the cream cheese and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the cream cheese and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the cream cheese and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the cream cheese and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the cream cheese and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the cream cheese and set it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the cream cheese and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the cream cheese and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the cream cheese and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the cream cheese and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the cream cheese and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please take the cream cheese and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the cream cheese and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the cream cheese and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the cream cheese and place it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 22
+  },
+  {
+   "suite": "libero_object",
+   "index": 5,
+   "file": "pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the ketchup and place it in the basket",
+   "required_words": [
+    "basket",
+    "in",
+    "ketchup"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the ketchup and setting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the ketchup and place it in the basket, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the ketchup and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly grab the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the ketchup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the ketchup and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the ketchup and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the ketchup and set it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please pick up the ketchup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the ketchup and set it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the ketchup and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick the ketchup up and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the ketchup and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the ketchup and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please take the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the ketchup and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you pick up the ketchup and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the ketchup and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you grab the ketchup and put it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 21
+  },
+  {
+   "suite": "libero_object",
+   "index": 6,
+   "file": "pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the milk and place it in the basket",
+   "required_words": [
+    "basket",
+    "in",
+    "milk"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the milk and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the milk and put it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the milk and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the milk and set it down in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the milk and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the milk in the basket by picking it up, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you take the milk and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the milk and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the milk and place it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the milk and put it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Picking up the milk, please place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the milk and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the milk and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the milk and set it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you lift the milk and put it into the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please pick up the milk and place it in the basket, okay?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you grab the milk and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please take the milk and put it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you pick up the milk and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the milk and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the milk and put it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the milk and set it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_object",
+   "index": 7,
+   "file": "pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the orange juice and place it in the basket",
+   "required_words": [
+    "basket",
+    "in",
+    "juice",
+    "orange"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the orange juice and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the orange juice and put it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the orange juice and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the orange juice and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the orange juice and place it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Place the orange juice in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the orange juice and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the orange juice and set it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please grab the orange juice and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the orange juice and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the orange juice and place it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the orange juice and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the orange juice and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the orange juice and put it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the orange juice and place it inside the basket, okay?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please pick up the orange juice and put it in the basket, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the orange juice and set it into the basket, please?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please lift the orange juice and place it in the basket, would you mind?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the orange juice and put it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the orange juice and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the orange juice and set it in the basket, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please lift the orange juice and put it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_object",
+   "index": 8,
+   "file": "pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the salad dressing and place it in the basket",
+   "required_words": [
+    "basket",
+    "dressing",
+    "in",
+    "salad"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the salad dressing and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the salad dressing and put it inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind picking up the salad dressing and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the salad dressing and put it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the salad dressing and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the salad dressing and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the salad dressing and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the salad dressing and put it inside the basket, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please grab the salad dressing and set it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the salad dressing and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the salad dressing and put it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Take the salad dressing and place it in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the salad dressing and set it down in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the salad dressing and place it in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you lift the salad dressing and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the salad dressing and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the salad dressing and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the salad dressing and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the salad dressing and place it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 16
+  },
+  {
+   "suite": "libero_object",
+   "index": 9,
+   "file": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5",
+   "instruction": "pick up the tomato sauce and place it in the basket",
+   "required_words": [
+    "basket",
+    "in",
+    "sauce",
+    "tomato"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please grab the tomato sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the tomato sauce and setting it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please pick up the tomato sauce and place it in the basket, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the tomato sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly lift the tomato sauce and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the tomato sauce and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the tomato sauce and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please take the tomato sauce and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly pick up the tomato sauce and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the tomato sauce and put it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the tomato sauce and placing it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the tomato sauce and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the tomato sauce and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the tomato sauce and put it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you take the tomato sauce and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick the tomato sauce up and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please grab the tomato sauce and place it inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you take the tomato sauce and place it in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the tomato sauce and putting it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the tomato sauce and place it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please take the tomato sauce and put it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the tomato sauce and set it in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the tomato sauce and placing it in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 20
+  },
+  {
+   "suite": "libero_goal",
+   "index": 0,
+   "file": "open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+   "instruction": "open the middle drawer of the cabinet",
+   "required_words": [
+    "cabinet",
+    "drawer",
+    "middle"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please open the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the center drawer of the cabinet for me.",
+     "auto_problems": [
+      "missing middle"
+     ]
+    },
+    {
+     "text": "Please open the drawer that is in the middle of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the drawer located in the middle of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the cabinet's middle drawer, will you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly open the drawer that's right in the middle of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the cabinet drawer that's in the middle for me, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Will you open the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the center drawer of the cabinet?",
+     "auto_problems": [
+      "missing middle"
+     ]
+    },
+    {
+     "text": "Please open the middle drawer of the cabinet for me.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer in the middle of the cabinet, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the middle drawer of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer in the middle of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind opening the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer located in the middle of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please open the drawer that is in the middle of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the cabinet's middle drawer.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer positioned in the middle of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you open the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer that is situated in the middle of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly open the middle drawer of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the drawer that resides in the middle of the cabinet.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 21,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "suite": "libero_goal",
+   "index": 1,
+   "file": "open_the_top_drawer_and_put_the_bowl_inside_demo.hdf5",
+   "instruction": "open the top drawer and put the bowl inside",
+   "required_words": [
+    "bowl",
+    "drawer",
+    "inside",
+    "top"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the bowl inside the top drawer?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the bowl into the top drawer?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Please put the bowl inside the drawer at the top.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl in the top drawer for me, please.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Could you put the bowl inside the top drawer, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl in the top drawer.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Could you please put the bowl inside the top drawer?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the bowl inside the top drawer?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the bowl into the top drawer, if you could.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Would you mind putting the bowl inside the top drawer for me?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl inside the top drawer.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the bowl into the top drawer's contents?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Take the bowl and place it inside the top drawer.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl inside the drawer that is at the top.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you insert the bowl into the contents of the top drawer?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Would you kindly place the bowl inside the drawer located on top?",
+     "auto_problems": []
+    },
+    {
+     "text": "Put the bowl inside the drawer that is positioned at the top.",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the bowl and place it inside the top drawer please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly insert the bowl into the top drawer?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Place the bowl inside the drawer that is on top.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the bowl inside the top drawer.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl into the top drawer.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Could you put the bowl in the top drawer?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Place the bowl within the top drawer.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Shut the top drawer after you put the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and insert the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl into the drawer at the top.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Could you place the bowl inside the upper drawer?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please insert the bowl into the top drawer.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Shut the top drawer after placing the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the bowl in the uppermost drawer?",
+     "auto_problems": [
+      "missing inside,top"
+     ]
+    },
+    {
+     "text": "Place the bowl inside the drawer on top.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the bowl into the top drawer now?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Take the bowl and put it inside the top drawer.",
+     "auto_problems": []
+    },
+    {
+     "text": "Insert the bowl into the top drawer, please.",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Set the bowl inside the top drawer, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the bowl inside the top drawer?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you place the bowl into the top drawer, please?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Please put the bowl inside the top drawer for me.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you insert the bowl into the top drawer now?",
+     "auto_problems": [
+      "missing inside"
+     ]
+    },
+    {
+     "text": "Place the bowl inside the top drawer, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly put the bowl inside the top drawer?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the top drawer and place the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and then put the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind opening the top drawer and putting the bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and deposit the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the top drawer and place the bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and tuck the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and then put the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you open the top drawer and put the bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and then insert the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and place the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you open the top drawer and put the bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and then deposit the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "open the top drawer and place the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the top drawer and put the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and put the bowl inside it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly open the top drawer and set the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and put the bowl inside, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and place the bowl inside, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and set the bowl inside, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the top drawer and put the bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and place the bowl inside it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the top drawer and put the bowl inside it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the top drawer and place the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and set the bowl inside.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you open the top drawer and put the black bowl inside?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please open the top drawer and place the cream cheese box inside the bowl.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and put the bowl inside, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Open the top drawer and put the bowl inside, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly open the top drawer and put the bowl inside.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 53,
+   "seeds": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    7,
+    8,
+    9
+   ],
+   "hint_seeds": [
+    7,
+    8,
+    7,
+    8,
+    9
+   ],
+   "hint": "Keep both steps in order: first open the top drawer, then put the bowl inside it. Every rewrite must say to open the drawer."
+  },
+  {
+   "suite": "libero_goal",
+   "index": 2,
+   "file": "push_the_plate_to_the_front_of_the_stove_demo.hdf5",
+   "instruction": "push the plate to the front of the stove",
+   "required_words": [
+    "front",
+    "plate",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Can you move the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please slide the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind pushing the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the plate at the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you shift the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Lift the plate and move it to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please push the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the plate at the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Gently push the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Move the plate to the front of the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Shut the space between the plate and the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please move the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you shift the plate to the stove's front?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the plate to the front of the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Gently place the plate at the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the plate at the front of the stove, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind moving the plate to the stove's front?",
+     "auto_problems": []
+    },
+    {
+     "text": "Put the plate at the front of the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please move the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you position the plate at the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly move the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please relocate the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Shove the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Slide the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the plate at the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the plate in front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Move the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly push the plate to the front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you push the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly push the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please push the plate onto the stove's front.",
+     "auto_problems": []
+    },
+    {
+     "text": "Slide the plate along the stove's front.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please push the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Slide the plate to the very front of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please push the plate to the stove's front area.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly slide the plate to the front of the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please move the plate along the stove's front.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 38,
+   "seeds": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    7,
+    8,
+    9
+   ],
+   "hint_seeds": [
+    7,
+    8,
+    7,
+    8,
+    9
+   ],
+   "hint": "The robot must push the plate along the surface (push or slide). Do not change it to picking up, placing, setting or just moving."
+  },
+  {
+   "suite": "libero_goal",
+   "index": 3,
+   "file": "put_the_bowl_on_the_plate_demo.hdf5",
+   "instruction": "put the bowl on the plate",
+   "required_words": [
+    "bowl",
+    "on",
+    "plate"
+   ],
+   "candidates": [
+    {
+     "text": "Could you place the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the bowl on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "May I ask you to put the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the bowl on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you place the bowl on the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you put the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you put the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the plate, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl on top of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you set the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the bowl and put it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you move the bowl onto the plate?",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Set the bowl on the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please lift the bowl and place it on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly put the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please ensure the bowl is placed on the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place the bowl on the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please position the bowl on the plate.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 20
+  },
+  {
+   "suite": "libero_goal",
+   "index": 4,
+   "file": "put_the_bowl_on_the_stove_demo.hdf5",
+   "instruction": "put the bowl on the stove",
+   "required_words": [
+    "bowl",
+    "on",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Could you place the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the bowl on top of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl on the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the stove, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you position the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the bowl on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the bowl on the stove, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl on top of the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you set the bowl on the stove, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you put the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the bowl on the stove, thank you.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly put the bowl on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you position the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place the bowl on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the bowl on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place the bowl on the stove?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 20
+  },
+  {
+   "suite": "libero_goal",
+   "index": 5,
+   "file": "put_the_bowl_on_top_of_the_cabinet_demo.hdf5",
+   "instruction": "put the bowl on top of the cabinet",
+   "required_words": [
+    "bowl",
+    "cabinet",
+    "on",
+    "top"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the bowl on top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl on top of the cabinet, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the upper part of the cabinet, would you?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "May I ask you to put the bowl on the highest part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please put the bowl on the very top of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the bowl on the uppermost part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Place the bowl on the topmost section of the cabinet, please.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Would you mind placing the bowl on the very top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please position the bowl on the upper part of the cabinet.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Could you please set the bowl on the highest part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Place the bowl on the top of the cabinet, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly put the bowl on top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place the bowl on the top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl on top of the cabinet, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the bowl on the highest part of the cabinet, please.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Would you kindly put the bowl on the very top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the bowl on the uppermost section of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Place the bowl on the topmost part of the cabinet, please.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please place the bowl on top of the cabinet, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you set the bowl on the upper section of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Would you please put the bowl on the highest part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Could you put the bowl on the top of the cabinet, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the bowl on the uppermost part of the cabinet, please.",
+     "auto_problems": [
+      "missing top"
+     ]
+    }
+   ],
+   "auto_pass": 11
+  },
+  {
+   "suite": "libero_goal",
+   "index": 6,
+   "file": "put_the_cream_cheese_in_the_bowl_demo.hdf5",
+   "instruction": "put the cream cheese in the bowl",
+   "required_words": [
+    "bowl",
+    "cheese",
+    "cream",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the cream cheese inside the bowl?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Take the cream cheese and put it in the black bowl.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the cream cheese inside the bowl, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please put the cream cheese into the bowl.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind placing the cream cheese in the bowl?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the cream cheese in the bowl, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the cream cheese inside the bowl?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please put the cream cheese in the bowl.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the cream cheese in the bowl, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please put the cream cheese in the bowl?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the cream cheese inside the bowl?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please place the cream cheese in the bowl.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the cream cheese in the bowl, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you add the cream cheese to the bowl?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you kindly place the cream cheese in the bowl?",
+     "auto_problems": []
+    },
+    {
+     "text": "Put the cream cheese into the bowl, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Place the cream cheese inside the bowl, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please put the cream cheese in the bowl?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place the cream cheese in the bowl?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 11
+  },
+  {
+   "suite": "libero_goal",
+   "index": 7,
+   "file": "put_the_wine_bottle_on_the_rack_demo.hdf5",
+   "instruction": "put the wine bottle on the rack",
+   "required_words": [
+    "bottle",
+    "on",
+    "rack",
+    "wine"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the wine bottle on the rack, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the wine bottle on the rack for me?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the rack, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please set the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the wine bottle on the rack.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set down the wine bottle on the rack, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the rack, if you would.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the wine bottle on the rack.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you set the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Put the wine bottle on the rack, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you put the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you kindly place the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the rack, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the wine bottle on the rack, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the wine bottle on the rack?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly set the wine bottle on the rack?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 22
+  },
+  {
+   "suite": "libero_goal",
+   "index": 8,
+   "file": "put_the_wine_bottle_on_top_of_the_cabinet_demo.hdf5",
+   "instruction": "put the wine bottle on top of the cabinet",
+   "required_words": [
+    "bottle",
+    "cabinet",
+    "on",
+    "top",
+    "wine"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the wine bottle on the top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind setting the wine bottle on top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the very top of the cabinet, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Put the wine bottle on the highest part of the cabinet, okay?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Could you set the wine bottle on the uppermost part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please put the wine bottle on the top shelf of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the top of the cabinet, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the wine bottle on the top of the cabinet, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the wine bottle on the very top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the wine bottle on the top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle on the highest part of the cabinet, please.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Could you please set the wine bottle on top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the wine bottle at the top of the cabinet.",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Set the wine bottle on the uppermost part of the cabinet.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Could you put the wine bottle on the very top of the cabinet?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the wine bottle atop the cabinet.",
+     "auto_problems": [
+      "missing on,top"
+     ]
+    },
+    {
+     "text": "Please place the wine bottle at the highest point of the cabinet.",
+     "auto_problems": [
+      "missing on,top"
+     ]
+    },
+    {
+     "text": "Can you put the wine bottle on the upper part of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Place the wine bottle on the top level of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the wine bottle on the highest section of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Set the wine bottle on the topmost part of the cabinet.",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please place the wine bottle on the very top of the cabinet.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the wine bottle on the uppermost portion of the cabinet?",
+     "auto_problems": [
+      "missing top"
+     ]
+    },
+    {
+     "text": "Please set the wine bottle on the very top of the cabinet.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 13
+  },
+  {
+   "suite": "libero_goal",
+   "index": 9,
+   "file": "turn_on_the_stove_demo.hdf5",
+   "instruction": "turn on the stove",
+   "required_words": [
+    "on",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Please activate the stove.",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Could you switch on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn the stove on, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "I'd like to turn the stove on now.",
+     "auto_problems": []
+    },
+    {
+     "text": "Switch on the stove for me.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind turning on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please ensure the stove is turned on.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please turn on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Activate the stove, please.",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "I need you to turn on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you turn on the stove for me?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please make sure the stove is turned on.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please turn on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you activate the stove?",
+     "auto_problems": [
+      "missing on"
+     ]
+    },
+    {
+     "text": "Switch on the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly turn the stove on.",
+     "auto_problems": []
+    },
+    {
+     "text": "May I ask you to turn on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Shall I turn on the stove for you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please, can you turn on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn on the stove, if you don't mind.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly turn on the stove, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would it be possible for you to turn on the stove?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 19
+  },
+  {
+   "suite": "libero_10",
+   "index": 0,
+   "file": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_demo.hdf5",
+   "instruction": "turn on the stove and put the moka pot on it",
+   "required_words": [
+    "moka",
+    "on",
+    "pot",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Please turn on the stove and place the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you switch on the stove and put the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you turn the stove on and set the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind turning on the stove and placing the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn the stove on and put the moka pot on it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you turn the stove on and set the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please turn the stove on and place the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly turn on the stove and put the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn on the stove and put the moka pot on it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you turn the stove on and set the moka pot on it, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please turn on the stove and put the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind turning on the stove and setting the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn on the stove and place the moka pot on it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you turn on the stove and put the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Switch on the stove and place the moka pot on it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you turn on the stove and put the moka pot on it, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please turn on the stove and put the moka pot on it, could you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please switch on the stove and place the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please switch on the stove and set the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you activate the stove and place the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn the stove on and put the moka pot on top of it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you ignite the stove and set the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please light the stove and place the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you start the stove and put the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Activate the stove and place the moka pot on it, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Turn the stove on and set the moka pot on it, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please ignite the stove and put the moka pot on it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you light the stove and place the moka pot on it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please start the stove and put the moka pot on it.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 29,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "suite": "libero_10",
+   "index": 1,
+   "file": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_demo.hdf5",
+   "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+   "required_words": [
+    "black",
+    "bottom",
+    "bowl",
+    "cabinet",
+    "drawer",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the black bowl at the bottom drawer of the cabinet and then shut it?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind setting the black bowl in the bottom drawer of the cabinet and closing it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you place the black bowl into the bottom drawer of the cabinet and shut it?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please put the black bowl in the bottom drawer of the cabinet and then close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the black bowl in the bottom drawer of the cabinet and shut it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the black bowl in the bottom drawer of the cabinet and then close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the black bowl in the bottom drawer of the cabinet and shut it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you place the black bowl in the bottom drawer of the cabinet and then close it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you please place the black bowl in the bottom drawer of the cabinet and shut it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the black bowl in the bottom drawer of the cabinet and close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the black bowl in the bottom drawer of the cabinet and then shut it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the black bowl in the bottom drawer of the cabinet and closing it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the black bowl in the bottom drawer of the cabinet and then shut it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly set the black bowl in the bottom drawer of the cabinet and close it afterwards.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put the black bowl in the bottom drawer of the cabinet and shut the drawer afterwards?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the black bowl in the bottom drawer of the cabinet and then close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly put the black bowl in the bottom drawer of the cabinet and shut it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the black bowl in the bottom drawer of the cabinet and then close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the black bowl in the bottom drawer of the cabinet and shut it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you put the black bowl in the bottom drawer of the cabinet and then close it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the black bowl in the bottom drawer of the cabinet and kindly close it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please put the black bowl in the bottom drawer of the cabinet and close it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly place the black bowl in the bottom drawer of the cabinet and then shut the drawer.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 21
+  },
+  {
+   "suite": "libero_10",
+   "index": 2,
+   "file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_demo.hdf5",
+   "instruction": "put the yellow and white mug in the microwave and close it",
+   "required_words": [
+    "in",
+    "microwave",
+    "mug",
+    "white",
+    "yellow"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the yellow and white mug inside the microwave and shut the door?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Place the yellow and white mug inside the microwave and close the door, will you?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Gently set the yellow and white mug in the microwave and shut the door.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the yellow and white mug inside the microwave and closing the door?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please put the yellow and white mug in the microwave and shut the door.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the yellow and white mug inside the microwave and close the door, please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please put the yellow and white mug in the microwave and shut the door?",
+     "auto_problems": []
+    },
+    {
+     "text": "Gently place the yellow and white mug in the microwave and close the door.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the yellow and white mug in the microwave and shut the door, would you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place the yellow and white mug inside the microwave and close the door?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Place the yellow and white mug in the microwave and shut the door, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please set the yellow and white mug inside the microwave and shut the door.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you place the yellow and white mug in the microwave and close the hatch?",
+     "auto_problems": []
+    },
+    {
+     "text": "Lift the yellow and white mug and place it in the microwave, then close the lid.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly put the yellow and white mug in the microwave and shut the compartment.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the yellow and white mug in the microwave and close the door, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you take the yellow and white mug and put it in the microwave, then close the cover?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the yellow and white mug in the microwave and close the door, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place the yellow and white mug in the microwave and close the lid?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the yellow and white mug inside the microwave and shut the door?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please put the yellow and white mug in the microwave and close the compartment?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the yellow and white mug in the microwave and shut the door?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 15
+  },
+  {
+   "suite": "libero_10",
+   "index": 3,
+   "file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_demo.hdf5",
+   "instruction": "put both moka pots on the stove",
+   "required_words": [
+    "both",
+    "moka",
+    "on",
+    "pots",
+    "stove"
+   ],
+   "candidates": [
+    {
+     "text": "Please place both moka pots on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you set both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the two moka pots on the stove, please.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Set both moka pots on the stove.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the two moka pots on the stove.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you put both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place both moka pots on the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the two moka pots on the stove.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Please place the moka pots on the stove.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you kindly place both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the two moka pots on the stove.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Would you mind putting both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place both moka pots on top of the stove, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly put both moka pots on the stove?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place both moka pots on the stove, if you could.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put both moka pots on the stove.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 12
+  },
+  {
+   "suite": "libero_10",
+   "index": 4,
+   "file": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_demo.hdf5",
+   "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+   "required_words": [
+    "alphabet",
+    "basket",
+    "both",
+    "box",
+    "cheese",
+    "cream",
+    "in",
+    "soup"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the alphabet soup and the cream cheese box into the basket?",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Place the alphabet soup and the cream cheese box inside the basket, please.",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Put the alphabet soup and the cream cheese box in the basket.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you place the alphabet soup and the cream cheese box into the basket?",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Place the alphabet soup and the cream cheese box in the basket, please.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Would you mind placing the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Place the alphabet soup and the cream cheese box inside the basket.",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Could you kindly place the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Place the alphabet soup and the cream cheese box in the basket, if you could.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Please place the alphabet soup and the cream cheese box in the basket.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Place the alphabet soup and the cream cheese box into the basket, please.",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Could you please put the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Please place both the alphabet soup and the cream cheese box into the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you put the alphabet soup and the cream cheese box in the basket, please?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Take the alphabet soup and the cream cheese box and place them in the basket.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Kindly place both the alphabet soup and the cream cheese box in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Please put both the alphabet soup and the cream cheese box in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place both the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly put both the alphabet soup and the cream cheese box in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place both the alphabet soup and the cream cheese box in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place both the alphabet soup and the cream cheese box in the basket, please.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 6
+  },
+  {
+   "suite": "libero_10",
+   "index": 5,
+   "file": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_demo.hdf5",
+   "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+   "required_words": [
+    "alphabet",
+    "basket",
+    "both",
+    "in",
+    "sauce",
+    "soup",
+    "tomato"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Would you mind putting both the alphabet soup and the tomato sauce into the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you set both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the alphabet soup and the tomato sauce in the basket, please.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Would you put both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the alphabet soup and the tomato sauce in the basket, please?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Please put both the alphabet soup and the tomato sauce in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you place both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you kindly place both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place both the alphabet soup and the tomato sauce in the basket, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you put both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place both the alphabet soup and the tomato sauce into the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you put both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the alphabet soup and the tomato sauce in the basket.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you place both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Put both the alphabet soup and the tomato sauce into the basket please.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Place both the alphabet soup and the tomato sauce in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly place both the alphabet soup and the tomato sauce in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place both the alphabet soup and the tomato sauce in the basket.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 13
+  },
+  {
+   "suite": "libero_10",
+   "index": 6,
+   "file": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_demo.hdf5",
+   "instruction": "put both the cream cheese box and the butter in the basket",
+   "required_words": [
+    "basket",
+    "both",
+    "box",
+    "butter",
+    "cheese",
+    "cream",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the cream cheese box and the butter inside the basket?",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Could you put the cream cheese box and the butter into the basket?",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Kindly place both the cream cheese box and the butter in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the cream cheese box and the butter in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you put the cream cheese box and the butter in the basket, please?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Place the cream cheese box and the butter inside the basket, please.",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Please put the cream cheese box and the butter in the basket.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Kindly place both the cream cheese box and the butter inside the basket.",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you kindly put the cream cheese box and the butter in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Place the cream cheese box and the butter in the basket, please.",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Could you please place the cream cheese box and the butter in the basket?",
+     "auto_problems": [
+      "missing both"
+     ]
+    },
+    {
+     "text": "Would you place both the cream cheese box and the butter in the basket, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place both the cream cheese box and the butter into the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Would you mind putting both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you place the cream cheese box and the butter inside the basket?",
+     "auto_problems": [
+      "missing both,in"
+     ]
+    },
+    {
+     "text": "Please set both the cream cheese box and the butter in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you put both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you place both the cream cheese box and the butter inside the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Please place both the cream cheese box and the butter in the basket.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind putting both the cream cheese box and the butter into the basket?",
+     "auto_problems": [
+      "missing in"
+     ]
+    },
+    {
+     "text": "Could you please set both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you put both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please could you place both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing both the cream cheese box and the butter in the basket?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 10
+  },
+  {
+   "suite": "libero_10",
+   "index": 7,
+   "file": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_demo.hdf5",
+   "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "required_words": [
+    "left",
+    "mug",
+    "on",
+    "plate",
+    "right",
+    "white",
+    "yellow"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the white mug on the left plate and set the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the left plate, and kindly put the yellow and white mug on the right plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the white mug on the left plate and set the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the left plate, and kindly place the yellow and white mug on the right plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the white mug on the left plate and setting the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the left plate and put the yellow and white mug on the right plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the white mug on the left plate and put the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the left plate, and kindly place the yellow and white mug on the right plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you kindly place the white mug on the left plate and put the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the white mug on the left plate and position the yellow and white mug on the right plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the white mug on the left plate and the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the left plate and set the yellow and white mug on the right plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you put the white mug on the left plate and place the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the white mug on the left plate and position the yellow and white mug on the right plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please set the white mug on the left plate and place the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please put the white mug on the left plate and place the yellow and white mug on the right plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please position the white mug on the left plate and set the yellow and white mug on the right plate.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 17
+  },
+  {
+   "suite": "libero_10",
+   "index": 8,
+   "file": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_demo.hdf5",
+   "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+   "required_words": [
+    "chocolate",
+    "mug",
+    "on",
+    "plate",
+    "pudding",
+    "right",
+    "white"
+   ],
+   "candidates": [
+    {
+     "text": "Could you please place the white mug on the plate and put the chocolate pudding to the right of it?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the white mug on the plate and place the chocolate pudding beside it, to the right.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and put the chocolate pudding on the right side of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind placing the white mug on the plate and positioning the chocolate pudding to its right?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the white mug on the plate and place the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and put the chocolate pudding on the right side of it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the white mug on the plate and place the chocolate pudding right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and put the chocolate pudding on the right side of the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the white mug on the plate and put the chocolate pudding to the right of the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the white mug on the plate and place the chocolate pudding on the right side of the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you place the white mug on the plate and put the chocolate pudding to the right of the plate, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the white mug on the plate and put the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please place the white mug on the plate and set the chocolate pudding to the right of the plate?",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and put the chocolate pudding beside it on the right.",
+     "auto_problems": []
+    },
+    {
+     "text": "Kindly place the white mug on the plate and move the chocolate pudding to the right side of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Set the white mug on the plate and place the chocolate pudding to the right of the plate, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please put the white mug on the plate and put the chocolate pudding on the right side of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and put the chocolate pudding to the right of it.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and kindly place the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Please place the white mug on the plate and set the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and kindly put the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    },
+    {
+     "text": "Place the white mug on the plate and kindly position the chocolate pudding to the right of the plate.",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 22
+  },
+  {
+   "suite": "libero_10",
+   "index": 9,
+   "file": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_demo.hdf5",
+   "instruction": "pick up the book and place it in the back compartment of the caddy",
+   "required_words": [
+    "back",
+    "book",
+    "caddy",
+    "compartment",
+    "in"
+   ],
+   "candidates": [
+    {
+     "text": "Would you please grab the book and set it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the book and put it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the book and place it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please pick up the book and set it in the back compartment of the caddy.",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you pick up the book and place it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind picking up the book and setting it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the book and put it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Please grab the book and place it in the back compartment of the caddy.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you please pick up the book and set it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the book and put it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please grab the book and set it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the book and put it in the back compartment of the caddy, please.",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind lifting the book and placing it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you pick up the book and set it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you grab the book and place it in the back compartment of the caddy, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Take the book and put it in the back compartment of the caddy, will you?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the book and set it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Would you mind taking the book and placing it in the back compartment of the caddy?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you lift the book and place it in the back compartment of the caddy, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Can you take the book and put it in the back compartment of the caddy, please?",
+     "auto_problems": []
+    },
+    {
+     "text": "Could you please pick up the book and place it in the back compartment of the caddy?",
+     "auto_problems": []
+    }
+   ],
+   "auto_pass": 21
+  }
+ ]
+}

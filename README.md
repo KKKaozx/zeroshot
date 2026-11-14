@@ -11,6 +11,11 @@ candidates; no files were deleted during that review.
 Latest stage summary (2 November 2026, patch-readout v1/v2 and LIBERO engineering trials):
 [reports/PATCH_READOUT_V1_V2_SUMMARY_20261102.md](reports/PATCH_READOUT_V1_V2_SUMMARY_20261102.md).
 
+Latest status (14 November 2026, within-LIBERO four language-augmentation conditions):
+[plan and decisions](docs/LIBERO_FOUR_CONDITIONS_PLAN_20261108.md),
+[seed-42 results check](docs/LIBERO_FOUR_CONDITIONS_L10_CHECK_20261113.md),
+[published RT-1/CLIPort numbers](docs/PUBLISHED_RT1_CLIPORT_LIBERO_20261113.md).
+
 **Active reference: Bridge405-demo model207558.** At the user's request, later
 improvement branches are parked. Reuse the existing checkpoint and pinned recipe;
 no retraining or model loading was performed to restore this research reference.

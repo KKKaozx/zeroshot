@@ -1,0 +1,31 @@
+{
+  "rule": "docs/WRIST_VIEW_SIMILARITY_CHECK_20261107.md",
+  "bank_size": 2000,
+  "method": "mean over query frames of nearest-neighbour DINO CLS cosine (same as q6)",
+  "cross": {
+    "external": {
+      "libero_to_fanuc": 0.4196700155735016,
+      "fanuc_to_libero": 0.45019787549972534,
+      "libero_to_viola_sim": 0.7059332728385925
+    },
+    "wrist": {
+      "libero_to_fanuc": 0.2804400324821472,
+      "fanuc_to_libero": 0.2511265277862549,
+      "libero_to_viola_sim": 0.5364153981208801
+    }
+  },
+  "self": {
+    "external": {
+      "fanuc": 0.8546185493469238,
+      "libero": 0.9489495158195496,
+      "viola_sim": 0.9441192746162415
+    },
+    "wrist": {
+      "fanuc": 0.7173384428024292,
+      "libero": 0.8634150624275208,
+      "viola_sim": 0.831250011920929
+    }
+  },
+  "wrist_minus_external_libero_to_fanuc": -0.13922998309135437,
+  "wrist_clearly_closer": false
+}

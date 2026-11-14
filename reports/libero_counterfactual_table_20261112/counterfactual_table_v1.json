@@ -1,0 +1,8087 @@
+{
+ "format": "libero-counterfactual-table-v1",
+ "date": "2026-11-12",
+ "decision_1": "scheme a (user, 2026-11-12)",
+ "rule": "donor usable iff none of its moved-object categories (first argument of each BDDL goal predicate) is present in the scene",
+ "category_merge": {
+  "wooden_cabinet": "cabinet",
+  "white_cabinet": "cabinet"
+ },
+ "donor_count_min": 14,
+ "donor_count_max": 37,
+ "tasks": [
+  {
+   "suite": "libero_spatial",
+   "task_index": 0,
+   "key": "libero_spatial/0",
+   "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 1,
+   "key": "libero_spatial/1",
+   "instruction": "pick up the black bowl from table center and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 2,
+   "key": "libero_spatial/2",
+   "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 3,
+   "key": "libero_spatial/3",
+   "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 4,
+   "key": "libero_spatial/4",
+   "instruction": "pick up the black bowl next to the plate and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 5,
+   "key": "libero_spatial/5",
+   "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 6,
+   "key": "libero_spatial/6",
+   "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 7,
+   "key": "libero_spatial/7",
+   "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 8,
+   "key": "libero_spatial/8",
+   "instruction": "pick up the black bowl on the stove and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_spatial",
+   "task_index": 9,
+   "key": "libero_spatial/9",
+   "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "bddl": "bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cookies",
+    "flat_stove",
+    "glazed_rim_porcelain_ramekin",
+    "plate",
+    "table"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 20
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 0,
+   "key": "libero_object/0",
+   "instruction": "pick up the alphabet soup and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "butter",
+    "cream_cheese",
+    "floor",
+    "milk",
+    "salad_dressing",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "alphabet_soup"
+   ],
+   "goal_predicates": [
+    "In alphabet_soup_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 30
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 1,
+   "key": "libero_object/1",
+   "instruction": "pick up the bbq sauce and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "bbq_sauce",
+    "chocolate_pudding",
+    "cream_cheese",
+    "floor",
+    "ketchup",
+    "salad_dressing"
+   ],
+   "moved": [
+    "bbq_sauce"
+   ],
+   "goal_predicates": [
+    "In bbq_sauce_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 29
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 2,
+   "key": "libero_object/2",
+   "instruction": "pick up the butter and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl",
+   "present": [
+    "basket",
+    "bbq_sauce",
+    "butter",
+    "chocolate_pudding",
+    "floor",
+    "ketchup",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "butter"
+   ],
+   "goal_predicates": [
+    "In butter_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 31
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 3,
+   "key": "libero_object/3",
+   "instruction": "pick up the chocolate pudding and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "bbq_sauce",
+    "chocolate_pudding",
+    "floor",
+    "ketchup",
+    "orange_juice",
+    "salad_dressing"
+   ],
+   "moved": [
+    "chocolate_pudding"
+   ],
+   "goal_predicates": [
+    "In chocolate_pudding_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 31
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 4,
+   "key": "libero_object/4",
+   "instruction": "pick up the cream cheese and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "butter",
+    "cream_cheese",
+    "floor",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "cream_cheese"
+   ],
+   "goal_predicates": [
+    "In cream_cheese_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 30
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 5,
+   "key": "libero_object/5",
+   "instruction": "pick up the ketchup and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "bbq_sauce",
+    "cream_cheese",
+    "floor",
+    "ketchup",
+    "milk",
+    "salad_dressing"
+   ],
+   "moved": [
+    "ketchup"
+   ],
+   "goal_predicates": [
+    "In ketchup_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 30
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 6,
+   "key": "libero_object/6",
+   "instruction": "pick up the milk and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl",
+   "present": [
+    "basket",
+    "butter",
+    "chocolate_pudding",
+    "cream_cheese",
+    "floor",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "milk"
+   ],
+   "goal_predicates": [
+    "In milk_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 29
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 7,
+   "key": "libero_object/7",
+   "instruction": "pick up the orange juice and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl",
+   "present": [
+    "basket",
+    "bbq_sauce",
+    "butter",
+    "chocolate_pudding",
+    "floor",
+    "ketchup",
+    "orange_juice",
+    "salad_dressing"
+   ],
+   "moved": [
+    "orange_juice"
+   ],
+   "goal_predicates": [
+    "In orange_juice_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 32
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 8,
+   "key": "libero_object/8",
+   "instruction": "pick up the salad dressing and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "cream_cheese",
+    "floor",
+    "ketchup",
+    "milk",
+    "salad_dressing",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "salad_dressing"
+   ],
+   "goal_predicates": [
+    "In salad_dressing_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 30
+  },
+  {
+   "suite": "libero_object",
+   "task_index": 9,
+   "key": "libero_object/9",
+   "instruction": "pick up the tomato sauce and place it in the basket",
+   "bddl": "bddl_files/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+   "present": [
+    "basket",
+    "bbq_sauce",
+    "butter",
+    "chocolate_pudding",
+    "floor",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "tomato_sauce"
+   ],
+   "goal_predicates": [
+    "In tomato_sauce_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 31
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 0,
+   "key": "libero_goal/0",
+   "instruction": "open the middle drawer of the cabinet",
+   "bddl": "bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "cabinet"
+   ],
+   "goal_predicates": [
+    "Open wooden_cabinet_1_middle_region"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 1,
+   "key": "libero_goal/1",
+   "instruction": "open the top drawer and put the bowl inside",
+   "bddl": "bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "In akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 2,
+   "key": "libero_goal/2",
+   "instruction": "push the plate to the front of the stove",
+   "bddl": "bddl_files/libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "plate"
+   ],
+   "goal_predicates": [
+    "On plate_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 3,
+   "key": "libero_goal/3",
+   "instruction": "put the bowl on the plate",
+   "bddl": "bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 4,
+   "key": "libero_goal/4",
+   "instruction": "put the bowl on the stove",
+   "bddl": "bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 5,
+   "key": "libero_goal/5",
+   "instruction": "put the bowl on top of the cabinet",
+   "bddl": "bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "akita_black_bowl"
+   ],
+   "goal_predicates": [
+    "On akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 6,
+   "key": "libero_goal/6",
+   "instruction": "put the cream cheese in the bowl",
+   "bddl": "bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "cream_cheese"
+   ],
+   "goal_predicates": [
+    "On cream_cheese_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 7,
+   "key": "libero_goal/7",
+   "instruction": "put the wine bottle on the rack",
+   "bddl": "bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "wine_bottle"
+   ],
+   "goal_predicates": [
+    "On wine_bottle_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 8,
+   "key": "libero_goal/8",
+   "instruction": "put the wine bottle on top of the cabinet",
+   "bddl": "bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "wine_bottle"
+   ],
+   "goal_predicates": [
+    "On wine_bottle_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_goal",
+   "task_index": 9,
+   "key": "libero_goal/9",
+   "instruction": "turn on the stove",
+   "bddl": "bddl_files/libero_goal/turn_on_the_stove.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "cream_cheese",
+    "flat_stove",
+    "plate",
+    "table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "flat_stove"
+   ],
+   "goal_predicates": [
+    "Turnon flat_stove_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 14
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 0,
+   "key": "libero_10/0",
+   "instruction": "turn on the stove and put the moka pot on it",
+   "bddl": "bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl",
+   "present": [
+    "chefmate_8_frypan",
+    "flat_stove",
+    "kitchen_table",
+    "moka_pot"
+   ],
+   "moved": [
+    "flat_stove",
+    "moka_pot"
+   ],
+   "goal_predicates": [
+    "Turnon flat_stove_1",
+    "On moka_pot_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 37
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 1,
+   "key": "libero_10/1",
+   "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+   "bddl": "bddl_files/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it.bddl",
+   "present": [
+    "akita_black_bowl",
+    "cabinet",
+    "kitchen_table",
+    "wine_bottle",
+    "wine_rack"
+   ],
+   "moved": [
+    "akita_black_bowl",
+    "cabinet"
+   ],
+   "goal_predicates": [
+    "Close white_cabinet_1_bottom_region",
+    "In akita_black_bowl_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 22
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 2,
+   "key": "libero_10/2",
+   "instruction": "put the yellow and white mug in the microwave and close it",
+   "bddl": "bddl_files/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+   "present": [
+    "kitchen_table",
+    "microwave",
+    "porcelain_mug",
+    "white_yellow_mug"
+   ],
+   "moved": [
+    "microwave",
+    "white_yellow_mug"
+   ],
+   "goal_predicates": [
+    "In white_yellow_mug_1",
+    "Close microwave_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 37
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 3,
+   "key": "libero_10/3",
+   "instruction": "put both moka pots on the stove",
+   "bddl": "bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+   "present": [
+    "flat_stove",
+    "kitchen_table",
+    "moka_pot"
+   ],
+   "moved": [
+    "flat_stove",
+    "moka_pot"
+   ],
+   "goal_predicates": [
+    "On moka_pot_1",
+    "On moka_pot_2",
+    "Turnon flat_stove_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 37
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 4,
+   "key": "libero_10/4",
+   "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "cream_cheese",
+    "ketchup",
+    "living_room_table",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "alphabet_soup",
+    "cream_cheese"
+   ],
+   "goal_predicates": [
+    "In alphabet_soup_1",
+    "In cream_cheese_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 32
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 5,
+   "key": "libero_10/5",
+   "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "butter",
+    "cream_cheese",
+    "ketchup",
+    "living_room_table",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "alphabet_soup",
+    "tomato_sauce"
+   ],
+   "goal_predicates": [
+    "In alphabet_soup_1",
+    "In tomato_sauce_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 29
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 6,
+   "key": "libero_10/6",
+   "instruction": "put both the cream cheese box and the butter in the basket",
+   "bddl": "bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "present": [
+    "alphabet_soup",
+    "basket",
+    "butter",
+    "cream_cheese",
+    "ketchup",
+    "living_room_table",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+   ],
+   "moved": [
+    "butter",
+    "cream_cheese"
+   ],
+   "goal_predicates": [
+    "In cream_cheese_1",
+    "In butter_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/7",
+     "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "moved": [
+      "porcelain_mug",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 29
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 7,
+   "key": "libero_10/7",
+   "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "present": [
+    "living_room_table",
+    "plate",
+    "porcelain_mug",
+    "red_coffee_mug",
+    "white_yellow_mug"
+   ],
+   "moved": [
+    "porcelain_mug",
+    "white_yellow_mug"
+   ],
+   "goal_predicates": [
+    "On porcelain_mug_1",
+    "On white_yellow_mug_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 36
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 8,
+   "key": "libero_10/8",
+   "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+   "bddl": "bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl",
+   "present": [
+    "chocolate_pudding",
+    "living_room_table",
+    "plate",
+    "porcelain_mug",
+    "red_coffee_mug"
+   ],
+   "moved": [
+    "chocolate_pudding",
+    "porcelain_mug"
+   ],
+   "goal_predicates": [
+    "On porcelain_mug_1",
+    "On chocolate_pudding_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/2",
+     "instruction": "put the yellow and white mug in the microwave and close it",
+     "moved": [
+      "microwave",
+      "white_yellow_mug"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/9",
+     "instruction": "pick up the book and place it in the back compartment of the caddy",
+     "moved": [
+      "black_book"
+     ]
+    }
+   ],
+   "donor_count": 36
+  },
+  {
+   "suite": "libero_10",
+   "task_index": 9,
+   "key": "libero_10/9",
+   "instruction": "pick up the book and place it in the back compartment of the caddy",
+   "bddl": "bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl",
+   "present": [
+    "black_book",
+    "desk_caddy",
+    "study_table",
+    "white_yellow_mug"
+   ],
+   "moved": [
+    "black_book"
+   ],
+   "goal_predicates": [
+    "In black_book_1"
+   ],
+   "donors": [
+    {
+     "key": "libero_spatial/0",
+     "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/1",
+     "instruction": "pick up the black bowl from table center and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/2",
+     "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/3",
+     "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/4",
+     "instruction": "pick up the black bowl next to the plate and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/5",
+     "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/6",
+     "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/7",
+     "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/8",
+     "instruction": "pick up the black bowl on the stove and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_spatial/9",
+     "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_object/0",
+     "instruction": "pick up the alphabet soup and place it in the basket",
+     "moved": [
+      "alphabet_soup"
+     ]
+    },
+    {
+     "key": "libero_object/1",
+     "instruction": "pick up the bbq sauce and place it in the basket",
+     "moved": [
+      "bbq_sauce"
+     ]
+    },
+    {
+     "key": "libero_object/2",
+     "instruction": "pick up the butter and place it in the basket",
+     "moved": [
+      "butter"
+     ]
+    },
+    {
+     "key": "libero_object/3",
+     "instruction": "pick up the chocolate pudding and place it in the basket",
+     "moved": [
+      "chocolate_pudding"
+     ]
+    },
+    {
+     "key": "libero_object/4",
+     "instruction": "pick up the cream cheese and place it in the basket",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_object/5",
+     "instruction": "pick up the ketchup and place it in the basket",
+     "moved": [
+      "ketchup"
+     ]
+    },
+    {
+     "key": "libero_object/6",
+     "instruction": "pick up the milk and place it in the basket",
+     "moved": [
+      "milk"
+     ]
+    },
+    {
+     "key": "libero_object/7",
+     "instruction": "pick up the orange juice and place it in the basket",
+     "moved": [
+      "orange_juice"
+     ]
+    },
+    {
+     "key": "libero_object/8",
+     "instruction": "pick up the salad dressing and place it in the basket",
+     "moved": [
+      "salad_dressing"
+     ]
+    },
+    {
+     "key": "libero_object/9",
+     "instruction": "pick up the tomato sauce and place it in the basket",
+     "moved": [
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_goal/0",
+     "instruction": "open the middle drawer of the cabinet",
+     "moved": [
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_goal/1",
+     "instruction": "open the top drawer and put the bowl inside",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/2",
+     "instruction": "push the plate to the front of the stove",
+     "moved": [
+      "plate"
+     ]
+    },
+    {
+     "key": "libero_goal/3",
+     "instruction": "put the bowl on the plate",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/4",
+     "instruction": "put the bowl on the stove",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/5",
+     "instruction": "put the bowl on top of the cabinet",
+     "moved": [
+      "akita_black_bowl"
+     ]
+    },
+    {
+     "key": "libero_goal/6",
+     "instruction": "put the cream cheese in the bowl",
+     "moved": [
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_goal/7",
+     "instruction": "put the wine bottle on the rack",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/8",
+     "instruction": "put the wine bottle on top of the cabinet",
+     "moved": [
+      "wine_bottle"
+     ]
+    },
+    {
+     "key": "libero_goal/9",
+     "instruction": "turn on the stove",
+     "moved": [
+      "flat_stove"
+     ]
+    },
+    {
+     "key": "libero_10/0",
+     "instruction": "turn on the stove and put the moka pot on it",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/1",
+     "instruction": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "moved": [
+      "akita_black_bowl",
+      "cabinet"
+     ]
+    },
+    {
+     "key": "libero_10/3",
+     "instruction": "put both moka pots on the stove",
+     "moved": [
+      "flat_stove",
+      "moka_pot"
+     ]
+    },
+    {
+     "key": "libero_10/4",
+     "instruction": "put both the alphabet soup and the cream cheese box in the basket",
+     "moved": [
+      "alphabet_soup",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/5",
+     "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+     "moved": [
+      "alphabet_soup",
+      "tomato_sauce"
+     ]
+    },
+    {
+     "key": "libero_10/6",
+     "instruction": "put both the cream cheese box and the butter in the basket",
+     "moved": [
+      "butter",
+      "cream_cheese"
+     ]
+    },
+    {
+     "key": "libero_10/8",
+     "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "moved": [
+      "chocolate_pudding",
+      "porcelain_mug"
+     ]
+    }
+   ],
+   "donor_count": 37
+  }
+ ]
+}

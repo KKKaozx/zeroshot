@@ -1,0 +1,50 @@
+=== eval 30000 start Wed Nov 11 12:12:10     2026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   8%|¨‚         | 33/439 [00:00<00:01, 318.63it/s]Loading weights:  15%|¨€¨…        | 65/439 [00:00<00:01, 312.91it/s]Loading weights:  22%|¨€¨€¨‡       | 97/439 [00:00<00:01, 251.93it/s]Loading weights:  29%|¨€¨€¨       | 129/439 [00:00<00:01, 272.80it/s]Loading weights:  36%|¨€¨€¨€¨„      | 158/439 [00:00<00:01, 233.84it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 183/439 [00:00<00:01, 227.39it/s]Loading weights:  49%|¨€¨€¨€¨€¨‚     | 213/439 [00:00<00:00, 232.56it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 439/439 [00:00<00:00, 500.53it/s]
+TASK 0 episodes 0-9: 3/10 success  173 s
+TASK 0 episodes 10-19: 3/10 success  348 s
+TASK 0 episodes 20-29: 1/10 success  525 s
+TASK 0 episodes 30-39: 4/10 success  680 s
+TASK 0 episodes 40-49: 3/10 success  834 s
+TASK_DONE 0 KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it 14/50
+TASK 1 episodes 0-9: 0/10 success  171 s
+TASK 1 episodes 10-19: 0/10 success  337 s
+TASK 1 episodes 20-29: 0/10 success  502 s
+TASK 1 episodes 30-39: 0/10 success  672 s
+TASK 1 episodes 40-49: 1/10 success  833 s
+TASK_DONE 1 KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it 1/50
+TASK 2 episodes 0-9: 0/10 success  167 s
+TASK 2 episodes 10-19: 0/10 success  333 s
+TASK 2 episodes 20-29: 0/10 success  500 s
+TASK 2 episodes 30-39: 0/10 success  674 s
+TASK 2 episodes 40-49: 0/10 success  837 s
+TASK_DONE 2 KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet 0/50
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 148, in <module>
+    main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in main
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_suite_pilot_v1\evaluate_suite.py", line 79, in <listcomp>
+    envs = [OffScreenRenderEnv(bddl_file_name=str(LIBERO_PKG / task['bddl']), camera_heights=128, camera_widths=128,
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\env_wrapper.py", line 56, in __init__
+    self.env = TASK_MAPPING[self.problem_name](
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\problems\libero_kitchen_tabletop_manipulation.py", line 42, in __init__
+    super().__init__(bddl_file_name, *args, **kwargs)
+  File "d:\ntu_related\dissertation\zero_shot\training_cache\libero_author_8f1084e\libero\libero\envs\bddl_base_domain.py", line 135, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\manipulation\manipulation_env.py", line 162, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\robot_env.py", line 214, in __init__
+    super().__init__(
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 137, in __init__
+    self._initialize_sim()
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\environments\base.py", line 230, in _initialize_sim
+    self.sim = MjSim.from_xml_string(xml)
+  File "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\lib\site-packages\robosuite\utils\binding_utils.py", line 1072, in from_xml_string
+    model = mujoco.MjModel.from_xml_string(xml)
+ValueError: Error: engine error: Could not allocate memory
+FAILED 30000

@@ -1,0 +1,22 @@
+D:\ntu_related\dissertation\Zero_shot\tools\libero_history_check_20261107.py:156: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log.append({'update': i + 1, 'loss': float(loss), 'gradient_norm': float(norm)})
+UPDATE B 1 0.3595 1 s
+UPDATE B 50 0.0656 16 s
+UPDATE B 256 0.0455 79 s
+UPDATE B 512 0.0397 158 s
+UPDATE B 768 0.0317 236 s
+UPDATE B 1024 0.0257 315 s
+UPDATE B 1280 0.0351 394 s
+UPDATE B 1536 0.0257 473 s
+UPDATE B 1792 0.0335 552 s
+UPDATE B 2048 0.0185 631 s
+UPDATE B 2304 0.0451 710 s
+UPDATE B 2560 0.0293 789 s
+UPDATE B 2816 0.0129 868 s
+UPDATE B 3072 0.0167 947 s
+UPDATE B 3328 0.0101 1027 s
+UPDATE B 3584 0.0139 1105 s
+UPDATE B 3840 0.0092 1184 s
+UPDATE B 4096 0.017 1264 s
+TRAINED {"variant": "B", "updates": 4096, "train_seconds": 1263.6982018947601, "final_loss_mean_last256": 0.011758827517041937, "metrics": {"train": {"motion6_mse": 0.006595507486292414, "train_mean_mse": 0.05052689877320602, "previous_held_mse": 0.04666643660447433, "windows": 128}, "development": {"motion6_mse": 0.013189311032235128, "train_mean_mse": 0.058964285200095515, "previous_held_mse": 0.05325452981042538, "windows": 128}}, "peak_gib": 5.38671875, "rule": "docs/LIBERO_HISTORY_INPUT_CHECK_20261107.md"}

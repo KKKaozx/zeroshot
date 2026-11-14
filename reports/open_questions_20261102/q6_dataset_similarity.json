@@ -1,0 +1,83 @@
+{
+  "method": "mean over query frames of nearest-neighbour DINO CLS cosine; every bank has the same size",
+  "bank_size": 2000,
+  "query_frames": {
+    "bridge": 64,
+    "libero": 80,
+    "viola_sim": 80,
+    "fractal": 80,
+    "language_table": 80,
+    "bc_z": 80,
+    "fanuc": 80
+  },
+  "bridge_dev_to_full_train_reference": 0.845,
+  "matrix_query_to_bank": {
+    "bridge": {
+      "bridge": 0.8126958608627319,
+      "libero": 0.3452504277229309,
+      "viola_sim": 0.3059874475002289,
+      "fractal": 0.36136531829833984,
+      "language_table": 0.2985007166862488,
+      "bc_z": 0.36513596773147583,
+      "fanuc": 0.35804030299186707
+    },
+    "libero": {
+      "bridge": 0.4068126678466797,
+      "libero": 0.9489495158195496,
+      "viola_sim": 0.7059332728385925,
+      "fractal": 0.40179547667503357,
+      "language_table": 0.3694203495979309,
+      "bc_z": 0.43970927596092224,
+      "fanuc": 0.4196700155735016
+    },
+    "viola_sim": {
+      "bridge": 0.3761434555053711,
+      "libero": 0.7089058756828308,
+      "viola_sim": 0.9441192746162415,
+      "fractal": 0.4094623029232025,
+      "language_table": 0.40144768357276917,
+      "bc_z": 0.4234371781349182,
+      "fanuc": 0.4497486650943756
+    },
+    "fractal": {
+      "bridge": 0.5275433659553528,
+      "libero": 0.3164864480495453,
+      "viola_sim": 0.23652061820030212,
+      "fractal": 0.8223617672920227,
+      "language_table": 0.21621128916740417,
+      "bc_z": 0.39442047476768494,
+      "fanuc": 0.2561105787754059
+    },
+    "language_table": {
+      "bridge": 0.6533960103988647,
+      "libero": 0.2573978900909424,
+      "viola_sim": 0.29556789994239807,
+      "fractal": 0.2791059911251068,
+      "language_table": 0.9286056756973267,
+      "bc_z": 0.2887127995491028,
+      "fanuc": 0.33415013551712036
+    },
+    "bc_z": {
+      "bridge": 0.4255986213684082,
+      "libero": 0.4326220452785492,
+      "viola_sim": 0.42007875442504883,
+      "fractal": 0.6508482098579407,
+      "language_table": 0.3444584608078003,
+      "bc_z": 0.8588908314704895,
+      "fanuc": 0.41046351194381714
+    },
+    "fanuc": {
+      "bridge": 0.4595329165458679,
+      "libero": 0.45019787549972534,
+      "viola_sim": 0.49962806701660156,
+      "fractal": 0.4545205235481262,
+      "language_table": 0.33250439167022705,
+      "bc_z": 0.4385756850242615,
+      "fanuc": 0.8546185493469238
+    }
+  },
+  "notes": {
+    "viola_sim": "VIOLA local copy is robosuite simulation with a Panda arm (env_args), not real robot",
+    "bridge": "query = 64 cached dev windows; bank = random cached train windows, original view only"
+  }
+}

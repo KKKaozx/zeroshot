@@ -1,0 +1,117 @@
+{
+  "args": {
+    "cache": "D:\\ntu_related\\dissertation\\Zero_shot\\deployment\\patch_readout_v1\\.tmp_diag\\work\\cache",
+    "config": "D:\\ntu_related\\dissertation\\Zero_shot\\deployment\\patch_readout_v1\\.tmp_diag\\work\\cls.json",
+    "out": "D:\\ntu_related\\dissertation\\Zero_shot\\deployment\\patch_readout_v1\\.tmp_diag\\work\\runs\\cls",
+    "seed": "42",
+    "steps": "400",
+    "batch": "32",
+    "lr": "0.0003",
+    "weight_decay": "1e-06",
+    "warmup": "50",
+    "eval_every": "200",
+    "time_cap": "900.0",
+    "device": "cpu",
+    "no_amp": "False"
+  },
+  "spec": {
+    "name": "cls",
+    "target": "command8",
+    "policy": {
+      "readout": "cls",
+      "grid": 8,
+      "num_adapter_layers": 1,
+      "history": [],
+      "down_dims": [
+        64,
+        128,
+        256
+      ],
+      "readout_layers": 1,
+      "dropout": 0.0
+    }
+  },
+  "resolved_policy": {
+    "readout": "cls",
+    "grid": 8,
+    "num_adapter_layers": 1,
+    "attention_dim": 512,
+    "num_heads": 8,
+    "dropout": 0.0,
+    "num_queries": 8,
+    "readout_dim": 512,
+    "readout_layers": 1,
+    "history": [],
+    "history_dropout": 0.3,
+    "use_pose18": true,
+    "context_dim": 1024,
+    "down_dims": [
+      64,
+      128,
+      256
+    ],
+    "diffusion_steps": 100,
+    "clip_x0": 5.0,
+    "gripper_loss_weight": 0.25
+  },
+  "trainable_parameters": 16438215,
+  "cache_manifest": {
+    "format": "synthetic-test"
+  },
+  "feature_stats": {
+    "state_delta": {
+      "mean": [
+        -0.032734308391809464,
+        -0.008442244492471218,
+        0.01706892065703869,
+        0.01399839948862791,
+        -0.017461804673075676,
+        0.008890536613762379
+      ],
+      "std": [
+        0.9811191558837891,
+        1.0097604990005493,
+        1.0169367790222168,
+        0.9874652624130249,
+        1.0007476806640625,
+        1.025515079498291
+      ]
+    },
+    "prev_command": {
+      "mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "std": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "motion_mean": [
+      0.0050223334692418575,
+      0.009877326898276806,
+      0.00021694223687518388,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "motion_std": [
+      0.1966128945350647,
+      0.1972968429327011,
+      0.01992802880704403,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513
+    ]
+  },
+  "libero_data_used": false,
+  "encoder_updates": 0
+}

@@ -1,0 +1,73 @@
+fractal: shards read 1, episodes 20, frames 817
+fractal: shards read 2, episodes 40, frames 1732
+fractal: shards read 3, episodes 60, frames 2466
+fractal: shards read 4, episodes 80, frames 3340
+fractal: shards read 5, episodes 100, frames 4251
+fractal: shards read 6, episodes 120, frames 5048
+fractal: shards read 7, episodes 140, frames 5914
+fractal: shards read 8, episodes 160, frames 6650
+fractal: shards read 9, episodes 180, frames 7487
+fractal: shards read 10, episodes 200, frames 8277
+fractal: shards read 11, episodes 220, frames 8994
+fractal: shards read 12, episodes 240, frames 9971
+fractal: shards read 13, episodes 260, frames 10806
+fractal: shards read 14, episodes 280, frames 11559
+fractal: shards read 15, episodes 300, frames 12344
+fractal: shards read 16, episodes 320, frames 13206
+fractal: shards read 17, episodes 340, frames 14034
+fractal: shards read 18, episodes 360, frames 14842
+fractal: shards read 19, episodes 380, frames 15754
+fractal: shards read 20, episodes 400, frames 16633
+fractal: shards read 21, episodes 420, frames 17625
+fractal: shards read 22, episodes 440, frames 18508
+fractal: shards read 23, episodes 460, frames 19341
+{
+  "format": "separate-fit-inputs-v1",
+  "dataset": "fractal",
+  "spec": {
+    "root": "E:/dataset/fractal20220817_0.1.0/0.1.0",
+    "pattern": "fractal20220817_data-train.tfrecord-*",
+    "image": "steps/observation/image",
+    "text": "steps/observation/natural_language_instruction",
+    "hz": 3,
+    "position": [
+      "steps/observation/base_pose_tool_reached",
+      7,
+      3
+    ],
+    "gripper": [
+      "steps/observation/gripper_closed",
+      1,
+      0,
+      "close_positive"
+    ]
+  },
+  "label": "future EEF displacement at 0.2..3.2 s (nominal clock, linear interpolation, held after end) + close-positive gripper",
+  "seed": 42,
+  "per_shard_cap": 20,
+  "episodes": {
+    "train": 385,
+    "heldout": 72,
+    "read_but_unused": 3,
+    "skipped_no_text": 0
+  },
+  "train_frames": 15996,
+  "heldout_frames": 3029,
+  "unique_texts": 217,
+  "heldout_texts_seen_in_train": 0.5172413793103449,
+  "end_displacement_m_median": {
+    "train": 0.15107503533363342,
+    "heldout": 0.14198002219200134
+  },
+  "held_fraction": 0.13136662286465178,
+  "training_updates": 8192,
+  "batch_size": 16,
+  "inputs_sha256": "ac9a964248becb03216e6ba44f68b468b1d3e0e0ec74458fe0a5e318f6d38455",
+  "inputs_bytes": 708692041,
+  "plan_sha256": "3877f98904a13bc0454a1abffd8068c822f4996bbf586a5730a6d57f8fb4f582",
+  "normalizer_sha256": "e441e361578a4319447d6cb83a464fe4d98d18c001f1ba4d55b435ec75b2f286",
+  "text_parameters_sha256": "7aa6bf132091eae254d7d6f4f1a8eeceb9ae7ce1aac7774cc4e6fd7f8f8b4bc6",
+  "libero_data_used": false,
+  "model_loaded": false,
+  "elapsed_seconds": 49.21899999998277
+}

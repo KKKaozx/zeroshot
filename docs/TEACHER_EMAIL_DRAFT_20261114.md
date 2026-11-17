@@ -1,7 +1,7 @@
 # 给 Lipo 老师的邮件草稿（2026-11-14）
 
 用法：英文部分可以直接放进邮件；最后的中文是给你自己看的对照，不用发。
-种子 42 除 LIBERO-10 的反事实和全部组合（还在跑）以外都已填好（2026-11-14）。
+种子 42 的 16 个模型的结果都已填好（2026-11-15）。
 详细证据：`docs/LIBERO_FOUR_CONDITIONS_L10_CHECK_20261113.md`、`docs/PUBLISHED_RT1_CLIPORT_LIBERO_20261113.md`、`docs/LIBERO_FOUR_CONDITIONS_PLAN_20261108.md`。
 
 ---
@@ -32,14 +32,14 @@ Here is an update on the priorities from your last email, followed by two questi
 - 25 episodes with the 5 held-out paraphrases.
 Episodes use the same random seeds in every condition, so the conditions are compared on matched episodes.
 
-*Status.* All 16 seed-42 runs are trained, and most of them are evaluated. Success rates so far (original instruction / held-out paraphrases):
+*Status.* All 16 seed-42 runs are trained and evaluated. Success rates (original instruction / held-out paraphrases):
 
 | Suite | None | Paraphrase | Counterfactual | Combined |
 |---|---|---|---|---|
 | Object | 43.4% / 43.6% | 36.6% / 32.0% | 21.6% / 14.8% | 9.0% / 12.8% |
 | Goal | 18.0% / 13.2% | 26.4% / 24.0% | 11.0% / 10.4% | 9.8% / 6.4% |
-| Spatial | 7.6% / 8.4% | 8.8% / 9.2% | 10.2% / 7.6% | 6.7% / 6.7% (9 of 10 tasks) |
-| LIBERO-10 | 0.2% / 0.4% | 0.2% / 0.4% | still running | still running |
+| Spatial | 7.6% / 8.4% | 8.8% / 9.2% | 10.2% / 7.6% | 6.0% / 6.0% |
+| LIBERO-10 | 0.2% / 0.4% | 0.2% / 0.4% | 0.8% / 2.0% | 0.2% / 0.8% |
 
 *What I checked.*
 - **LIBERO-10 is close to 0%.** I looked for bugs and found none:
@@ -95,7 +95,7 @@ Zixiao
   - 反事实是"目标物体不在当前场景里"的别的 LIBERO 任务的指令，配"不动"，占训练样本的 20%；
   - 不能只从同一套件里选，因为 Spatial 和 Goal 的 10 个任务在同一个场景，同套件的别的指令其实做得到。
 - 评测：每个任务原指令 50 次（官方初始状态）+ 5 条测试换说法共 25 次；各条件用同样的随机种子，回合一一配对。
-- 进展：种子 42 的 16 个模型都训练完了，大部分已评测，结果见英文表格。
+- 进展：种子 42 的 16 个模型都训练完、评测完了，结果见英文表格。
 - 检查：
   - LIBERO-10 接近 0：找过程序错误，没找到。试跑时的旧评测程序也是 0/20；在训练示教上的动作误差和试跑模型（仿真 41.6%）差不多。LIBERO-10 任务很长（平均 276 步），每个要连做两件事；模型只看一个相机、不看历史，误差会累积。
   - Spatial 低（约 9%）：视频里机器人通常走到了指令说的那个碗，说明用了语言，但抓不起来。可能是 128×128 远景不够精确；已发表的结果一般还用腕部相机。

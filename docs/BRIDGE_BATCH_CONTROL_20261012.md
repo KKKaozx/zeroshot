@@ -50,7 +50,7 @@ CPU诊断198856已证实原始数据一致、处理后差异小于4.8e-7，原�
 在本地 PowerShell 上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在集群 Bash 中校验、解压并提交预检：

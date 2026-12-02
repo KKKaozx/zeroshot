@@ -48,7 +48,7 @@
 
 ```powershell
 Set-Location "D:\ntu_related\dissertation\GPU cluster"
-scp decoder_author_lr_v1.zip decoder_author_lr_v1.sha256 decoder_author_lr_setup.sh decoder_author_lr_preflight.sh decoder_author_lr_train.sh zixiao005@10.97.216.128:/projects/Zeroshot/
+scp decoder_author_lr_v1.zip decoder_author_lr_v1.sha256 decoder_author_lr_setup.sh decoder_author_lr_preflight.sh decoder_author_lr_train.sh USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 VS Code 集群 SSH 终端：

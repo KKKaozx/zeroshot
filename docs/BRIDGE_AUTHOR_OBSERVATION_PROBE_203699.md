@@ -50,7 +50,7 @@ fi
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_observation_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_observation_probe_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_observation_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_observation_probe_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash：
@@ -84,6 +84,6 @@ tar -czf "/projects/Zeroshot/bridge_author_obs_results_$AUTHOR_OBS_JOB.tar.gz" "
 本地用实际编号替换`JOBID`：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_author_obs_results_JOBID.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_author_obs_results_JOBID.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_author_obs_results_JOBID.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```

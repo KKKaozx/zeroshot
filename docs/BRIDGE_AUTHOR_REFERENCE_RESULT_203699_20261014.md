@@ -58,7 +58,7 @@ tar -czf /projects/Zeroshot/bridge_author_reference_results_203699.tar.gz \
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_author_reference_results_203699.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_author_reference_results_203699.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_author_reference_results_203699.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 

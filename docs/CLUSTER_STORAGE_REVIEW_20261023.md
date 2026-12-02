@@ -24,7 +24,7 @@
 本地上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_storage_cleanup_v1.py" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_storage_cleanup_v1.py" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：
@@ -57,7 +57,7 @@ du -sh /projects/_ssd/Zeroshot
 上传两个脚本以确保基础版本匹配：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_storage_cleanup_v1.py" "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_bridge_state_cleanup_v1.py" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_storage_cleanup_v1.py" "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_bridge_state_cleanup_v1.py" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群先预览，再执行本批Bridge清理：

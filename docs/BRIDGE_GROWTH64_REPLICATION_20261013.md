@@ -27,7 +27,7 @@
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_replication_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_replication_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端校验与解压，成功后提交一次预检和一份依赖其成功的正式拟合：
@@ -58,7 +58,7 @@ tail -n 20 "/projects/Zeroshot/logs/bridge-growth64-rep-fit-$REP64_FIT.out"
 $RepJobId = '实际正式复核编号'
 $Dest = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-growth64-rep-fit-$RepJobId"
 New-Item -ItemType Directory -Force -Path $Dest | Out-Null
-$Remote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-growth64-rep-fit-$RepJobId"
+$Remote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-growth64-rep-fit-$RepJobId"
 scp "$Remote/*.json" "$Remote/*.jsonl" "$Remote/*.npz" "$Remote/runner_snapshot.py" "$Dest/"
 ```
 

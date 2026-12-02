@@ -40,7 +40,7 @@ VIOLA（robosuite 仿真 Panda）到 LIBERO 的 DINO 画面相似度是 0.71，B
 本机 PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\viola_native_v1_20261103.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\viola_native_v1_20261103.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群：

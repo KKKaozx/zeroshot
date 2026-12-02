@@ -28,7 +28,7 @@
 本机PowerShell上传（压缩包不含原数据/大编码器/完整源权重，使用集群现存资产）：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_timestep_repair_v1_20261030.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_timestep_repair_v1_20261030.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群登录终端，首次部署和CPU身份准入：
@@ -65,7 +65,7 @@ tail -n 60 -F /projects/Zeroshot/logs/bridge-timestep-repair-${JOB}.out
 本机只取小结果，按实际JOB替换：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-timestep-repair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-timestep-repair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
 ```
 
 若CPU身份/版本/空间或GPU守卫失败，保留具体错误，不降守卫或自动提交。目录已存在时先看已有job_id和状态，不删除标记绕过。输出模型使用独立repair格式，不能冒充原始65536端点或论文13模型之一。

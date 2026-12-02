@@ -34,7 +34,7 @@ sacct -j 234100 --format=JobID,State,ExitCode,Elapsed,NodeList
 ```powershell
 $resultDir = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_full_capability_234100"
 New-Item -ItemType Directory -Force -Path $resultDir
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-full-capability-234100/small_results.zip" "$resultDir\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-full-capability-234100/small_results.zip" "$resultDir\small_results.zip"
 $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath "$resultDir\small_results.zip").Hash.ToLowerInvariant()
 if ($actual -ne "31aa1cfa990b5f0062778b803ca503ac446f036002b1f47834d6ccfb20124839") { throw "Result archive SHA mismatch" }
 Expand-Archive -LiteralPath "$resultDir\small_results.zip" -DestinationPath "$resultDir\cluster"

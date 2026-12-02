@@ -36,7 +36,7 @@ CPU小模型直接提取原作者compute_loss AST、使用真实einops及原EMA�
 Windows PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_native_training_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_native_training_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端：

@@ -37,7 +37,7 @@ tar -czf /projects/Zeroshot/pusht_dino_222758_results.tar.gz \
 本机PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/pusht_dino_222758_results.tar.gz "D:\ntu_related\dissertation\Zero_shot\"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/pusht_dino_222758_results.tar.gz "D:\ntu_related\dissertation\Zero_shot\"
 ```
 
 收到并核对小输出和固定视频后，可据此向老师汇报该骨干对照。当前不追加训练/预算/变体、不重复本轮实验、不访问final50；后续确认设计及LIBERO主基准仍按老师目标推进，不能把这一个开发结果当完整论文实验已完成。

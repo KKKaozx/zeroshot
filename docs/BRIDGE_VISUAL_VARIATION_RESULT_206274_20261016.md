@@ -67,7 +67,7 @@ ls -lh /projects/Zeroshot/bridge_visual_results_206274.tar.gz
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_visual_results_206274.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_visual_results_206274.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 仅两份run的小JSON、NPZ预测、日志和源码；排除全部PT及临时权重，完整token缓存位于其他目录，不会打包。不下载新数据或模型。

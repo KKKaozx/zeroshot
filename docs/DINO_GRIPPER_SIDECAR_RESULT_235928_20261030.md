@@ -42,7 +42,7 @@
 本机目标目录已创建，PowerShell下载：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/dino-gripper-sidecar-235928/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\dino_gripper_sidecar_235928\cluster\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/dino-gripper-sidecar-235928/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\dino_gripper_sidecar_235928\cluster\small_results.zip"
 ```
 
 收到后现有复核入口会校验5个固定成员、完整头的字节SHA、原report与终端一致性，独立从logits复算所有候选命令/事件指标；不训练或调用位姿模型：

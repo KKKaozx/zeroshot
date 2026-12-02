@@ -23,7 +23,7 @@
 本地上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_bridge_single_step_v1.zip" "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_bridge_single_step_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_bridge_single_step_v1.zip" "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_bridge_single_step_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群提交：
@@ -54,7 +54,7 @@ GPU 作业复现 [官方 notebook 第一项](https://github.com/octo-models/octo
 在本地 PowerShell 上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_official_smoke_v1.zip" "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_official_smoke_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_official_smoke_v1.zip" "D:/ntu_related/dissertation/Zero_shot/results/octo_preparation/octo_official_smoke_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在 VS Code 集群终端执行；安装成功后 GPU 推理才具备运行条件：

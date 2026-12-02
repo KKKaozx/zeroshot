@@ -17,7 +17,7 @@ protocol SHA256：`201eb0c22cdf266d83c845dc414f771f4df2ba96017fd2d0a8bc8c588beab
 PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_endpoint_action_audit_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_endpoint_action_audit_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 服务器提交：

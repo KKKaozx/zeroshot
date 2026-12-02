@@ -48,7 +48,7 @@
 本地PowerShell上传两个文件：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_window_coverage_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_window_coverage_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_window_coverage_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_window_coverage_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端执行，正式依赖预检成功；勿重复提交：
@@ -77,7 +77,7 @@ tail -n 20 "/projects/Zeroshot/logs/bridge-window-fit-$WINDOW_FIT.out"
 $WindowJobId = '填写正式作业号'
 $Dest = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-window-fit-$WindowJobId"
 New-Item -ItemType Directory -Force -Path $Dest | Out-Null
-$Remote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-window-fit-$WindowJobId"
+$Remote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-window-fit-$WindowJobId"
 scp "$Remote/*.json" "$Remote/*.jsonl" "$Remote/*.npz" "$Remote/runner_snapshot.py" "$Dest/"
 ```
 

@@ -62,7 +62,7 @@
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_heldout_evaluation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_heldout_evaluation_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_heldout_evaluation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_heldout_evaluation_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端，只提交一次：

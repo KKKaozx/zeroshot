@@ -34,7 +34,7 @@ DINO比CLIP的窗口等权整段位置误差低17.11%，旋转低15.12%；相对
 在本地PowerShell上传小打包脚本：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster\package_bridge_pair_229116_results.sh" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster\package_bridge_pair_229116_results.sh" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在集群执行：

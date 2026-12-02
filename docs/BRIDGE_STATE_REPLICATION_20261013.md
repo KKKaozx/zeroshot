@@ -47,7 +47,7 @@ fi
 以下命令仅在本地验收通过、ZIP已冻结后使用。Windows PowerShell上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_replication_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_replication_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端（Bash）：
@@ -88,7 +88,7 @@ du -h /projects/Zeroshot/bridge_state_rep_results_202463.tar.gz
 本地Windows PowerShell执行：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_state_rep_results_202463.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_state_rep_results_202463.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_state_rep_results_202463.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 

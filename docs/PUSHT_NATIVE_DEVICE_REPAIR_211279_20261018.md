@@ -21,7 +21,7 @@
 PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_native_device_repair_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_native_device_repair_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群提交见包内README；日志路径仍为logs/pusht-native20k-新作业号.out。先看到PUSHT_RESTORE_DEVICE PASSED，再看到PUSHT_NATIVE_STARTUP PASSED，才是本次恢复路径通过。

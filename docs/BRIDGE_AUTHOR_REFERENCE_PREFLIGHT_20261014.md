@@ -12,7 +12,7 @@ tar --exclude='*.pt' --exclude='*.ckpt' -czf /projects/Zeroshot/bridge_author_pr
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_author_preflight_results_203498.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_author_preflight_results_203498.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_author_preflight_results_203498.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
@@ -84,7 +84,7 @@ ZIP29,875字节（约29.2KiB）、10文件，SHA256：`c417ae6c08c68fc63e170ff7e
 Windows PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_preflight_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_preflight_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_preflight_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_preflight_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash：

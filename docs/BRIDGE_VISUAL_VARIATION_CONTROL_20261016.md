@@ -67,7 +67,7 @@ GPU预检为4共同＋4常学习率＋4恢复同学习率＋4降学习率，共1
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_visual_variation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_visual_variation_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_visual_variation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_visual_variation_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash：

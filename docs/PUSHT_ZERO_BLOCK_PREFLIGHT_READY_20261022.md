@@ -35,7 +35,7 @@ protocol SHA256：`0a0a709878b1d65b1a6adff42548afd252da18d2fbf9c452fc95393d15daf
 PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_zero_block_preflight_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_zero_block_preflight_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 服务器提交：

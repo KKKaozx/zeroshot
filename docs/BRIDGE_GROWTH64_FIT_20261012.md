@@ -9,7 +9,7 @@
 在本地PowerShell上传小型修复工具：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/scripts/fix_bridge_growth64_launcher.py" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/scripts/fix_bridge_growth64_launcher.py" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在集群终端运行：
@@ -67,7 +67,7 @@ fi
 先在本地PowerShell上传最终冻结包：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth64_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端校验并解压：
@@ -101,7 +101,7 @@ tail -n 15 "/projects/Zeroshot/logs/bridge-growth64-fit-$GROWTH_FIT.out"
 $GrowthJobId = '实际正式编号'
 $GrowthDest = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-growth64-fit-$GrowthJobId"
 New-Item -ItemType Directory -Force -Path $GrowthDest | Out-Null
-$GrowthRemote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-growth64-fit-$GrowthJobId"
+$GrowthRemote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-growth64-fit-$GrowthJobId"
 scp "$GrowthRemote/*.json" "$GrowthRemote/*.jsonl" "$GrowthRemote/*.npz" "$GrowthRemote/runner_snapshot.py" "$GrowthDest/"
 ```
 

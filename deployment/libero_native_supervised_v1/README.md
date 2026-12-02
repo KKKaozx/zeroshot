@@ -49,7 +49,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\libero_native_supervised_v1_20261031.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\libero_native_supervised_v1_20261031.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群终端：
@@ -79,8 +79,8 @@ tail -n 60 -F /projects/Zeroshot/logs/libero-native-supervised-${JOB}.out
 按真实JOB替换后在本机下载小报告和约525MB完整模型：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/libero-native-supervised-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\small_results.zip"
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/libero-native-supervised-JOB/policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\policy.pt"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/libero-native-supervised-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/libero-native-supervised-JOB/policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\policy.pt"
 ```
 
 本机入口默认只就绪检查；只有显式`--run`才执行。固定demo25–29的states[0]和XML，每回合只恢复一次，不读后续专家动作/状态、不作中途纠正，共最多1000tick/250策略调用、含加载600秒，不自动重跑。输出五份GIF、动作记录、每回合原生成功值和5次分母。

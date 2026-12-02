@@ -80,7 +80,7 @@ v2局部GPU只驻留实际224行，通过显式global-to-resident映射取得同
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_rotation_weight_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_rotation_weight_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_rotation_weight_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_rotation_weight_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

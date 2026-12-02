@@ -41,7 +41,7 @@ CPU检查调用原冻结源码的`RobotAdapterModel.sample`及实际多尺度dec
 本地PowerShell运行（文件放在项目目录，避免在兄弟目录增加副本）：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_project_condition_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_project_condition_probe_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_project_condition_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_project_condition_probe_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash运行：
@@ -75,6 +75,6 @@ tar -czf "/projects/Zeroshot/bridge_project_condition_results_$PROJECT_CONDITION
 本地PowerShell把下面`实际编号`替换为收到的作业编号：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_project_condition_results_实际编号.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_project_condition_results_实际编号.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_project_condition_results_实际编号.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```

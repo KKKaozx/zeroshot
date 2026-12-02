@@ -25,7 +25,7 @@ A40、4CPU、40GiB内存、30分钟硬上限。220882吞吐推算纯编码约186
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_dino_cache_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_dino_cache_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

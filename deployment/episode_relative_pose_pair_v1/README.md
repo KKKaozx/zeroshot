@@ -49,7 +49,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\episode_relative_pose_pair_v1_20261031.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\episode_relative_pose_pair_v1_20261031.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群终端：
@@ -79,7 +79,7 @@ tail -n 60 -F /projects/Zeroshot/logs/episode-relative-pair-${JOB}.out
 `job_id.txt`及输出目录存在就拒绝重提，保留锁和标记，不删除绕过。完成后`small_results.zip`只含指标、原预测和回执，不含约529MB/组的完整模型或Adam：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/episode-relative-pair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_results_20261031\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/episode-relative-pair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_results_20261031\small_results.zip"
 ```
 
 把JOB换成真实编号；本机接收目录已创建。先审阅该原结果，再决定是否取回候选`relative/policy.pt`，不自动运行下一项。

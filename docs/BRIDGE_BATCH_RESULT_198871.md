@@ -25,7 +25,7 @@
 在本地PowerShell运行：
 
 ```powershell
-scp -r zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-batch-fit-v2-198871 "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp -r USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-batch-fit-v2-198871 "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 本次已用保存的预测核对统计与标签，并比较三个混合组：

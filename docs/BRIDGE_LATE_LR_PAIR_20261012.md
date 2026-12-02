@@ -34,7 +34,7 @@
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_pair_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_pair_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_pair_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_pair_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash（仅提交一次）：
@@ -63,7 +63,7 @@ tail -n 12 "/projects/Zeroshot/logs/bridge-late-lr-fit-$LATE_FIT.out"
 $LateJobId = '实际正式作业编号'
 $LateDestination = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-late-lr-fit-$LateJobId"
 New-Item -ItemType Directory -Force -Path $LateDestination | Out-Null
-$LateRemote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-late-lr-fit-$LateJobId"
+$LateRemote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-late-lr-fit-$LateJobId"
 scp "$LateRemote/*.json" "$LateRemote/*.jsonl" "$LateRemote/*.npz" "$LateRemote/runner_snapshot.py" "$LateDestination/"
 ```
 

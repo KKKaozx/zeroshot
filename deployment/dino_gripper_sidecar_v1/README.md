@@ -32,7 +32,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\dino_gripper_sidecar_v1_20261030.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\dino_gripper_sidecar_v1_20261030.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群终端，首次部署和唯一提交（脚本先CPU身份准入，再请求10分钟A40；不另开预检作业）：
@@ -62,7 +62,7 @@ tail -n 60 -F /projects/Zeroshot/logs/dino-gripper-sidecar-${JOB}.out
 只取小结果（按实际JOB替换），供审阅后续是否准入：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/dino-gripper-sidecar-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/dino-gripper-sidecar-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
 ```
 
 ## 已准备但不自动执行的LIBERO接线
@@ -74,7 +74,7 @@ scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/dino-gripper-sidecar-JOB/sm
 本机取回原229116位姿模型（约529MB，原文件保持，SHA应为`730f06ecb417ff98d7e5270c114c2b062ce38347f0987c136b9d0359e8c4a6f5`）并从small_results.zip提取gripper.pt。该下载不是训练夹爪的前提：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-backbone-pair-a40-229116/dino/final_trainable.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_backbone_pair_a40_229116\cluster\extracted\dino\final_trainable.pt"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-backbone-pair-a40-229116/dino/final_trainable.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_backbone_pair_a40_229116\cluster\extracted\dino\final_trainable.pt"
 ```
 
 明确选定通过的head文件后，本地入口先不带`--run`只列文件状态；只有显式追加`--run`才加载完整模型/启动固定回合。命令中的HEAD应替换实际gripper.pt路径：

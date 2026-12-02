@@ -80,7 +80,7 @@ TensorFlow GPU库注册/缺库提示不代表PyTorch训练失败：该配方明�
 无需先下载两套大权重。只取保存结果，核对两组绝对指标、原损失控制的基本能力、配对随机流及保存预测；不新增采样或训练。
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-timestep-repair-v1r1-237013/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_timestep_repair_237013\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-timestep-repair-v1r1-237013/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_timestep_repair_237013\small_results.zip"
 ```
 
 原包内verify_results.py支持small-only，后续可复用其结果核查并独立计算关键指标，不运行实际模型。训练/源能力B1与物理动作合同B2仍未解除；236840仅监督关抽屉正对照5/5，不能据此恢复13模型。旧229116和全部原模型保留。

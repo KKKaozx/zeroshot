@@ -31,7 +31,7 @@
 当前只取已有小结果、审计原预测和保留证据，不启动新的诊断或训练。文件目录已创建，本机PowerShell：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/episode-relative-pair-v2r1-236744/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_236744\cluster\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/episode-relative-pair-v2r1-236744/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_236744\cluster\small_results.zip"
 ```
 
 当前回执在`reports/episode_relative_pair_236744/terminal_receipt.json`、`terminal_audit.json`、`source_baseline_recomputed.json`；原结果尚未下载，不写成已独立复算新预测或本地检查新Adam。

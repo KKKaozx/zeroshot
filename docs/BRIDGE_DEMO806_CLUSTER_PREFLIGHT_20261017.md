@@ -19,7 +19,7 @@
 ```powershell
 $demo806Files = @((Get-ChildItem "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_demo806_*.zip").FullName)
 $demo806Files += "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_demo806_v1.sha256"
-scp @demo806Files zixiao005@10.97.216.128:/projects/Zeroshot/
+scp @demo806Files USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 ## 集群只提交预检

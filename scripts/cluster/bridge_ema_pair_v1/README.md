@@ -17,7 +17,7 @@ https://github.com/real-stanford/diffusion_policy/blob/5ba07ac6661db573af695b419
 
 本地 PowerShell：
 ```powershell
-scp "D:/ntu_related/dissertation/GPU cluster/bridge_ema_pair_v1.zip" "D:/ntu_related/dissertation/GPU cluster/bridge_ema_pair_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/GPU cluster/bridge_ema_pair_v1.zip" "D:/ntu_related/dissertation/GPU cluster/bridge_ema_pair_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群 Bash：

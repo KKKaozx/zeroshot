@@ -5,7 +5,7 @@
 请先补齐报告：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/runs/pusht-native84k-212158/report.json "D:\ntu_related\dissertation\Zero_shot\reports\pusht_native_212158\report.json"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/runs/pusht-native84k-212158/report.json "D:\ntu_related\dissertation\Zero_shot\reports\pusht_native_212158\report.json"
 ```
 
 ## 下一项实际准备
@@ -27,7 +27,7 @@ scp zixiao005@10.97.216.128:/projects/Zeroshot/runs/pusht-native84k-212158/repor
 PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_project_cache_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_project_cache_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

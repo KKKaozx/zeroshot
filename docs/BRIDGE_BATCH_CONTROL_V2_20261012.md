@@ -15,7 +15,7 @@ v2只修正输入检查：严格固定原始输入及参考文件SHA256，浮点
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v2.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v2.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v2.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_batch_control_v2.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash：

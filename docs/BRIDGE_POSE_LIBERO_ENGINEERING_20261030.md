@@ -17,7 +17,7 @@
 用户手动下载已有权重（本机PowerShell；无需新集群作业）：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-full-capability-234100/final_policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_full_capability_234100\cluster\final_policy.pt"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-full-capability-234100/final_policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_full_capability_234100\cluster\final_policy.pt"
 ```
 
 本机检查及唯一正式执行入口：

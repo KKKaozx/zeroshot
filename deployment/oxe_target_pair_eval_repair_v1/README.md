@@ -11,7 +11,7 @@
 本地PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_target_pair_eval_repair_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_target_pair_eval_repair_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群仅提交新评价入口：

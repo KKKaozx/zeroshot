@@ -52,7 +52,7 @@
 本机PowerShell上传小代码/数值材料包，不上传权重或原数据副本：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_command8_source_v1_20261031.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_command8_source_v1_20261031.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端（目录若已存在，先保留并检查；不要覆盖旧提交目录）：
@@ -79,7 +79,7 @@ tail -n 80 -F /projects/Zeroshot/logs/bridge-command8-source-${JOB}.out
 $job = "实际编号"
 $dest = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_command8_source_$job\cluster"
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-command8-source-$job/small_results.zip" $dest
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-command8-source-$job/small_results.zip" $dest
 ```
 
 保留集群policy.pt及latest_state.pt；后续按原结果审阅，当前不清理、不自动提交任何后续任务。

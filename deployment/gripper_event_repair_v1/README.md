@@ -34,7 +34,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\gripper_event_repair_v1_20261031.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\gripper_event_repair_v1_20261031.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群终端：
@@ -64,7 +64,7 @@ tail -n 60 -F /projects/Zeroshot/logs/gripper-event-repair-${JOB}.out
 小结果可取回（按实际JOB替换）：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/gripper-event-repair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/gripper-event-repair-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\"
 ```
 
 新头采用独立`gripper-event-repair-head-v1`格式，源头2048+本阶段2048=4096总头更新，不能伪装为旧235928原头。当前包只准备该受控训练和结果验证，不会自动调用旧LIBERO加载器放行新头；若有头达到门槛，再依据已保存选择回执接入后续工程验证。

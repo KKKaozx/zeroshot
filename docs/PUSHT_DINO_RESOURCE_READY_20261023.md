@@ -28,8 +28,8 @@ DINO默认processor resize256后crop224，会改变原96×96画面的可见范�
 预训练权重约1.22GB，另上传一次，不夹入22KB代码包。PowerShell：
 
 ```powershell
-scp -r "D:\ntu_related\dissertation\Zero_shot\baselines\dinov2_large_frozen_assets_20261023" zixiao005@10.97.216.128:/projects/Zeroshot/
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_dino_resource_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp -r "D:\ntu_related\dissertation\Zero_shot\baselines\dinov2_large_frozen_assets_20261023" USER@CLUSTER_HOST:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_dino_resource_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

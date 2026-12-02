@@ -64,7 +64,7 @@ D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\Script
 **2. 上传并提交**（本机 PowerShell）：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\patch_readout_v1r1_20261101.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\patch_readout_v1r1_20261101.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：
@@ -86,7 +86,7 @@ tail -n 80 -F /projects/Zeroshot/logs/patch-readout-${JOB}.out
 $job = "实际编号"
 $dest = "D:\ntu_related\dissertation\Zero_shot\reports\patch_readout_$job"
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/patch-readout-$job/small_results.tgz" $dest
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/patch-readout-$job/small_results.tgz" $dest
 ```
 
 ## 预算与资源

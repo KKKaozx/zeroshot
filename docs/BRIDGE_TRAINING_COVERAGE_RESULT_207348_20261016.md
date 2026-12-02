@@ -44,7 +44,7 @@ ls -lh /projects/Zeroshot/bridge_training_coverage_results_207348.tar.gz
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_training_coverage_results_207348.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_training_coverage_results_207348.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 只取两份run的JSON/更新日志/预测/源码，不下载约1.88GiB完整特征缓存或最终权重。缓存位于包目录，tar从runs取文件且排除PT，不会包含它。预期17个小文件、7份预测（须按冻结执行源码核对实际清单），无需重新执行任何NN编码/训练/采样。

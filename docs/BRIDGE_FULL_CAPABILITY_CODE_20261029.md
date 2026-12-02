@@ -26,7 +26,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_full_capability_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_full_capability_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 ## 集群解压、准入与唯一提交
@@ -71,7 +71,7 @@ sacct -j "$JOB" --format=JobID,State,ExitCode,Elapsed,NodeList
 $jobId = "替换为实际作业编号"
 $resultDir = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_full_capability_$jobId"
 New-Item -ItemType Directory -Force -Path $resultDir
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-full-capability-$jobId/small_results.zip" $resultDir
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-full-capability-$jobId/small_results.zip" $resultDir
 Expand-Archive -LiteralPath "$resultDir\small_results.zip" -DestinationPath "$resultDir\cluster"
 & "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\Scripts\python.exe" -B "D:\ntu_related\dissertation\Zero_shot\deployment\bridge_full_capability_v1\bcap_verify.py" "$resultDir\cluster" --small-only
 ```

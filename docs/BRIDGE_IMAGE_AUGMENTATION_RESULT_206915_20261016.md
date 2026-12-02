@@ -41,7 +41,7 @@ ls -lh /projects/Zeroshot/bridge_image_augmentation_results_206915.tar.gz
 本地PowerShell执行：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_image_augmentation_results_206915.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_image_augmentation_results_206915.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 下载后只读核验27份原有预检/正式文件加两份增强轨迹日志（预期29个文件，须按实际源码生成清单核对），预计几MB。严禁重跑相同NN试验来生成另一份结果；文件缺失时只补取缺失的小文件。最终非CLIP权重保留集群，保持完整图像控制202278与失败增强组的可复查记录。

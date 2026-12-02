@@ -40,6 +40,6 @@ x0相对epsilon轨迹位置下降18.44%、轨迹旋转下降39.00%，终点位�
 ```powershell
 $oxeResultDir = "D:\ntu_related\dissertation\Zero_shot\reports\oxe_target_eval_repair_232091\cluster"
 New-Item -ItemType Directory -Force -Path $oxeResultDir | Out-Null
-$oxeResultRemote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/oxe-target-short-eval-fixed-232091"
+$oxeResultRemote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/oxe-target-short-eval-fixed-232091"
 scp "${oxeResultRemote}/report.json" "${oxeResultRemote}/repair_receipt.json" "${oxeResultRemote}/predictions_and_targets.npz" $oxeResultDir
 ```

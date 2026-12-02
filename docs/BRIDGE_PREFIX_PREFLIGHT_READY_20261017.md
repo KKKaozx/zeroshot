@@ -37,7 +37,7 @@ Python语法、CLI导入、Bash语法、完整CPU数据入口以及ZIP逐文件S
 上传ZIP到`/projects/Zeroshot/`。可使用现有文件传输方式，或在本地PowerShell运行：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_prefix_pair_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_prefix_pair_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群运行：

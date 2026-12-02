@@ -39,7 +39,7 @@
 完整说明在[包内README](../deployment/gripper_event_repair_v1/README.md)。本机PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\gripper_event_repair_v1_20261031.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\gripper_event_repair_v1_20261031.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 用户审阅后，集群终端首次部署／唯一提交：

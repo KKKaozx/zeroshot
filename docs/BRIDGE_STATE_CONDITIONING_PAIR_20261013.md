@@ -44,7 +44,7 @@ CLIP和夹爪保持冻结；八层Adapter、多尺度U-Net、x0目标、DDPM100�
 本地Windows PowerShell执行：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_conditioning_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_conditioning_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_conditioning_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_conditioning_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端执行。已有bridge_growth64_v1和bridge_growth128_v1必须保留；包复用原数据、权重和环境，无新安装/下载：

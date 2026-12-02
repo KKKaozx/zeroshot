@@ -51,7 +51,7 @@ CLIP、8层Adapter、多尺度U-Net、动作归一化、图像处理、x0位姿M
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth128_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth128_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth128_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_growth128_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端连续执行，校验或提交失败会停止后续命令：
@@ -78,7 +78,7 @@ tail -n 20 "/projects/Zeroshot/logs/bridge-growth128-fit-$GROWTH128_FIT.out"
 $GrowthJobId = '201663'
 $Dest = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-growth128-fit-$GrowthJobId"
 New-Item -ItemType Directory -Force -Path $Dest | Out-Null
-$Remote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-growth128-fit-$GrowthJobId"
+$Remote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-growth128-fit-$GrowthJobId"
 scp "$Remote/*.json" "$Remote/*.jsonl" "$Remote/*.npz" "$Remote/runner_snapshot.py" "$Dest/"
 ```
 

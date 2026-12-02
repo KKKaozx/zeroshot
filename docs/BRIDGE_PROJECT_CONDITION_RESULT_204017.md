@@ -59,7 +59,7 @@ tar -czf /projects/Zeroshot/bridge_project_condition_results_204017.tar.gz bridg
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_project_condition_results_204017.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_project_condition_results_204017.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_project_condition_results_204017.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 

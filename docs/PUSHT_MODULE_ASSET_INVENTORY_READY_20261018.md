@@ -24,7 +24,7 @@
 Windows PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_module_assets_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_module_assets_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群首次解压及CPU提交（已有目录则拒绝覆盖）：

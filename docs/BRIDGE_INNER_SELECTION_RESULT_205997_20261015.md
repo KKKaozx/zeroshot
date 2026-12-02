@@ -58,7 +58,7 @@ ls -lh /projects/Zeroshot/bridge_selection_results_205997.tar.gz
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_selection_results_205997.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_selection_results_205997.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 只打包两份run目录的小报告/预测/日志/源码，明确排除best.pt、final.pt及临时权重；完整CLIP token缓存在别的目录，不包含在包内。不下载两份约1GB的神经网络权重，不重跑任何评分。

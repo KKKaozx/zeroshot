@@ -49,7 +49,7 @@ fi
 ZIP共15,796字节，SHA256为`1229e9df1d79a94b5eab41bc2fa02955462538390d33665e57f179e4ebdb24d6`。
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_inner_selection_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_inner_selection_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_inner_selection_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_inner_selection_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 ## 第二步：集群Bash只提交一次预检

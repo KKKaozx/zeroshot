@@ -49,7 +49,7 @@ CPU三项测试通过：原生diffusion_loss在固定t0/固定噪声下的实际
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_low_noise_pair_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_low_noise_pair_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群已登录终端：
@@ -80,7 +80,7 @@ tail -n 80 -F "/projects/Zeroshot/logs/bridge-low-pair-${JOB}.out"
 $jobId = "替换为实际作业编号"
 $resultDir = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_low_noise_pair_$jobId"
 New-Item -ItemType Directory -Force -Path $resultDir
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-low-pair-$jobId/small_results.zip" "$resultDir\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-low-pair-$jobId/small_results.zip" "$resultDir\small_results.zip"
 Get-FileHash -Algorithm SHA256 -LiteralPath "$resultDir\small_results.zip"
 Expand-Archive -LiteralPath "$resultDir\small_results.zip" -DestinationPath "$resultDir\cluster"
 & "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\Scripts\python.exe" -B "D:\ntu_related\dissertation\Zero_shot\deployment\bridge_low_noise_pair_v1\verify_low_pair.py" "$resultDir\cluster" --source-trace "D:\ntu_related\dissertation\Zero_shot\reports\bridge_rotation_trace_235002\cluster"

@@ -42,7 +42,7 @@ Python3.9语法、CLI、Bash、ZIP/SHA检查通过。小型两层Adapter证实�
 Windows PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_frontend_resource_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_frontend_resource_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群首次解压与提交：

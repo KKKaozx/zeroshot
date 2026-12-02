@@ -38,7 +38,7 @@ Slurm上限3小时，含训练、最终评价和保存，不是预计耗时。�
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_reference_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_reference_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_reference_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_author_reference_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash（只提交一次）：
@@ -72,7 +72,7 @@ tar --exclude='*.pt' --exclude='*.ckpt' -czf "/projects/Zeroshot/bridge_author_r
 本地使用实际作业号替换下面的`JOBID`：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_author_reference_results_JOBID.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_author_reference_results_JOBID.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_author_reference_results_JOBID.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 

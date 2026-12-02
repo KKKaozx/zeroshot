@@ -15,7 +15,7 @@ tar --exclude='*.pt' --exclude='*.partial' -czf /projects/Zeroshot/bridge_covera
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_coverage_replication_results_207558.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_coverage_replication_results_207558.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 预期17小文件/7预测快照须按实际冻结运行代码核对；不下载529MB权重或1.88GiB完整缓存。终端记录：[summary](../reports/bridge_coverage_replication_207558_terminal_summary.json)。
@@ -59,7 +59,7 @@ tail -n 15 /projects/Zeroshot/logs/bridge-coverage-rep-fit-207558.out
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_coverage_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_coverage_replication_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_coverage_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_coverage_replication_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

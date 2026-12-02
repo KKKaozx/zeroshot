@@ -32,7 +32,7 @@
 
 ```powershell
 Set-Location "D:\ntu_related\dissertation\GPU cluster"
-scp decoder_pair_v1.zip decoder_pair_v1.sha256 decoder_pair_setup.sh decoder_pair_preflight.sh decoder_pair_train.sh zixiao005@10.97.216.128:/projects/Zeroshot/
+scp decoder_pair_v1.zip decoder_pair_v1.sha256 decoder_pair_setup.sh decoder_pair_preflight.sh decoder_pair_train.sh USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 ## 第二步：集群终端提交 setup 与 GPU 预检

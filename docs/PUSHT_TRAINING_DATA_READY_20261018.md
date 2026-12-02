@@ -25,7 +25,7 @@ Python3.9语法、CLI帮助、Bash语法、ZIP/SHA；五种危险归档拒绝、
 Windows PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_training_data_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\pusht_training_data_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

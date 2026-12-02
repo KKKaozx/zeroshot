@@ -31,7 +31,7 @@
 上传（本地 PowerShell）：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_bridge_supervision_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_bridge_supervision_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群先提交短预检：
@@ -61,7 +61,7 @@ tail -n 60 -f /projects/Zeroshot/logs/oxe-bridge-supervision-JOB_ID.out
 独立修复包`cluster_packages/oxe_bridge_supervision_frozen_repair_v1.zip`保留原主包不改。运行`bash submit_once.sh 1`会先在登录节点比较当前既有失败文件；任何额外编码器/缓冲区变化、顺序差或未识别常量字节都会停止。确认后只恢复已存原始常量，仍必须通过原完整冻结摘要/初始学习摘要/首批损失和梯度精确重放，然后重提原零更新的第一段，无重复短训练。修复协议和源哈希额外绑定到诊断checkpoint。
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_bridge_supervision_frozen_repair_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\oxe_bridge_supervision_frozen_repair_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 ```bash

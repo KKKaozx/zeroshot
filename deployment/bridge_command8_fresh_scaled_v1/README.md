@@ -48,7 +48,7 @@
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_command8_fresh_scaled_v1_20261031.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_command8_fresh_scaled_v1_20261031.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端：
@@ -75,7 +75,7 @@ tail -n 80 -F /projects/Zeroshot/logs/bridge-command8-fresh-scaled-${JOB}.out
 $job = "实际编号"
 $dest = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_command8_fresh_scaled_$job\cluster"
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-command8-fresh-scaled-$job/small_results.zip" $dest
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-command8-fresh-scaled-$job/small_results.zip" $dest
 ```
 
 保留集群policy.pt及latest_state.pt。助手本轮没有SSH、sbatch或任何训练/仿真操作。

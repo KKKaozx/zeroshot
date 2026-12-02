@@ -33,7 +33,7 @@
 本机 PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_reclaim_space_20261029.py" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\scripts\cluster_reclaim_space_20261029.py" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群：

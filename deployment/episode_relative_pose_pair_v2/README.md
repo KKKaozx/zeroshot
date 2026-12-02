@@ -49,7 +49,7 @@ relative: f_candidate = 初态相对9D状态
 本机PowerShell：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\episode_relative_pose_pair_v2_20261031.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\episode_relative_pose_pair_v2_20261031.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 集群使用新目录，不改旧v1：
@@ -77,5 +77,5 @@ tail -n 60 -F /projects/Zeroshot/logs/episode-relative-pair-v2-${JOB}.out
 不删除锁/job_id/结果来绕过重复保护。完成后只取小报告与原预测，JOB替换真实编号：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/episode-relative-pair-v2-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_results_20261031\small_results_v2.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/episode-relative-pair-v2-JOB/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\episode_relative_pair_results_20261031\small_results_v2.zip"
 ```

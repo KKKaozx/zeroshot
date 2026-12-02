@@ -81,7 +81,7 @@ tail -n 15 /projects/Zeroshot/logs/bridge-aug-preflight-206895.out
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_image_augmentation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_image_augmentation_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_image_augmentation_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_image_augmentation_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群终端：

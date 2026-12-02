@@ -47,7 +47,7 @@ SHA256：`06a5e80a94b60f1e7252f989fb6e7c755a3581d6816d328c0d02ab2293085f84`。
 本机PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_rotation_trace_v1.zip" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\bridge_rotation_trace_v1.zip" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 用户已登录的集群终端：
@@ -80,7 +80,7 @@ tail -n 80 -F "/projects/Zeroshot/logs/bridge-rotation-trace-${JOB}.out"
 $jobId = "替换为实际作业编号"
 $resultDir = "D:\ntu_related\dissertation\Zero_shot\reports\bridge_rotation_trace_$jobId"
 New-Item -ItemType Directory -Force -Path $resultDir
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-rotation-trace-$jobId/small_results.zip" "$resultDir\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-rotation-trace-$jobId/small_results.zip" "$resultDir\small_results.zip"
 Get-FileHash -Algorithm SHA256 -LiteralPath "$resultDir\small_results.zip"
 Expand-Archive -LiteralPath "$resultDir\small_results.zip" -DestinationPath "$resultDir\cluster"
 & "D:\ntu_related\dissertation\Zero_shot\training_cache\libero_native_env_v1\Scripts\python.exe" -B "D:\ntu_related\dissertation\Zero_shot\deployment\bridge_rotation_trace_v1\verify_trace.py" "$resultDir\cluster" --source-results "D:\ntu_related\dissertation\Zero_shot\reports\bridge_full_capability_234100\cluster"

@@ -46,7 +46,7 @@ bridge-fixed-fit-208964 bridge-fixed-preflight-208897 bridge-fixed-fit-208926
 本地PowerShell下载：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge-fixed-208964-results.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge-fixed-208964-results.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 ```
 
 后续本地核验范围：原协议/源码及修复合同哈希，实际恢复和失败入口无训练的证据，7978条更新编号/学习率、上下文参数/Adam冻结、全部3664行目标/上下文一致性、完整三采样预测的float64位置/旋转复算，以及窗口/演示等权、逐任务/演示/终点比较。PT仍留在集群；参数与Adam冻结的强度区分运行断言证据与本地逐参数检查，不冒称已下载大权重核验。

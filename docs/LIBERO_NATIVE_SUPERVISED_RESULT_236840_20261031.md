@@ -54,8 +54,8 @@ policy SHA cb79d8333de212aa95810050908dba90e543ccf0f76560e70fc29deb4d824bd8、�
 ## 接下来只取现有端点并完成实际验收
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/libero-native-supervised-236840/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\small_results.zip"
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/libero-native-supervised-236840/policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\policy.pt"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/libero-native-supervised-236840/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/libero-native-supervised-236840/policy.pt" "D:\ntu_related\dissertation\Zero_shot\reports\libero_native_supervised_results_20261031\policy.pt"
 ```
 
 取回后核对端点SHA、原报告与保存预测，再执行已准备的`evaluate_local.py --run`：demo25–29，各200tick/50调用，总600秒，保存五份视频与原生成功结果。当前模型与小ZIP在本机仍缺，尚未加载新模型或开始仿真。没有新增训练授权/提交、续步、种子或自动重试；离线MSE不设成无限前置门槛。

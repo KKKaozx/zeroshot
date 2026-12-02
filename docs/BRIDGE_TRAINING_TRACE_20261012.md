@@ -34,7 +34,7 @@
 在本地PowerShell上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_training_trace_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_training_trace_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_training_trace_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_training_trace_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在集群Bash执行一次：
@@ -73,7 +73,7 @@ tail -n 15 "/projects/Zeroshot/logs/bridge-trace-fit-$TRACE_FIT.out"
 $TraceJobId = '实际正式编号'
 $TraceDestination = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-trace-fit-$TraceJobId"
 New-Item -ItemType Directory -Force -Path $TraceDestination | Out-Null
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.json" "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.jsonl" "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.npz" "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/runner_snapshot.py" "$TraceDestination/"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.json" "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.jsonl" "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/*.npz" "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-trace-fit-$TraceJobId/runner_snapshot.py" "$TraceDestination/"
 ```
 
 这个下载命令不包含`.pt`，不要直接`scp -r`整个正式输出目录。

@@ -60,7 +60,7 @@ ZIP约694MiB，解压约779MiB，本地两份合计约1.44GiB；未下载新数�
 在本地PowerShell上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_expansion_training_v1.zip" "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_expansion_training_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_expansion_training_v1.zip" "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_expansion_training_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 在集群终端校验、解压，先提交CPU环境/分区检查，训练依赖检查成功：

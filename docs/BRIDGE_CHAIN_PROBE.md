@@ -29,7 +29,7 @@ CPU三项检查通过：hook不改变生产输出/RNG、移除步间噪声保持
 本地PowerShell上传：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_chain_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_chain_probe_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_chain_probe_v1.zip" "D:/ntu_related/dissertation/Zero_shot/training_cache/exports/bridge_chain_probe_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群先校验解压：

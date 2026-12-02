@@ -28,7 +28,7 @@ tar -czf /projects/Zeroshot/bridge_prior_results_205648.tar.gz --exclude='*.pt' 
 本地PowerShell：
 
 ```powershell
-scp zixiao005@10.97.216.128:/projects/Zeroshot/bridge_prior_results_205648.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
+scp USER@CLUSTER_HOST:/projects/Zeroshot/bridge_prior_results_205648.tar.gz "D:/ntu_related/dissertation/Zero_shot/reports/"
 tar -xzf "D:/ntu_related/dissertation/Zero_shot/reports/bridge_prior_results_205648.tar.gz" -C "D:/ntu_related/dissertation/Zero_shot/reports"
 ```
 
@@ -135,7 +135,7 @@ fi
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_prior_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_prior_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_prior_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_state_prior_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash：

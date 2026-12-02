@@ -42,7 +42,7 @@
 本机PowerShell上传：
 
 ```powershell
-scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\dino_gripper_sidecar_v1_20261030.zip" "zixiao005@10.97.216.128:/projects/Zeroshot/"
+scp "D:\ntu_related\dissertation\Zero_shot\cluster_packages\dino_gripper_sidecar_v1_20261030.zip" "USER@CLUSTER_HOST:/projects/Zeroshot/"
 ```
 
 用户审阅10分钟预算后，在集群终端首次部署/提交：

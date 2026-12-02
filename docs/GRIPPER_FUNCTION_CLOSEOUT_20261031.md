@@ -60,8 +60,8 @@
 交接约定由用户手动SSH/scp，助手不代登。目录已创建。本机PowerShell：
 
 ```powershell
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/gripper-event-repair-236140/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\gripper_event_repair_236140\cluster\small_results.zip"
-scp "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-backbone-pair-a40-229116/dino/final_trainable.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_backbone_pair_a40_229116\cluster\extracted\dino\final_trainable.pt"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/gripper-event-repair-236140/small_results.zip" "D:\ntu_related\dissertation\Zero_shot\reports\gripper_event_repair_236140\cluster\small_results.zip"
+scp "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-backbone-pair-a40-229116/dino/final_trainable.pt" "D:\ntu_related\dissertation\Zero_shot\reports\bridge_backbone_pair_a40_229116\cluster\extracted\dino\final_trainable.pt"
 ```
 
 收到后仅复核已有结果并校验原位姿SHA，再做真实加载核对：

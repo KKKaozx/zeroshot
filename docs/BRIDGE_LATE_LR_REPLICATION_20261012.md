@@ -31,7 +31,7 @@ seed43的单变量对照200150已核验：共同参数和Adam状态相同，原�
 本地PowerShell：
 
 ```powershell
-scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_replication_v1.sha256" zixiao005@10.97.216.128:/projects/Zeroshot/
+scp "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_replication_v1.zip" "D:/ntu_related/dissertation/Zero_shot/cluster_packages/bridge_late_lr_replication_v1.sha256" USER@CLUSTER_HOST:/projects/Zeroshot/
 ```
 
 集群Bash，仅提交一次。一个作业依次运行两个初始化，不需要提交四个训练作业：
@@ -63,7 +63,7 @@ $LrRepJobId = '实际正式作业编号'
 foreach ($LrRepSeed in @(42,44)) {
     $LrRepDestination = "D:/ntu_related/dissertation/Zero_shot/reports/bridge-lr-rep-fit-$LrRepJobId/seed$LrRepSeed"
     New-Item -ItemType Directory -Force -Path $LrRepDestination | Out-Null
-    $LrRepRemote = "zixiao005@10.97.216.128:/projects/Zeroshot/runs/bridge-lr-rep-fit-$LrRepJobId/seed$LrRepSeed"
+    $LrRepRemote = "USER@CLUSTER_HOST:/projects/Zeroshot/runs/bridge-lr-rep-fit-$LrRepJobId/seed$LrRepSeed"
     scp "$LrRepRemote/*.json" "$LrRepRemote/*.jsonl" "$LrRepRemote/*.npz" "$LrRepRemote/runner_snapshot.py" "$LrRepDestination/"
 }
 ```

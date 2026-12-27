@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\tools\check_training_study_cpu_20261226.py", line 37, in <module>
+    with C(): sys.argv = ['x', '--root', str(R), '--runs', *[str(e['index']) for e in extra], '--output-root', str(out), '--smoke']; M.main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_training_study_v1\train_study.py", line 174, in main
+    raise ValueError('一个作业里不能混用两种指令表')
+ValueError: 一个作业里不能混用两种指令表

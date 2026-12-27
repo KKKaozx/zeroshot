@@ -1,0 +1,38 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_none_s47/policy_final.pt",
+ "policy_sha256": "500087c40cad24f48f12ec80f35ae333e55fcdd5161194637fdab37d939ceb1b",
+ "run_info": {
+  "index": 8,
+  "suite": "libero_goal",
+  "condition": "none",
+  "seed": 47,
+  "name": "libero_goal_none_s47"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "empty instruction on states 0-49; every episode runs all ticks",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_none_s47",
+ "tasks_done": 10,
+ "complete": true,
+ "episodes": 500,
+ "first_completed_task": {
+  "none": 491,
+  "5": 4,
+  "4": 4,
+  "1": 1
+ },
+ "first_moved": {
+  "akita_black_bowl_1": 419,
+  "nothing": 72,
+  "wine_bottle_1": 7,
+  "wooden_cabinet_1:0": 1,
+  "cream_cheese_1": 1
+ }
+}

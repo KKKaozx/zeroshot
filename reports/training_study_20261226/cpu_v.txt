@@ -1,0 +1,7 @@
+JOB suite libero_goal  runs ['chk_bowl_less']  frames 400  updates per run 4  partly online False
+ENCODED in 13 s, GPU reserved 0.0 GiB
+RUN 60 chk_bowl_less  suite libero_goal  condition bowl_less  seed 45  frames 400  updates 4
+UPDATE 1 loss_last1000 0.4356  10.453 s/update  job elapsed 25 s
+TRAINING_STUDY_COMPLETE {"execution_complete": true, "run": {"index": 60, "suite": "libero_goal", "condition": "bowl_less", "seed": 45, "name": "chk_bowl_less"}, "optimizer_updates": 4, "frames": 400, "batch": 16, "online_encoding": false, "gpu_bank_frames": 400, "counts": {"samples": 64, "sentence_choice": [0, 0, 0, 0, 0, 0]}, "plan": {"frames_kept_from_base_plan": 0.703125, "task_share": [0.15625, 0.0625, 0.078125, 0.046875, 0.015625, 0.078125, 0.0625, 0.1875, 0.1875, 0.125]}, "job_encode_seconds": 13.452999999999975, "seconds_per_update": 10.53125, "run_seconds": 42.73500000000013, "peak_reserved_gib": 0.0, "plan_sha256": "9ff584e537078f53f02c93c625ec7adb919174d15c841458d6cdd03e35f6a888", "smoke": true, "slurm_job": null, "policy_sha256": "6954dd217c663a7194cba18b8d394c9afa63724511eb337157ff883738b0caa3"}
+JOB DONE: 1 runs in 57 s
+RESULT new bowl_less 2c91185cc7d5da43 language 290f11fd89e2 (10, 21, 768) sentences ['put the bowl on the plate'] [1, 0.25, 1, 0.25, 0.25, 0.25, 1, 1, 1, 1]

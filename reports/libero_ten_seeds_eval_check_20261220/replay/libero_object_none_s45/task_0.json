@@ -1,0 +1,104 @@
+{
+ "task_id": 0,
+ "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+ "suite": "libero_object",
+ "texts": [
+  "pick up the alphabet soup and place it in the basket",
+  "May I ask you to lift the alphabet soup and put it in the basket?",
+  "Would you kindly grab the alphabet soup and place it in the basket?",
+  "Would you mind picking up the alphabet soup and putting it in the basket?",
+  "Could you lift the alphabet soup and put it inside the basket?",
+  "Could you pick the alphabet soup up and place it in the basket?"
+ ],
+ "own": "alphabet_soup_1",
+ "watched": {
+  "alphabet_soup_1": [
+   [
+    "in",
+    "alphabet_soup_1",
+    "basket_1_contain_region"
+   ]
+  ],
+  "salad_dressing_1": [
+   [
+    "in",
+    "salad_dressing_1",
+    "basket_1_contain_region"
+   ]
+  ],
+  "cream_cheese_1": [
+   [
+    "in",
+    "cream_cheese_1",
+    "basket_1_contain_region"
+   ]
+  ],
+  "milk_1": [
+   [
+    "in",
+    "milk_1",
+    "basket_1_contain_region"
+   ]
+  ],
+  "tomato_sauce_1": [
+   [
+    "in",
+    "tomato_sauce_1",
+    "basket_1_contain_region"
+   ]
+  ],
+  "butter_1": [
+   [
+    "in",
+    "butter_1",
+    "basket_1_contain_region"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "episodes": [
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 0,
+   "episode": 0,
+   "seed": 1,
+   "instruction": "May I ask you to lift the alphabet soup and put it in the basket?",
+   "success": true,
+   "ticks": 121,
+   "calls": 31,
+   "gripper_switches": 1,
+   "eef_displacement": 0.28131376047477324,
+   "eef_path": 1.2091327179279847,
+   "first_tick": {
+    "alphabet_soup_1": 121
+   },
+   "true_at_end": [
+    "alphabet_soup_1"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 1,
+   "episode": 1,
+   "seed": 2,
+   "instruction": "May I ask you to lift the alphabet soup and put it in the basket?",
+   "success": true,
+   "ticks": 159,
+   "calls": 40,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3203529156996379,
+   "eef_path": 1.473537531793874,
+   "first_tick": {
+    "alphabet_soup_1": 159
+   },
+   "true_at_end": [
+    "alphabet_soup_1"
+   ]
+  }
+ ],
+ "environments": 1,
+ "seconds": 66.09399999999732,
+ "env_ticks": 280
+}

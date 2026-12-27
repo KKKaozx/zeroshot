@@ -1,0 +1,634 @@
+{
+ "phrases": {
+  "on top of": {
+   "pairs": 15,
+   "owned": 0.10666666666666667,
+   "control": 0.0,
+   "difference": 0.10666666666666667,
+   "p": 0.12455875441245587,
+   "p_holm": 0.4982350176498235,
+   "verdict": "no effect"
+  },
+  "turn on the": {
+   "pairs": 45,
+   "owned": 0.0,
+   "control": 0.0,
+   "difference": 0.0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "verdict": "no effect"
+  },
+  "open the": {
+   "pairs": 40,
+   "owned": 0.005,
+   "control": 0.005,
+   "difference": 0.0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "verdict": "no effect"
+  },
+  "push the ... to the front of": {
+   "pairs": 45,
+   "owned": 0.0,
+   "control": 0.0,
+   "difference": 0.0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "verdict": "no effect"
+  }
+ },
+ "conclusion": "no phrase has an effect",
+ "part_D": {
+  "pairs": 30,
+  "place": 0.19333333333333333,
+  "object": 0.10666666666666667,
+  "difference": 0.08666666666666667,
+  "p": 0.34169658303416967,
+  "verdict": "not supported",
+  "by_task": {
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.68,
+    0.0
+   ],
+   "4": [
+    0.4800000000000001,
+    0.0
+   ],
+   "6": [
+    0.0,
+    0.2
+   ],
+   "7": [
+    0.0,
+    0.0
+   ],
+   "8": [
+    0.0,
+    0.44000000000000006
+   ]
+  },
+  "without_ambiguous": {
+   "pairs": 15,
+   "difference": 0.04,
+   "p": 0.7809621903780962
+  },
+  "plain_default": 0.006666666666666667
+ },
+ "part_D_explanations": {
+  "agree": {
+   "pairs": 10,
+   "place": 0.58,
+   "object": 0.0,
+   "difference": 0.58,
+   "p": 0.008269917300826992
+  },
+  "disagree": {
+   "pairs": 20,
+   "place": 0.0,
+   "object": 0.16,
+   "difference": -0.16,
+   "p": 0.03050969490305097
+  },
+  "cream_cheese": {
+   "pairs": 5,
+   "place": 0.0,
+   "object": 0.2,
+   "difference": -0.2,
+   "p": 0.4972050279497205
+  },
+  "no_bowl_word_in_either": {
+   "pairs": 15,
+   "place": 0.0,
+   "object": 0.14666666666666667,
+   "difference": -0.14666666666666667,
+   "p": 0.12491875081249187
+  },
+  "without_task_8": {
+   "pairs": 25,
+   "place": 0.23199999999999998,
+   "object": 0.04,
+   "difference": 0.192,
+   "p": 0.033969660303396966
+  },
+  "word_bowl": {
+   "pairs": 15,
+   "difference": 0.4533333333333333,
+   "p": 0.001949980500194998
+  },
+  "rate_without_the_word": 0.07333333333333333,
+  "distance": {
+   "mean_difference": -0.3503637909889221,
+   "place_version_closer": 30,
+   "difference_at_equal_distance": 0.7000530865452901,
+   "slope": 1.7507129918232414,
+   "p": 0.0015999200039998,
+   "near": {
+    "pairs": 10,
+    "place": 0.4800000000000001,
+    "object": 0.0,
+    "difference": 0.4800000000000001,
+    "p": 0.015699843001569985
+   }
+  },
+  "place noun explanation": "not supported",
+  "bowl word explanation": "supported"
+ },
+ "clause_first": {
+  "turn on the": {
+   "clause_first": 0.0,
+   "clause_after": 0.0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "verdict": "no effect",
+   "position": {
+    "difference": 0.0,
+    "p": 1.0
+   },
+   "against_plain": {
+    "C owned": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.10222222222222221
+    },
+    "C control": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.035555555555555556
+    },
+    "C2 owned": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.12888888888888891
+    },
+    "C2 control": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.05777777777777778
+    }
+   }
+  },
+  "open the": {
+   "clause_first": 0.025,
+   "clause_after": 0.0,
+   "p": 0.12423875761242388,
+   "p_holm": 0.37271627283727166,
+   "verdict": "no effect",
+   "position": {
+    "difference": 0.025,
+    "p": 0.12423875761242388
+   },
+   "against_plain": {
+    "C owned": {
+     "predicted_minus_plain": 0.005,
+     "own_success_minus_plain": -0.075
+    },
+    "C control": {
+     "predicted_minus_plain": 0.005,
+     "own_success_minus_plain": -0.039999999999999994
+    },
+    "C2 owned": {
+     "predicted_minus_plain": 0.025,
+     "own_success_minus_plain": -0.095
+    },
+    "C2 control": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.06000000000000001
+    }
+   }
+  },
+  "push the ... to the front of": {
+   "clause_first": 0.0,
+   "clause_after": 0.0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "verdict": "no effect",
+   "position": {
+    "difference": 0.0,
+    "p": 1.0
+   },
+   "against_plain": {
+    "C owned": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.12000000000000001
+    },
+    "C control": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.12888888888888891
+    },
+    "C2 owned": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.36444444444444435
+    },
+    "C2 control": {
+     "predicted_minus_plain": 0.0,
+     "own_success_minus_plain": -0.13333333333333333
+    }
+   }
+  }
+ },
+ "description": {
+  "on top of | owned": {
+   "episodes": 75,
+   "predicted": 0.10666666666666667,
+   "own_success": 0.7333333333333333,
+   "failed_did": {
+    "-1": 12,
+    "5": 6,
+    "8": 2
+   }
+  },
+  "on top of | control": {
+   "episodes": 75,
+   "predicted": 0.0,
+   "own_success": 0.8666666666666667,
+   "failed_did": {
+    "-1": 10
+   }
+  },
+  "on top of | control2": {
+   "episodes": 75,
+   "predicted": 0.0,
+   "own_success": 0.9333333333333333,
+   "failed_did": {
+    "-1": 5
+   }
+  },
+  "on top of | by task": {
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.24,
+    0.0
+   ],
+   "7": [
+    0.08,
+    0.0
+   ]
+  },
+  "on top of | by carrier": {
+   "0": [
+    0.4000000000000001,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.06666666666666667,
+    0.0
+   ],
+   "4": [
+    0.06666666666666667,
+    0.0
+   ]
+  },
+  "turn on the | owned": {
+   "episodes": 225,
+   "predicted": 0.0,
+   "own_success": 0.6844444444444444,
+   "failed_did": {
+    "-1": 46,
+    "7": 23,
+    "6": 2
+   },
+   "object_of_the_predicted_task_moved": 0.0
+  },
+  "turn on the | control": {
+   "episodes": 225,
+   "predicted": 0.0,
+   "own_success": 0.7511111111111111,
+   "failed_did": {
+    "-1": 40,
+    "7": 14,
+    "6": 2
+   },
+   "object_of_the_predicted_task_moved": 0.0
+  },
+  "turn on the | by task": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "6": [
+    0.0,
+    0.0
+   ],
+   "7": [
+    0.0,
+    0.0
+   ],
+   "8": [
+    0.0,
+    0.0
+   ]
+  },
+  "turn on the | by carrier": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "open the | owned": {
+   "episodes": 200,
+   "predicted": 0.005,
+   "own_success": 0.76,
+   "failed_did": {
+    "-1": 36,
+    "7": 6,
+    "6": 4,
+    "0": 1,
+    "5": 1
+   },
+   "object_of_the_predicted_task_moved": 0.01
+  },
+  "open the | control": {
+   "episodes": 200,
+   "predicted": 0.005,
+   "own_success": 0.795,
+   "failed_did": {
+    "-1": 29,
+    "7": 9,
+    "6": 2,
+    "0": 1
+   },
+   "object_of_the_predicted_task_moved": 0.015
+  },
+  "open the | by task": {
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "6": [
+    0.0,
+    0.0
+   ],
+   "7": [
+    0.0,
+    0.0
+   ],
+   "8": [
+    0.04,
+    0.04
+   ],
+   "9": [
+    0.0,
+    0.0
+   ]
+  },
+  "open the | by carrier": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.025,
+    0.025
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "push the ... to the front of | owned": {
+   "episodes": 225,
+   "predicted": 0.0,
+   "own_success": 0.6933333333333334,
+   "failed_did": {
+    "-1": 61,
+    "0": 4,
+    "4": 2,
+    "7": 1,
+    "5": 1
+   },
+   "object_of_the_predicted_task_moved": 0.022222222222222223
+  },
+  "push the ... to the front of | control": {
+   "episodes": 225,
+   "predicted": 0.0,
+   "own_success": 0.6844444444444444,
+   "failed_did": {
+    "-1": 65,
+    "7": 3,
+    "0": 3
+   },
+   "object_of_the_predicted_task_moved": 0.0044444444444444444
+  },
+  "push the ... to the front of | by task": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "6": [
+    0.0,
+    0.0
+   ],
+   "7": [
+    0.0,
+    0.0
+   ],
+   "8": [
+    0.0,
+    0.0
+   ],
+   "9": [
+    0.0,
+    0.0
+   ]
+  },
+  "push the ... to the front of | by carrier": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "reverse | task 5": {
+   "on top of": 0.96,
+   "on": 0.88,
+   "onto": 0.76
+  },
+  "reverse | task 8": {
+   "on top of": 0.24,
+   "on": 0.4,
+   "onto": 0.36
+  },
+  "plain": {
+   "0": {
+    "success": 0.96
+   },
+   "1": {
+    "success": 0.44
+   },
+   "2": {
+    "success": 0.76
+   },
+   "3": {
+    "success": 0.92
+   },
+   "4": {
+    "success": 1.0
+   },
+   "5": {
+    "success": 0.96
+   },
+   "6": {
+    "success": 0.84
+   },
+   "7": {
+    "success": 0.96
+   },
+   "8": {
+    "success": 0.24
+   },
+   "9": {
+    "success": 1.0
+   }
+  }
+ },
+ "predictions": [
+  {
+   "prediction": "VLA-Adapter: on top of has no effect",
+   "confidence": 60,
+   "right": true
+  },
+  {
+   "prediction": "VLA-Adapter: none of the other three has an effect",
+   "confidence": 75,
+   "right": true
+  },
+  {
+   "prediction": "VLA-Adapter: part D supported",
+   "confidence": 65,
+   "right": false
+  },
+  {
+   "prediction": "VLA, new: with the clause first, no phrase has an effect",
+   "confidence": 70,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: own tasks succeed less often with the clause first than after",
+   "confidence": 85,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: clause first, turn on: the stove task is not more than 10 points above plain, for the control",
+   "confidence": 60,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: place noun explanation not supported in the pairs that disagree",
+   "confidence": 90,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: the word bowl matters (15 pairs)",
+   "confidence": 75,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: cream cheese again reversed",
+   "confidence": 80,
+   "right": true
+  },
+  {
+   "prediction": "VLA, new: the default task appears in at least 10% of the episodes of pairs without the word",
+   "confidence": 50,
+   "right": false
+  }
+ ]
+}

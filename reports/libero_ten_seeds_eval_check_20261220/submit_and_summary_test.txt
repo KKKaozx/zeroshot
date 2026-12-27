@@ -1,0 +1,98 @@
+-- 2 training jobs queued
+Project folder uses about 1 GB of 200 GB
+Submitted group 0 as job 1900003
+Submitted group 1 as job 1900004
+Submitted group 2 as job 1900005
+Models evaluated: 0 of 40
+Groups: 0 complete, 0 already queued or running, 3 submitted now, 7 ready but no free slot, 10 training not finished (of 20)
+-- again
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 0 of 40
+Groups: 0 complete, 3 already queued or running, 0 submitted now, 7 ready but no free slot, 10 training not finished (of 20)
+-- job normal
+TEN-SEED EVAL GROUP 6  job 1  node kzx  models: libero_goal_none_s45 libero_goal_paraphrase_s45
+name, memory.total [MiB], memory.used [MiB]
+start libero_goal_none_s45
+start libero_goal_paraphrase_s45
+finished libero_goal_paraphrase_s45
+finished libero_goal_none_s45
+updated /d/ntu_related/dissertation/Zero_shot/training_cache/tmp/ten_seed_eval_sim_20261220/root/runs/libero-ten-seeds-eval-v1/results.md
+exit 0
+-- job with time signal
+exit 3
+start libero_goal_none_s45
+start libero_goal_paraphrase_s45
+saved libero_goal_paraphrase_s45
+saved libero_goal_none_s45
+-- all done
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 40 of 40
+Groups: 20 complete, 0 already queued or running, 0 submitted now, 0 ready but no free slot, 0 training not finished (of 20)
+ALL 20 GROUPS COMPLETE: /d/ntu_related/dissertation/Zero_shot/training_cache/tmp/ten_seed_eval_sim_20261220/root/runs/libero-ten-seeds-eval-v1/results.md
+# 十个种子评测结果
+
+评测完整的模型：40 / 40。成功率单位为 %。这是 LIBERO 目标域监督训练，不是零样本。
+
+5 条测试换说法都在相同的状态 0–24 上测。
+
+## Goal
+
+| 指标 | 条件 | s42 | s43 | s44 | s45 | s46 | s47 | s48 | s49 | s50 | s51 | 均值 ± 标准差 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 测试换说法（状态 0–24） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 测试换说法（状态 0–24） | paraphrase | 34.1 | 36.2 | 38.3 | 40.4 | 42.5 | 44.6 | 46.7 | 48.8 | 50.9 | 53.0 | 43.5 ± 6.4（n=10） |
+| 原指令（状态 0–24） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 原指令（状态 0–24） | paraphrase | 34.1 | 36.2 | 38.3 | 40.4 | 42.5 | 44.6 | 46.7 | 48.8 | 50.9 | 53.0 | 43.5 ± 6.4（n=10） |
+| 原指令（状态 0–49） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 原指令（状态 0–49） | paraphrase | 34.1 | 36.2 | 38.3 | 40.4 | 42.5 | 44.6 | 46.7 | 48.8 | 50.9 | 53.0 | 43.5 ± 6.4（n=10） |
+
+## Object
+
+| 指标 | 条件 | s42 | s43 | s44 | s45 | s46 | s47 | s48 | s49 | s50 | s51 | 均值 ± 标准差 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 测试换说法（状态 0–24） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 测试换说法（状态 0–24） | paraphrase | 22.1 | 24.2 | 26.3 | 28.4 | 30.5 | 32.6 | 34.7 | 36.8 | 38.9 | 41.0 | 31.5 ± 6.4（n=10） |
+| 原指令（状态 0–24） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 原指令（状态 0–24） | paraphrase | 22.1 | 24.2 | 26.3 | 28.4 | 30.5 | 32.6 | 34.7 | 36.8 | 38.9 | 41.0 | 31.5 ± 6.4（n=10） |
+| 原指令（状态 0–49） | none | 22.0 | 24.0 | 26.0 | 28.0 | 30.0 | 32.0 | 34.0 | 36.0 | 38.0 | 40.0 | 31.0 ± 6.1（n=10） |
+| 原指令（状态 0–49） | paraphrase | 22.1 | 24.2 | 26.3 | 28.4 | 30.5 | 32.6 | 34.7 | 36.8 | 38.9 | 41.0 | 31.5 ± 6.4（n=10） |
+
+## 主要检验：10 个种子
+
+差值 = 换说法增强 − 不增强（百分点），双侧精确 Wilcoxon 符号秩检验，4 个检验做 Holm 校正。
+
+| 编号 | 套件 | 指标 | 平均差 [95% 区间] | 中位数差 | p | Holm p | 预测方向 | 结论 |
+|---|---|---|---|---|---|---|---|---|
+| T1 | Goal | 测试换说法（状态 0–24） | +12.6 [+12.3, +12.8] | +12.6 | 0.0020 | 0.0078 | 正 | 有显著差别，方向和预测一致 |
+| T2 | Goal | 原指令（状态 0–24） | +12.6 [+12.3, +12.8] | +12.6 | 0.0020 | 0.0078 | 正 | 有显著差别，方向和预测一致 |
+| T3 | Object | 测试换说法（状态 0–24） | +0.6 [+0.3, +0.8] | +0.6 | 0.0020 | 0.0078 | 负 | 有显著差别，方向和预测相反 |
+| T4 | Object | 原指令（状态 0–24） | +0.6 [+0.3, +0.8] | +0.6 | 0.0020 | 0.0078 | 负 | 有显著差别，方向和预测相反 |
+
+## 核对：只用 7 个新种子（45–51）
+
+差值 = 换说法增强 − 不增强（百分点），双侧精确 Wilcoxon 符号秩检验，4 个检验做 Holm 校正。
+
+| 编号 | 套件 | 指标 | 平均差 [95% 区间] | 中位数差 | p | Holm p | 预测方向 | 结论 |
+|---|---|---|---|---|---|---|---|---|
+| T1 | Goal | 测试换说法（状态 0–24） | +12.7 [+12.5, +12.9] | +12.7 | 0.0156 | 0.0625 | 正 | 没有证据支持有差别 |
+| T2 | Goal | 原指令（状态 0–24） | +12.7 [+12.5, +12.9] | +12.7 | 0.0156 | 0.0625 | 正 | 没有证据支持有差别 |
+| T3 | Object | 测试换说法（状态 0–24） | +0.7 [+0.5, +0.9] | +0.7 | 0.0156 | 0.0625 | 负 | 没有证据支持有差别 |
+| T4 | Object | 原指令（状态 0–24） | +0.7 [+0.5, +0.9] | +0.7 | 0.0156 | 0.0625 | 负 | 没有证据支持有差别 |
+
+## Goal：换说法失败的回合里，机器人完成了别的任务吗
+
+| 条件 | 模型数 | 换说法回合 | 失败 | 失败但完成了另一个任务 | 占失败的比例 |
+|---|---|---|---|---|---|
+| none | 10 | 30 | 20 | 10 | 50.0% |
+| paraphrase | 10 | 30 | 20 | 10 | 50.0% |
+
+最常见的混淆（none）：
+
+- 10 次：put the wine bottle on top of the cabinet → task 7
+
+最常见的混淆（paraphrase）：
+
+- 10 次：put the wine bottle on top of the cabinet → task 7
+
+注：同一任务、同一初始状态的回合在各模型之间共用随机数；统计检验以种子为单位，不以回合为单位。
+目标判定内部核对不一致的步数：0（应为 0）。

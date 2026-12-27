@@ -1,0 +1,61 @@
+{
+ "requests": [
+  {
+   "text": "put the black bowl at the front on top of the cabinet",
+   "goal": [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "dz": 0.02
+  },
+  {
+   "text": "put the black bowl at the back on top of the cabinet",
+   "goal": [
+    "on",
+    "akita_black_bowl_3",
+    "wooden_cabinet_1_top_side"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "dz": 0.02
+  },
+  {
+   "text": "open the middle drawer of the cabinet",
+   "goal": [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "joints": [
+    "wooden_cabinet_1_middle_level"
+   ]
+  },
+  {
+   "text": "open the bottom drawer of the cabinet",
+   "goal": [
+    "open",
+    "wooden_cabinet_1_bottom_region"
+   ],
+   "trained_anywhere": true,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "joints": [
+    "wooden_cabinet_1_bottom_level"
+   ]
+  }
+ ],
+ "true_at_start": {
+  "KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet": []
+ }
+}

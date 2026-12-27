@@ -1,0 +1,60 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "texts": [
+  "put the bowl on the plate",
+  "Please set the bowl on the plate.",
+  "May I ask you to put the bowl on the plate?",
+  "Please place the bowl on top of the plate.",
+  "Take the bowl and put it on the plate.",
+  "Set the bowl on the plate, please."
+ ],
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 11,
+   "episode": 11,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 74,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.35120281806664616,
+   "eef_path": 0.6798087973490173,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 11,
+   "episode": 61,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 33,
+   "eef_displacement": 0.34539026338462214,
+   "eef_path": 0.9864489918731701,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 15,
+   "episode": 65,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 30,
+   "eef_displacement": 0.33595556948798544,
+   "eef_path": 1.5352851821165538,
+   "error": null
+  }
+ ],
+ "environments": 1,
+ "seconds": 26.43699999997625,
+ "env_ticks": 674
+}

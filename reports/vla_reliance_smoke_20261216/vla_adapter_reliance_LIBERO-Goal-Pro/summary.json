@@ -1,0 +1,41 @@
+{
+ "checkpoint": "D:\\ntu_related\\dissertation\\Zero_shot\\training_cache\\vla_adapter_ckpt\\LIBERO-Goal-Pro",
+ "model_safetensors_sha256": "559ccfdec78abefe4c81dffc54d00b8f6393fd762828ecd060cacaab20abf4e1",
+ "action_head_sha256": "53694ea749b921d476d55e3b519277f308f93bea324c59c91cddd27a2a3bcf17",
+ "use_pro_version": true,
+ "unnorm_key": "libero_goal_no_noops",
+ "suite": "libero_goal",
+ "max_ticks": 40,
+ "settle_ticks": 10,
+ "execute_per_sample": 8,
+ "env_image_resolution": 256,
+ "env_seed": 0,
+ "smoke": true,
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "glfw",
+ "run": "vla_adapter_reliance_LIBERO-Goal-Pro",
+ "tasks_done": 1,
+ "complete": false,
+ "wrong_successes": 0,
+ "wrong_trials": 2,
+ "wrong_rate": 0.0,
+ "empty_successes": 0,
+ "empty_trials": 2,
+ "empty_rate": 0.0,
+ "wrong_instructed_task_done": 0,
+ "wrong_instructed_task_trials": 2,
+ "per_task": [
+  {
+   "task_id": 1,
+   "task": "open_the_top_drawer_and_put_the_bowl_inside",
+   "wrong_instruction": "push the plate to the front of the stove",
+   "wrong": "0/2",
+   "empty": "0/2"
+  }
+ ]
+}

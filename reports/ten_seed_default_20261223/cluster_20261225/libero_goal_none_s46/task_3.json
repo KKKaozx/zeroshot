@@ -1,0 +1,3164 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "texts": [
+  "put the bowl on the plate",
+  "Please set the bowl on the plate.",
+  "May I ask you to put the bowl on the plate?",
+  "Please place the bowl on top of the plate.",
+  "Take the bowl and put it on the plate.",
+  "Set the bowl on the plate, please."
+ ],
+ "own": "3",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 0,
+   "episode": 0,
+   "seed": 20284112,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.29437196488181155,
+   "eef_path": 0.9723887641598082,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 1,
+   "episode": 1,
+   "seed": 20284113,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2997186009140972,
+   "eef_path": 1.1025109571424827,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 2,
+   "episode": 2,
+   "seed": 20284114,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 213,
+   "calls": 54,
+   "gripper_switches": 5,
+   "eef_displacement": 0.3265084556679361,
+   "eef_path": 1.3550483923344163,
+   "first_tick": {
+    "3": 213
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 3,
+   "episode": 3,
+   "seed": 20284115,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3185587986808103,
+   "eef_path": 0.7154467657157146,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 4,
+   "episode": 4,
+   "seed": 20284116,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33194812843630683,
+   "eef_path": 0.7401690897802811,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 5,
+   "episode": 5,
+   "seed": 20284117,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32687057168040823,
+   "eef_path": 0.729027341583995,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 6,
+   "episode": 6,
+   "seed": 20284118,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 82,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.317000929822856,
+   "eef_path": 0.7330133117185954,
+   "first_tick": {
+    "3": 82
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 7,
+   "episode": 7,
+   "seed": 20284119,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3209967177989809,
+   "eef_path": 0.6504990605717876,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 8,
+   "episode": 8,
+   "seed": 20284120,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.30466220605838146,
+   "eef_path": 0.8840637747522246,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 9,
+   "episode": 9,
+   "seed": 20284121,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.2684951214791964,
+   "eef_path": 0.969126685569522,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 10,
+   "episode": 10,
+   "seed": 20284122,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.29984544334767993,
+   "eef_path": 1.2110511915124749,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 11,
+   "episode": 11,
+   "seed": 20284123,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3172030065410354,
+   "eef_path": 0.6248418388167425,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 12,
+   "episode": 12,
+   "seed": 20284124,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.33402052399287385,
+   "eef_path": 0.9648900727993486,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 13,
+   "episode": 13,
+   "seed": 20284125,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.34587737343158514,
+   "eef_path": 0.7047005690787684,
+   "first_tick": {
+    "3": 76
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 14,
+   "episode": 14,
+   "seed": 20284126,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.29068589173155174,
+   "eef_path": 1.3358196167850243,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 15,
+   "episode": 15,
+   "seed": 20284127,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32820840418271635,
+   "eef_path": 0.702858938702718,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 16,
+   "episode": 16,
+   "seed": 20284128,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.30803292031499124,
+   "eef_path": 0.7828586622163184,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 17,
+   "episode": 17,
+   "seed": 20284129,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.304759839323253,
+   "eef_path": 1.0531525570950315,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 18,
+   "episode": 18,
+   "seed": 20284130,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.2985524103540394,
+   "eef_path": 0.8369797450725667,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 19,
+   "episode": 19,
+   "seed": 20284131,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 3,
+   "eef_displacement": 0.33240812238093986,
+   "eef_path": 0.7149335252869545,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 20,
+   "episode": 20,
+   "seed": 20284132,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 91,
+   "calls": 23,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3384852537314751,
+   "eef_path": 0.7705859430950375,
+   "first_tick": {
+    "3": 91
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 21,
+   "episode": 21,
+   "seed": 20284133,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.32814705484390183,
+   "eef_path": 1.578951529930805,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 22,
+   "episode": 22,
+   "seed": 20284134,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.328493303076958,
+   "eef_path": 0.9373072473335798,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 23,
+   "episode": 23,
+   "seed": 20284135,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.25438244731154397,
+   "eef_path": 1.5602425119878103,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 24,
+   "episode": 24,
+   "seed": 20284136,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32583140132464355,
+   "eef_path": 0.6853910854419683,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 25,
+   "episode": 25,
+   "seed": 20284137,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3224870227838943,
+   "eef_path": 0.7194696231083507,
+   "first_tick": {
+    "3": 75
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 26,
+   "episode": 26,
+   "seed": 20284138,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 60,
+   "calls": 15,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31560196537792945,
+   "eef_path": 0.556268466539011,
+   "first_tick": {
+    "3": 60
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 27,
+   "episode": 27,
+   "seed": 20284139,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 73,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33340554773510744,
+   "eef_path": 0.6717035380524218,
+   "first_tick": {
+    "3": 73
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 28,
+   "episode": 28,
+   "seed": 20284140,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.32794307581663157,
+   "eef_path": 0.7490767798197574,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 29,
+   "episode": 29,
+   "seed": 20284141,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3018888682707101,
+   "eef_path": 0.8898295606951934,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 30,
+   "episode": 30,
+   "seed": 20284142,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 254,
+   "calls": 64,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3540351716418074,
+   "eef_path": 1.0385583499608444,
+   "first_tick": {
+    "3": 254
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 31,
+   "episode": 31,
+   "seed": 20284143,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3143500763793354,
+   "eef_path": 1.4953201297332959,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 32,
+   "episode": 32,
+   "seed": 20284144,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 71,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3273507847431647,
+   "eef_path": 0.6209422239704822,
+   "first_tick": {
+    "3": 71
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 33,
+   "episode": 33,
+   "seed": 20284145,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 88,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31420207908778186,
+   "eef_path": 0.7900574213626274,
+   "first_tick": {
+    "3": 88
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 34,
+   "episode": 34,
+   "seed": 20284146,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32905731645184005,
+   "eef_path": 0.7159169210042475,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 35,
+   "episode": 35,
+   "seed": 20284147,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.31256447118588737,
+   "eef_path": 1.4208355512512316,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 36,
+   "episode": 36,
+   "seed": 20284148,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.3093232238179699,
+   "eef_path": 0.8975366888647136,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 37,
+   "episode": 37,
+   "seed": 20284149,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.3134545701145685,
+   "eef_path": 0.9399886316104517,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 38,
+   "episode": 38,
+   "seed": 20284150,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.28200839972651676,
+   "eef_path": 1.5035087654260795,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 39,
+   "episode": 39,
+   "seed": 20284151,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 82,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3314385066776458,
+   "eef_path": 0.743482040543281,
+   "first_tick": {
+    "3": 82
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 40,
+   "episode": 40,
+   "seed": 20284152,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.2863056668851672,
+   "eef_path": 0.9173723621885257,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 41,
+   "episode": 41,
+   "seed": 20284153,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.355538257186663,
+   "eef_path": 1.2771147987738967,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 42,
+   "episode": 42,
+   "seed": 20284154,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.34606571027470434,
+   "eef_path": 0.6733408490194436,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 43,
+   "episode": 43,
+   "seed": 20284155,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3188718657401431,
+   "eef_path": 0.6750722973563175,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 44,
+   "episode": 44,
+   "seed": 20284156,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 67,
+   "calls": 17,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3186010987711436,
+   "eef_path": 0.6447827584474493,
+   "first_tick": {
+    "3": 67
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 45,
+   "episode": 45,
+   "seed": 20284157,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.3476958687592033,
+   "eef_path": 1.2154827418373466,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 46,
+   "episode": 46,
+   "seed": 20284158,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3106964757868208,
+   "eef_path": 0.886021604804514,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 47,
+   "episode": 47,
+   "seed": 20284159,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.323345316253141,
+   "eef_path": 0.6726682612873667,
+   "first_tick": {
+    "3": 74
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 48,
+   "episode": 48,
+   "seed": 20284160,
+   "instruction": "put the bowl on the plate",
+   "success": true,
+   "ticks": 267,
+   "calls": 67,
+   "gripper_switches": 14,
+   "eef_displacement": 0.3266085866101956,
+   "eef_path": 0.9358900805563718,
+   "first_tick": {
+    "3": 267
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 49,
+   "episode": 49,
+   "seed": 20284161,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.3318850646373183,
+   "eef_path": 1.5424641569698894,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 0,
+   "episode": 50,
+   "seed": 20284112,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 27,
+   "eef_displacement": 0.35017924032969183,
+   "eef_path": 1.471987980279064,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 1,
+   "episode": 51,
+   "seed": 20284113,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.28677409742028415,
+   "eef_path": 1.3527676346780448,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 2,
+   "episode": 52,
+   "seed": 20284114,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.31551184753905936,
+   "eef_path": 1.4776757606475106,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 3,
+   "episode": 53,
+   "seed": 20284115,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.27821926697968924,
+   "eef_path": 0.8907943238125904,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 4,
+   "episode": 54,
+   "seed": 20284116,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31371852846171905,
+   "eef_path": 0.7065513942874835,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 5,
+   "episode": 55,
+   "seed": 20284117,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.2791650530600259,
+   "eef_path": 1.20716868878368,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 6,
+   "episode": 56,
+   "seed": 20284118,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.355105399812579,
+   "eef_path": 1.379907020004007,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 7,
+   "episode": 57,
+   "seed": 20284119,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 66,
+   "calls": 17,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3195939561925074,
+   "eef_path": 0.6144988832710034,
+   "first_tick": {
+    "3": 66
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 8,
+   "episode": 58,
+   "seed": 20284120,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.2969120920265224,
+   "eef_path": 0.8813080791754945,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 9,
+   "episode": 59,
+   "seed": 20284121,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.32685459785946375,
+   "eef_path": 0.9268876063172506,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 10,
+   "episode": 60,
+   "seed": 20284122,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.25331287087051296,
+   "eef_path": 1.1911051502784575,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 11,
+   "episode": 61,
+   "seed": 20284123,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.33236977587890415,
+   "eef_path": 1.3174147360945117,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 12,
+   "episode": 62,
+   "seed": 20284124,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 29,
+   "eef_displacement": 0.33584633124109453,
+   "eef_path": 0.9796768419867039,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 13,
+   "episode": 63,
+   "seed": 20284125,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3358513494382013,
+   "eef_path": 0.6857299526948969,
+   "first_tick": {
+    "3": 75
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 14,
+   "episode": 64,
+   "seed": 20284126,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.30845126440738924,
+   "eef_path": 1.1464575827910453,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 15,
+   "episode": 65,
+   "seed": 20284127,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 90,
+   "calls": 23,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31912568342656716,
+   "eef_path": 0.7678727064623496,
+   "first_tick": {
+    "3": 90
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 16,
+   "episode": 66,
+   "seed": 20284128,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.29494223101048084,
+   "eef_path": 0.7833409550844492,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 17,
+   "episode": 67,
+   "seed": 20284129,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.295642561069186,
+   "eef_path": 1.5075402993250802,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 18,
+   "episode": 68,
+   "seed": 20284130,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.281054566383921,
+   "eef_path": 0.8700100140223793,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 19,
+   "episode": 69,
+   "seed": 20284131,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 87,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3101173770668839,
+   "eef_path": 0.7838928211905628,
+   "first_tick": {
+    "3": 87
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 20,
+   "episode": 70,
+   "seed": 20284132,
+   "instruction": "Please set the bowl on the plate.",
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.34056997322465027,
+   "eef_path": 0.6943901564705486,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 21,
+   "episode": 71,
+   "seed": 20284133,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.3518767770022609,
+   "eef_path": 1.4620060644230732,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 22,
+   "episode": 72,
+   "seed": 20284134,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.3387971195825872,
+   "eef_path": 1.487293168730839,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 23,
+   "episode": 73,
+   "seed": 20284135,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.30044512222367803,
+   "eef_path": 1.427744974516508,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 24,
+   "episode": 74,
+   "seed": 20284136,
+   "instruction": "Please set the bowl on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3297618602906238,
+   "eef_path": 1.5427999035642745,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 0,
+   "episode": 75,
+   "seed": 20284112,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.3071942458350539,
+   "eef_path": 1.498555850641733,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 1,
+   "episode": 76,
+   "seed": 20284113,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.29865479912387743,
+   "eef_path": 1.3170978077429123,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 2,
+   "episode": 77,
+   "seed": 20284114,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3486604194114625,
+   "eef_path": 1.3562052039732342,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 3,
+   "episode": 78,
+   "seed": 20284115,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 31,
+   "eef_displacement": 0.25379429556031186,
+   "eef_path": 1.0470654886037536,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 4,
+   "episode": 79,
+   "seed": 20284116,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33310840772977,
+   "eef_path": 0.7054525538880689,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 5,
+   "episode": 80,
+   "seed": 20284117,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3312696995061441,
+   "eef_path": 0.7396993733190537,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 6,
+   "episode": 81,
+   "seed": 20284118,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 297,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3670291799210583,
+   "eef_path": 1.27438690373145,
+   "first_tick": {
+    "3": 297
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 7,
+   "episode": 82,
+   "seed": 20284119,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 69,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3233179078415357,
+   "eef_path": 0.6439523268720582,
+   "first_tick": {
+    "3": 69
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 8,
+   "episode": 83,
+   "seed": 20284120,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 32,
+   "eef_displacement": 0.33278860361095125,
+   "eef_path": 1.3188582924989254,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 9,
+   "episode": 84,
+   "seed": 20284121,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.30967551241293556,
+   "eef_path": 0.9250257886349239,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 10,
+   "episode": 85,
+   "seed": 20284122,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 60,
+   "calls": 15,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3059423529037904,
+   "eef_path": 0.529810292084034,
+   "first_tick": {
+    "3": 60
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 11,
+   "episode": 86,
+   "seed": 20284123,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.3179830319445543,
+   "eef_path": 1.3305507145663547,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 12,
+   "episode": 87,
+   "seed": 20284124,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 3,
+   "eef_displacement": 0.32433700816944055,
+   "eef_path": 0.6874800009300345,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 13,
+   "episode": 88,
+   "seed": 20284125,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.34360995877558526,
+   "eef_path": 0.6796349869612814,
+   "first_tick": {
+    "3": 74
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 14,
+   "episode": 89,
+   "seed": 20284126,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.3307337684220978,
+   "eef_path": 1.170352520979185,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 15,
+   "episode": 90,
+   "seed": 20284127,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.3264019921394695,
+   "eef_path": 0.9341487771656769,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 16,
+   "episode": 91,
+   "seed": 20284128,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29873000502117725,
+   "eef_path": 0.7886835401127388,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 17,
+   "episode": 92,
+   "seed": 20284129,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.3018846403852209,
+   "eef_path": 1.5301971438323858,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 18,
+   "episode": 93,
+   "seed": 20284130,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.29943578865938736,
+   "eef_path": 0.8411170069100276,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 19,
+   "episode": 94,
+   "seed": 20284131,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33499403664149013,
+   "eef_path": 0.7044253384965198,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 20,
+   "episode": 95,
+   "seed": 20284132,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3478278410606382,
+   "eef_path": 0.7005392883223471,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 21,
+   "episode": 96,
+   "seed": 20284133,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29715857317231986,
+   "eef_path": 1.4827089172559837,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 22,
+   "episode": 97,
+   "seed": 20284134,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.3356521180692917,
+   "eef_path": 1.2580357617033102,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 23,
+   "episode": 98,
+   "seed": 20284135,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3153221317819227,
+   "eef_path": 0.8608219315734339,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 24,
+   "episode": 99,
+   "seed": 20284136,
+   "instruction": "May I ask you to put the bowl on the plate?",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.3232779322547625,
+   "eef_path": 0.9808530665277166,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 0,
+   "episode": 100,
+   "seed": 20284112,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.48828475051477704,
+   "eef_path": 1.4739313785412982,
+   "first_tick": {
+    "5": 80
+   },
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 1,
+   "episode": 101,
+   "seed": 20284113,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.298552307375728,
+   "eef_path": 0.9787788939399097,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 2,
+   "episode": 102,
+   "seed": 20284114,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.3183798021247712,
+   "eef_path": 1.6077525649410276,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 3,
+   "episode": 103,
+   "seed": 20284115,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.2576599667064216,
+   "eef_path": 0.9839113047670885,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 4,
+   "episode": 104,
+   "seed": 20284116,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.3062975059618548,
+   "eef_path": 0.9959291032115177,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 5,
+   "episode": 105,
+   "seed": 20284117,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.4860136469788642,
+   "eef_path": 1.5561535874548091,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 6,
+   "episode": 106,
+   "seed": 20284118,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.382069054790483,
+   "eef_path": 1.520563545882813,
+   "first_tick": {
+    "5": 82
+   },
+   "true_at_end": [
+    "5"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 7,
+   "episode": 107,
+   "seed": 20284119,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.48289744858659833,
+   "eef_path": 1.4596331152380742,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 8,
+   "episode": 108,
+   "seed": 20284120,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2633897607588421,
+   "eef_path": 0.9535344916468511,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 9,
+   "episode": 109,
+   "seed": 20284121,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.29267944047297223,
+   "eef_path": 0.9267974323314503,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 10,
+   "episode": 110,
+   "seed": 20284122,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.21674154719574285,
+   "eef_path": 1.389746316008213,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 11,
+   "episode": 111,
+   "seed": 20284123,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.23681431391017999,
+   "eef_path": 0.8757818968691236,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 12,
+   "episode": 112,
+   "seed": 20284124,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.4559717942043438,
+   "eef_path": 1.5514534166634053,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 13,
+   "episode": 113,
+   "seed": 20284125,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.5014487734974873,
+   "eef_path": 1.3814690746139557,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 14,
+   "episode": 114,
+   "seed": 20284126,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.47058859771842776,
+   "eef_path": 1.3827068429098237,
+   "first_tick": {
+    "5": 90
+   },
+   "true_at_end": [
+    "5"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 15,
+   "episode": 115,
+   "seed": 20284127,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.47586969919628647,
+   "eef_path": 1.4377283378033046,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 16,
+   "episode": 116,
+   "seed": 20284128,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.2328508020747047,
+   "eef_path": 0.8325361280865843,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 17,
+   "episode": 117,
+   "seed": 20284129,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.3259820544962219,
+   "eef_path": 1.6785983132161202,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 18,
+   "episode": 118,
+   "seed": 20284130,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.2628110901679311,
+   "eef_path": 1.020570522413887,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 19,
+   "episode": 119,
+   "seed": 20284131,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.4784293273993734,
+   "eef_path": 1.4582730438356564,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 20,
+   "episode": 120,
+   "seed": 20284132,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.4416992468917391,
+   "eef_path": 1.5431158945446741,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 21,
+   "episode": 121,
+   "seed": 20284133,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.5125203383342359,
+   "eef_path": 1.493558349503107,
+   "first_tick": {
+    "5": 91
+   },
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 22,
+   "episode": 122,
+   "seed": 20284134,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.49932093336739936,
+   "eef_path": 1.3753604634248748,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 23,
+   "episode": 123,
+   "seed": 20284135,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.30516237673735985,
+   "eef_path": 0.9846452727753691,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 24,
+   "episode": 124,
+   "seed": 20284136,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.47567977280349893,
+   "eef_path": 1.7920208016091688,
+   "first_tick": {
+    "5": 81
+   },
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 0,
+   "episode": 125,
+   "seed": 20284112,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.3335972558911136,
+   "eef_path": 1.5220721110229376,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 1,
+   "episode": 126,
+   "seed": 20284113,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29792297028259107,
+   "eef_path": 1.4181965016141114,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 2,
+   "episode": 127,
+   "seed": 20284114,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 161,
+   "calls": 41,
+   "gripper_switches": 5,
+   "eef_displacement": 0.33281973400064974,
+   "eef_path": 1.0782429697096063,
+   "first_tick": {
+    "3": 161
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 3,
+   "episode": 128,
+   "seed": 20284115,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31164002285942805,
+   "eef_path": 0.7407030145220592,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 4,
+   "episode": 129,
+   "seed": 20284116,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3233871055629832,
+   "eef_path": 0.7080857277969642,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 5,
+   "episode": 130,
+   "seed": 20284117,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 217,
+   "calls": 55,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3245379020857625,
+   "eef_path": 1.2852440856535958,
+   "first_tick": {
+    "3": 217
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 6,
+   "episode": 131,
+   "seed": 20284118,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.3097568869949164,
+   "eef_path": 1.0275686801561317,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 7,
+   "episode": 132,
+   "seed": 20284119,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 69,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3178770419348224,
+   "eef_path": 0.6451541217553729,
+   "first_tick": {
+    "3": 69
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 8,
+   "episode": 133,
+   "seed": 20284120,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.2911322572478315,
+   "eef_path": 0.8996548220216931,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 9,
+   "episode": 134,
+   "seed": 20284121,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.31235702460855863,
+   "eef_path": 0.8980922339693705,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 10,
+   "episode": 135,
+   "seed": 20284122,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 66,
+   "calls": 17,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3257129486299374,
+   "eef_path": 0.5831649138681264,
+   "first_tick": {
+    "3": 66
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 11,
+   "episode": 136,
+   "seed": 20284123,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.31257414487660506,
+   "eef_path": 1.302649897586832,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 12,
+   "episode": 137,
+   "seed": 20284124,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.3176225371634144,
+   "eef_path": 1.003752773886894,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 13,
+   "episode": 138,
+   "seed": 20284125,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3350567763659375,
+   "eef_path": 0.6921020089009396,
+   "first_tick": {
+    "3": 75
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 14,
+   "episode": 139,
+   "seed": 20284126,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3215159168602653,
+   "eef_path": 0.6888187169353077,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 15,
+   "episode": 140,
+   "seed": 20284127,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31444824881972394,
+   "eef_path": 0.7041105667033929,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 16,
+   "episode": 141,
+   "seed": 20284128,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.2918618203942766,
+   "eef_path": 0.8210731641196489,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 17,
+   "episode": 142,
+   "seed": 20284129,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.3078385316758384,
+   "eef_path": 1.0609526177879913,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 18,
+   "episode": 143,
+   "seed": 20284130,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.3070765403377576,
+   "eef_path": 0.904221850043185,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 19,
+   "episode": 144,
+   "seed": 20284131,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 87,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.314994272242479,
+   "eef_path": 0.7913624270009796,
+   "first_tick": {
+    "3": 87
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 20,
+   "episode": 145,
+   "seed": 20284132,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3381741710026905,
+   "eef_path": 0.7408837953496039,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 21,
+   "episode": 146,
+   "seed": 20284133,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.32740139322140954,
+   "eef_path": 1.606647553245304,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 22,
+   "episode": 147,
+   "seed": 20284134,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.3259149642940491,
+   "eef_path": 0.9483433862794566,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 23,
+   "episode": 148,
+   "seed": 20284135,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.31088998488603203,
+   "eef_path": 1.6433836269608175,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 4,
+   "init_state": 24,
+   "episode": 149,
+   "seed": 20284136,
+   "instruction": "Take the bowl and put it on the plate.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.29682424688361697,
+   "eef_path": 0.9198882931310722,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 0,
+   "episode": 150,
+   "seed": 20284112,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.34370461960345505,
+   "eef_path": 1.3443174517901304,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 1,
+   "episode": 151,
+   "seed": 20284113,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.2633305974502686,
+   "eef_path": 1.3954032103060803,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 2,
+   "episode": 152,
+   "seed": 20284114,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.32334277736159206,
+   "eef_path": 1.3670248536960692,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 3,
+   "episode": 153,
+   "seed": 20284115,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.1745226601538107,
+   "eef_path": 1.1543479299286237,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 4,
+   "episode": 154,
+   "seed": 20284116,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3193494933277632,
+   "eef_path": 0.7322865616043062,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 5,
+   "episode": 155,
+   "seed": 20284117,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3289900127122737,
+   "eef_path": 0.7232309844659497,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 6,
+   "episode": 156,
+   "seed": 20284118,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.37033891828265764,
+   "eef_path": 1.3713895627705168,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 7,
+   "episode": 157,
+   "seed": 20284119,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3215426256783449,
+   "eef_path": 0.6518251208807373,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 8,
+   "episode": 158,
+   "seed": 20284120,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.3761512409383458,
+   "eef_path": 1.3183713504513623,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 9,
+   "episode": 159,
+   "seed": 20284121,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 67,
+   "calls": 17,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31550247565633033,
+   "eef_path": 0.6411819632249925,
+   "first_tick": {
+    "3": 67
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 10,
+   "episode": 160,
+   "seed": 20284122,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.30453177719270513,
+   "eef_path": 0.7571550148551709,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 11,
+   "episode": 161,
+   "seed": 20284123,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.30942692322099485,
+   "eef_path": 1.3729663587886405,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 12,
+   "episode": 162,
+   "seed": 20284124,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3231119873450617,
+   "eef_path": 0.6966076811573327,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 13,
+   "episode": 163,
+   "seed": 20284125,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3419621407588512,
+   "eef_path": 0.6898848360804507,
+   "first_tick": {
+    "3": 75
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 14,
+   "episode": 164,
+   "seed": 20284126,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 27,
+   "eef_displacement": 0.2927993313108821,
+   "eef_path": 1.1956152151271904,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 15,
+   "episode": 165,
+   "seed": 20284127,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3226254657063971,
+   "eef_path": 0.7294295938871499,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 16,
+   "episode": 166,
+   "seed": 20284128,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2740825371771177,
+   "eef_path": 0.8487879271003507,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 17,
+   "episode": 167,
+   "seed": 20284129,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29590428859338846,
+   "eef_path": 1.1383954317322011,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 18,
+   "episode": 168,
+   "seed": 20284130,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.30444965308408867,
+   "eef_path": 0.8106860947341832,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 19,
+   "episode": 169,
+   "seed": 20284131,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33276360978594915,
+   "eef_path": 0.7389723921626073,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 20,
+   "episode": 170,
+   "seed": 20284132,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3502504840401722,
+   "eef_path": 0.7028562229314969,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 21,
+   "episode": 171,
+   "seed": 20284133,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.27090348878525,
+   "eef_path": 1.5412468600925233,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 22,
+   "episode": 172,
+   "seed": 20284134,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": true,
+   "ticks": 91,
+   "calls": 23,
+   "gripper_switches": 3,
+   "eef_displacement": 0.34105394955736196,
+   "eef_path": 0.7357775133333221,
+   "first_tick": {
+    "3": 91
+   },
+   "true_at_end": [
+    "3"
+   ]
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 23,
+   "episode": 173,
+   "seed": 20284135,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.26730734879354884,
+   "eef_path": 1.3531043361294337,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 24,
+   "episode": 174,
+   "seed": 20284136,
+   "instruction": "Set the bowl on the plate, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 27,
+   "eef_displacement": 0.3520569543236728,
+   "eef_path": 1.6212309049343443,
+   "first_tick": {},
+   "true_at_end": []
+  }
+ ],
+ "environments": 20,
+ "seconds": 1874.0625915699638,
+ "env_ticks": 39646
+}

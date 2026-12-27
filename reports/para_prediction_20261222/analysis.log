@@ -1,0 +1,6 @@
+results.json | eligible [1, 2, 3, 4, 6, 7, 8, 9] | failed 2083 other 739
+{'A': 0.885, 'A oov': 0.915, 'A trigram': 0.915, 'B': 0.842, 'C': 0.866, 'D': 0.97, 'Dmean': 0.971, 'E': 0.938, 'PRIDE': 0.907, 'own A': 0.911, 'own B': 0.852, 'own C': 0.86, 'own D': 0.974, 'own E': 0.967}
+neg {'A': 0.372, 'B': 0.571, 'C': 0.433, 'D': 0.459, 'E': 0.543}
+top1 {'A': 0.263, 'A oov': 0.263, 'A trigram': 0.214, 'B': 0.347, 'C': 0.174, 'D': 0.328, 'Dmean': 0.301, 'E': 0.338, 'most frequent wrong task': 0.752}
+{"applies (>=5 tasks)": true, "retrieval": {"AUC B >= 0.70": true, "AUC B above 0.5, p<0.05": true, "B negative in >= half": true, "B names task better than TF-IDF": true}, "late": {"B positive in >= 90%": false, "D-B >= 0.10": true, "D-B above 0, p<0.05": true}, "D better than E": {"failure": false, "task": false}}
+14 s

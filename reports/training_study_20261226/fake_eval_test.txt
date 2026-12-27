@@ -1,0 +1,32 @@
+package files OK
+checked
+--- no training finished
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 0 of 40
+Groups: 0 complete, 0 already queued or running, 0 submitted now, 0 ready but no free slot, 8 training not finished (of 8)
+--- groups 0 and 5 trained, 4 slots used
+Project folder uses about 1 GB of 200 GB
+Submitted group 0 as job 1900001
+Models evaluated: 0 of 40
+Groups: 0 complete, 0 already queued or running, 1 submitted now, 1 ready but no free slot, 6 training not finished (of 8)
+--- group 0 evaluated, 5 queued
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 4 of 40
+Groups: 1 complete, 1 already queued or running, 0 submitted now, 0 ready but no free slot, 6 training not finished (of 8)
+--- all
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 40 of 40
+Groups: 8 complete, 0 already queued or running, 0 submitted now, 0 ready but no free slot, 0 training not finished (of 8)
+ALL EVALUATIONS COMPLETE (stage1): ROOT/runs/libero-training-study-v1-eval/results.md
+Project folder uses about 1 GB of 200 GB
+Models evaluated: 0 of 10
+Groups: 0 complete, 0 already queued or running, 0 submitted now, 0 ready but no free slot, 3 training not finished (of 3)
+--parsable --job-name=ltev-g0 --output=ROOT/logs/training-study-eval-g0-%j.out job.sh 0
+--- job streams
+TRAINING STUDY EVAL GROUP 5  job 1  node kzx
+  goal_bowl_less_s42 libero_goal_none_s42 goal_bowl_less_s44 libero_goal_none_s44
+  goal_bowl_less_s43 libero_goal_none_s43 goal_bowl_less_s45 libero_goal_none_s45
+gpu
+RUN --names goal_bowl_less_s42 libero_goal_none_s42 goal_bowl_less_s44 libero_goal_none_s44 --runs-root ROOT/runs --output-root ROOT/runs/libero-training-study-v1-eval --parallel 20 --max-seconds 36000
+RUN --names goal_bowl_less_s43 libero_goal_none_s43 goal_bowl_less_s45 libero_goal_none_s45 --runs-root ROOT/runs --output-root ROOT/runs/libero-training-study-v1-eval --parallel 20 --max-seconds 36000
+updated ROOT/runs/libero-training-study-v1-eval/results.md

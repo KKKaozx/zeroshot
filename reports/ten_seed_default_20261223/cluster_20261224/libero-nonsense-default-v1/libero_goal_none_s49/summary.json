@@ -1,0 +1,53 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_none_s49/policy_final.pt",
+ "policy_sha256": "6b983c0c902ed727d90800aa9f2bf8324efee250cebbb3f81196bec9db3756ee",
+ "run_info": {
+  "index": 16,
+  "suite": "libero_goal",
+  "condition": "none",
+  "seed": 49,
+  "name": "libero_goal_none_s49"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "do something and xxx on states 0-9; every episode runs all ticks; adapter outputs on states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_none_s49",
+ "tasks_done": 10,
+ "complete": true,
+ "episodes": 200,
+ "first_completed_task": {
+  "do something": {
+   "none": 88,
+   "5": 7,
+   "4": 3,
+   "3": 2
+  },
+  "xxx": {
+   "none": 93,
+   "5": 3,
+   "4": 2,
+   "3": 2
+  }
+ },
+ "first_moved": {
+  "do something": {
+   "akita_black_bowl_1": 85,
+   "nothing": 10,
+   "wine_bottle_1": 4,
+   "cream_cheese_1": 1
+  },
+  "xxx": {
+   "akita_black_bowl_1": 89,
+   "nothing": 9,
+   "wine_bottle_1": 2
+  }
+ },
+ "max_frame_diff": 0
+}

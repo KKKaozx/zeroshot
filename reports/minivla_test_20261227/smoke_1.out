@@ -1,0 +1,71 @@
+部分 E    共   930 个回合，还剩   930 个
+部分 N    共  1920 个回合，还剩  1920 个
+部分 A    共  3250 个回合，还剩  3250 个
+部分 B    共   825 个回合，还剩   825 个
+随时可以按 Ctrl+C 停止，重新运行就接着跑。
+12/27 [10:28:43] WARNING  | >> From                       module_wrapper.py:149
+                          D:\ntu_related\dissertation\Zer                      
+                          o_shot\training_cache\vla_adapt                      
+                          er_env\lib\site-packages\keras\                      
+                          src\losses.py:2976: The name                         
+                          tf.losses.sparse_softmax_cross_                      
+                          entropy is deprecated. Please                        
+                          use                                                  
+                          tf.compat.v1.losses.sparse_soft                      
+                          max_cross_entropy instead.                           
+                                                                               
+12/27 [10:28:52] INFO     | >> [*] Loading from local checkpoint    load.py:144
+                          path                                                 
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Base vlm:                        load.py:196
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                 INFO     | >> [*] Found Config =>> Loading &       load.py:205
+                          Freezing                                             
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          with:                                                
+                                       Vision Backbone =>>                     
+                          dinosiglip-vit-so-224px                              
+                                       LLM Backbone    =>>                     
+                          qwen25-0_5b-extra                                    
+                                       Arch Specifier  =>>                     
+                          no-align+fused-gelu-mlp                              
+                                       Checkpoint Path =>>                     
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Loading Vision Backbone          load.py:220
+                          dinosiglip-vit-so-224px                              
+12/27 [10:28:57] INFO     | >> [*] Loading Pretrained LLM           load.py:228
+                          qwen25-0_5b-extra via HF Transformers                
+                 INFO     | >>     |=> Building empty qwen2.5   base_llm.py:134
+                          LLM from                                             
+                          `D:\ntu_related\dissertation\Zero_sho                
+                          t\training_cache\minivla_20261220\qwe                
+                          n25_0_5b`                                            
+12/27 [10:29:02] INFO     | >>     |=> Loading qwen2.5 (Fast)   base_llm.py:156
+                          Tokenizer via the AutoTokenizer API                  
+Added 256 extra tokens.
+                 INFO     | >> [*] Loading VQ VAE for   action_tokenizer.py:132
+                          Action Tokenization from                             
+                          vq\pretrain_vq+mx-libero_90+f                        
+                          ach-7+ng-7+nemb-128+nlatent-5                        
+                          12\config.json...                                    
+                 INFO     | >> [*] Found VQ VAE         action_tokenizer.py:135
+                          parameters:                                          
+                          <vqvae.vqvae.VqVae object at                         
+                          0x0000022FE1E90F40>                                  
+                 INFO     | >> [*] Loading VLA                      load.py:241
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          from Checkpoint                                      
+12-27 10:29  部分 E，已完成 1/4  每回合 28.6 秒  预计还要 0.0 小时
+PART_DONE E
+PART_DONE N
+PART_DONE A
+12-27 10:30  部分 B，已完成 4/4  每回合 22.7 秒  预计还要 0.0 小时
+PART_DONE B
+ALL_DONE
+exit 0

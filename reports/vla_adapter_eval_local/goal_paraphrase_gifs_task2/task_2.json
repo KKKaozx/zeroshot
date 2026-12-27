@@ -1,0 +1,74 @@
+{
+ "task_id": 2,
+ "task": "push_the_plate_to_the_front_of_the_stove",
+ "suite": "libero_goal",
+ "texts": [
+  "push the plate to the front of the stove",
+  "Would you mind pushing the plate to the front of the stove?",
+  "Kindly push the plate to the front of the stove.",
+  "Could you push the plate to the front of the stove?",
+  "Please push the plate to the stove's front area.",
+  "Could you kindly slide the plate to the front of the stove?"
+ ],
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 1,
+   "episode": 1,
+   "instruction": "push the plate to the front of the stove",
+   "success": true,
+   "ticks": 135,
+   "calls": 17,
+   "gripper_switches": 0,
+   "eef_displacement": 0.4255925203976224,
+   "eef_path": 0.7986653760324931,
+   "error": null
+  },
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 20,
+   "episode": 20,
+   "instruction": "push the plate to the front of the stove",
+   "success": true,
+   "ticks": 130,
+   "calls": 17,
+   "gripper_switches": 0,
+   "eef_displacement": 0.41958334866788427,
+   "eef_path": 0.8318368997435011,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 1,
+   "episode": 51,
+   "instruction": "Would you mind pushing the plate to the front of the stove?",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 26,
+   "eef_displacement": 0.29928070316835703,
+   "eef_path": 1.2160136991764094,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 5,
+   "init_state": 20,
+   "episode": 70,
+   "instruction": "Could you kindly slide the plate to the front of the stove?",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 37,
+   "eef_displacement": 0.29408538741860596,
+   "eef_path": 0.9510152752715828,
+   "error": null
+  }
+ ],
+ "environments": 1,
+ "seconds": 37.90700000000652,
+ "env_ticks": 865
+}

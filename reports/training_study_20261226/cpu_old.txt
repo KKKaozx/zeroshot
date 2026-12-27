@@ -1,0 +1,11 @@
+JOB suite libero_goal  runs ['chk_none']  frames 400  updates per run 12  partly online False
+ENCODED in 11 s, GPU reserved 0.0 GiB
+RUN 28 chk_none  suite libero_goal  condition none  seed 45  frames 400  updates 12
+UPDATE 1 loss_last1000 0.4258  7.609 s/update  job elapsed 19 s  cf 0.000
+UPDATE 10 loss_last1000 0.3108  6.695 s/update  job elapsed 78 s  cf 0.000
+LIBERO_FOUR_CONDITIONS_COMPLETE {"execution_complete": true, "run": {"index": 28, "suite": "libero_goal", "condition": "none", "seed": 45, "name": "chk_none"}, "optimizer_updates": 12, "frames": 400, "batch": 16, "online_encoding": false, "gpu_bank_frames": 400, "p_counterfactual": 0.2, "counts": {"samples": 192, "counterfactual": 0, "paraphrase_choice": [0, 0, 0, 0, 0, 0]}, "counterfactual_fraction": 0.0, "job_encode_seconds": 10.75, "seconds_per_update": 6.707000000000003, "run_seconds": 81.04600000000005, "peak_reserved_gib": 0.0, "plan_sha256": "36fac8947bd052ecffff5010de109d27234dab6bf4f4df8e2a8bd2a8ffc4364e", "smoke": true, "slurm_job": null, "policy_sha256": "2981c296b82454de81ef54323144819607abbf2db022c622ae550eef5dbefd71"}
+JOB DONE: 1 runs in 92 s
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\tools\check_training_study_cpu_20261226.py", line 33, in <module>
+    h2 = hashlib.sha256(q['language'].numpy().tobytes()).hexdigest()[:12]; print('RESULT', which, c, h.hexdigest()[:16], 'language', h2, tuple(q['language'].shape), 'sentences', (q.get('training_sentences') or [[]])[3][:3], q.get('sampling_weights'))
+IndexError: list index out of range

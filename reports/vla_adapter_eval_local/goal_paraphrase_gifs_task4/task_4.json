@@ -1,0 +1,46 @@
+{
+ "task_id": 4,
+ "task": "put_the_bowl_on_the_stove",
+ "suite": "libero_goal",
+ "texts": [
+  "put the bowl on the stove",
+  "Please put the bowl on top of the stove.",
+  "Place the bowl on the stove, would you?",
+  "Would you mind putting the bowl on the stove?",
+  "Kindly put the bowl on the stove.",
+  "Can you position the bowl on the stove?"
+ ],
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 0,
+   "episode": 0,
+   "instruction": "put the bowl on the stove",
+   "success": true,
+   "ticks": 79,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31526740875264797,
+   "eef_path": 0.7697738532984857,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 0,
+   "episode": 50,
+   "instruction": "Please put the bowl on top of the stove.",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 16,
+   "eef_displacement": 0.27158940057311776,
+   "eef_path": 1.5804915644521187,
+   "error": null
+  }
+ ],
+ "environments": 1,
+ "seconds": 15.686999999976251,
+ "env_ticks": 379
+}

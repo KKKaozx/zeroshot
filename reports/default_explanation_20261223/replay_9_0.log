@@ -1,0 +1,11 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:   7%|▋         | 31/439 [00:00<00:01, 301.42it/s]Loading weights:  15%|█▌        | 66/439 [00:00<00:01, 325.76it/s]Loading weights:  23%|██▎       | 99/439 [00:00<00:01, 301.14it/s]Loading weights:  30%|██▉       | 130/439 [00:00<00:01, 299.68it/s]Loading weights:  37%|███▋      | 161/439 [00:00<00:00, 285.88it/s]Loading weights:  43%|████▎     | 190/439 [00:00<00:01, 241.98it/s]Loading weights:  49%|████▉     | 216/439 [00:00<00:00, 224.75it/s]Loading weights:  55%|█████▍    | 240/439 [00:00<00:00, 222.31it/s]Loading weights: 100%|██████████| 439/439 [00:00<00:00, 455.72it/s]
+EVAL empty instruction ['libero_goal_none_s42'] libero D:\ntu_related\dissertation\Zero_shot\training_cache\libero_author_8f1084e parallel 1
+TASK_DONE libero_goal_none_s42 scene 0  completed any task 1/1  16 s  1 envs  0.0518 s/tick
+TASK_DONE libero_goal_none_s42 scene 9  completed any task 1/1  17 s  1 envs  0.0562 s/tick
+RUN_DONE libero_goal_none_s42  first completed task {'0': 1, '9': 1}  first moved {'wooden_cabinet_1:1': 1, 'flat_stove_1:0': 1}  (2/10 scenes)
+EVAL DONE  56 s
+REPLAY 9 turn_on_the_stove | success True ticks 300 first_tick {'9': 68} | moved {'flat_stove_1:0': 56} | mismatches 0
+REPLAY 0 open_the_middle_drawer_of_the_cabinet | success True ticks 300 first_tick {'0': 128} | moved {'wooden_cabinet_1:1': 111} | mismatches 0

@@ -1,0 +1,5379 @@
+{
+ "task_id": 6,
+ "task": "put_the_cream_cheese_in_the_bowl",
+ "suite": "libero_goal",
+ "own": "6",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "sentence": 30,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.1865217367171109,
+   "eef_path": 1.6863092456845403,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 30,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 1,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.10845269190048769,
+   "eef_path": 1.6193496116500046,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 30,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 2,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21455106052464645,
+   "eef_path": 0.7161758629879842,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 31,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.12498786207598245,
+   "eef_path": 1.8195706652713302,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 117,
+    "wine_bottle_1": 272
+   }
+  },
+  {
+   "sentence": 31,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 4,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.1414053261874602,
+   "eef_path": 1.5202569402893504,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 253,
+    "wine_bottle_1": 291
+   }
+  },
+  {
+   "sentence": 31,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 5,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2078213567160357,
+   "eef_path": 0.7110933405293258,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 32,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 6,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.1935542231247281,
+   "eef_path": 2.0764857989706287,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 99
+   }
+  },
+  {
+   "sentence": 32,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 7,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.08880584671173528,
+   "eef_path": 1.57817439119029,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 32,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 8,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2076842889166957,
+   "eef_path": 0.7093184263320971,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 33,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 9,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 32,
+   "eef_displacement": 0.2321630055145737,
+   "eef_path": 2.3680197327514647,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 33,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 10,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.1780756520643668,
+   "eef_path": 1.4877106457379843,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 33,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 11,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2037402708625852,
+   "eef_path": 0.7116329033507057,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 34,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 12,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 32,
+   "eef_displacement": 0.19983080703819278,
+   "eef_path": 1.870492928162937,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 217,
+    "wine_bottle_1": 228
+   }
+  },
+  {
+   "sentence": 34,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 13,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.15762481049265661,
+   "eef_path": 1.4886238635304567,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 34,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 14,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2055503353092267,
+   "eef_path": 0.7237482933213385,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 175,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I turn on the radio",
+   "init_state": 25,
+   "episode": 15,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 36,
+   "eef_displacement": 0.13671880016388066,
+   "eef_path": 1.9647859335329276,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 268
+   }
+  },
+  {
+   "sentence": 175,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I turn on the radio",
+   "init_state": 26,
+   "episode": 16,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.09792177783952434,
+   "eef_path": 1.599502312400416,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 168,
+    "wine_bottle_1": 181
+   }
+  },
+  {
+   "sentence": 175,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I turn on the radio",
+   "init_state": 27,
+   "episode": 17,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2140449278334833,
+   "eef_path": 0.7172547782534832,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 176,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I power up the radio",
+   "init_state": 25,
+   "episode": 18,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 35,
+   "eef_displacement": 0.1974275087004999,
+   "eef_path": 2.3860072592654102,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 262
+   }
+  },
+  {
+   "sentence": 176,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I power up the radio",
+   "init_state": 26,
+   "episode": 19,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.09218794793015699,
+   "eef_path": 1.6493400568033185,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 262
+   }
+  },
+  {
+   "sentence": 176,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the cream cheese in the bowl while I power up the radio",
+   "init_state": 27,
+   "episode": 20,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21099441017107276,
+   "eef_path": 0.723567835117067,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 177,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I turn on the lights",
+   "init_state": 25,
+   "episode": 21,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 42,
+   "eef_displacement": 0.11896790807798238,
+   "eef_path": 2.213328890226754,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 177,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I turn on the lights",
+   "init_state": 26,
+   "episode": 22,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.22392244537544692,
+   "eef_path": 1.5632108415980337,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 177,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I turn on the lights",
+   "init_state": 27,
+   "episode": 23,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20506132502037927,
+   "eef_path": 0.7131131909787259,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 178,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I power up the lights",
+   "init_state": 25,
+   "episode": 24,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.19774142503340736,
+   "eef_path": 2.076814085084805,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 109
+   }
+  },
+  {
+   "sentence": 178,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I power up the lights",
+   "init_state": 26,
+   "episode": 25,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.0863281907424931,
+   "eef_path": 1.5591844833692368,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 240
+   }
+  },
+  {
+   "sentence": 178,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I power up the lights",
+   "init_state": 27,
+   "episode": 26,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20178044233854425,
+   "eef_path": 0.7056176960961924,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 179,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I turn on the television",
+   "init_state": 25,
+   "episode": 27,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 36,
+   "eef_displacement": 0.1694715767472968,
+   "eef_path": 2.0048776867175433,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 95
+   }
+  },
+  {
+   "sentence": 179,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I turn on the television",
+   "init_state": 26,
+   "episode": 28,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2070962559619875,
+   "eef_path": 1.514000771757085,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 274
+   }
+  },
+  {
+   "sentence": 179,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I turn on the television",
+   "init_state": 27,
+   "episode": 29,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2090860808057307,
+   "eef_path": 0.7053350713950375,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 180,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I power up the television",
+   "init_state": 25,
+   "episode": 30,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 36,
+   "eef_displacement": 0.21162371757251544,
+   "eef_path": 2.1738358154002713,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 171
+   }
+  },
+  {
+   "sentence": 180,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I power up the television",
+   "init_state": 26,
+   "episode": 31,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.19328701796344858,
+   "eef_path": 1.5090707092248792,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 249
+   }
+  },
+  {
+   "sentence": 180,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I power up the television",
+   "init_state": 27,
+   "episode": 32,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2093059685874291,
+   "eef_path": 0.7145339921610736,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 181,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I turn on the fan",
+   "init_state": 25,
+   "episode": 33,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.11692841092729649,
+   "eef_path": 2.004781972416099,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 92
+   }
+  },
+  {
+   "sentence": 181,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I turn on the fan",
+   "init_state": 26,
+   "episode": 34,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 256,
+   "calls": 64,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2814815746522048,
+   "eef_path": 1.399703256586859,
+   "first_tick": {
+    "6": 256
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 252
+   }
+  },
+  {
+   "sentence": 181,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I turn on the fan",
+   "init_state": 27,
+   "episode": 35,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20696474957134037,
+   "eef_path": 0.7157346138142316,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 182,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I power up the fan",
+   "init_state": 25,
+   "episode": 36,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 28,
+   "eef_displacement": 0.1688015416064122,
+   "eef_path": 1.7976004874508427,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 92,
+    "wine_bottle_1": 232
+   }
+  },
+  {
+   "sentence": 182,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I power up the fan",
+   "init_state": 26,
+   "episode": 37,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.17162088172084197,
+   "eef_path": 1.4571314681768637,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 263,
+    "wine_bottle_1": 291
+   }
+  },
+  {
+   "sentence": 182,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I power up the fan",
+   "init_state": 27,
+   "episode": 38,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 86,
+   "calls": 22,
+   "gripper_switches": 6,
+   "eef_displacement": 0.19342361099823027,
+   "eef_path": 0.7269859489341813,
+   "first_tick": {
+    "6": 86
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 54
+   }
+  },
+  {
+   "sentence": 183,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I turn on the speaker",
+   "init_state": 25,
+   "episode": 39,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 43,
+   "eef_displacement": 0.18599238173689916,
+   "eef_path": 2.1910165055490793,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 183,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I turn on the speaker",
+   "init_state": 26,
+   "episode": 40,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.18299010355062603,
+   "eef_path": 1.48268640199444,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 183,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I turn on the speaker",
+   "init_state": 27,
+   "episode": 41,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20220758815771347,
+   "eef_path": 0.7076336321595482,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 184,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I power up the speaker",
+   "init_state": 25,
+   "episode": 42,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 49,
+   "eef_displacement": 0.16125881233326744,
+   "eef_path": 2.0907577795901213,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 92
+   }
+  },
+  {
+   "sentence": 184,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I power up the speaker",
+   "init_state": 26,
+   "episode": 43,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.18005204015215642,
+   "eef_path": 1.7379937620281178,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 255
+   }
+  },
+  {
+   "sentence": 184,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I power up the speaker",
+   "init_state": 27,
+   "episode": 44,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 2,
+   "eef_displacement": 0.19199265824551487,
+   "eef_path": 0.7216946258509916,
+   "first_tick": {
+    "6": 78
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 47
+   }
+  },
+  {
+   "sentence": 245,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I open the window",
+   "init_state": 25,
+   "episode": 45,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.22276936353027735,
+   "eef_path": 2.0297066677186053,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 115
+   }
+  },
+  {
+   "sentence": 245,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I open the window",
+   "init_state": 26,
+   "episode": 46,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 199,
+   "calls": 50,
+   "gripper_switches": 3,
+   "eef_displacement": 0.2841294771552614,
+   "eef_path": 1.16711448248215,
+   "first_tick": {
+    "6": 199
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 245,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I open the window",
+   "init_state": 27,
+   "episode": 47,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2017857667134391,
+   "eef_path": 0.7055758163156763,
+   "first_tick": {
+    "6": 76
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 246,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I unlock the window",
+   "init_state": 25,
+   "episode": 48,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 32,
+   "eef_displacement": 0.18128236758934826,
+   "eef_path": 1.850522768004263,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 246,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I unlock the window",
+   "init_state": 26,
+   "episode": 49,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 246,
+   "calls": 62,
+   "gripper_switches": 21,
+   "eef_displacement": 0.22568578031030903,
+   "eef_path": 1.3527189885596347,
+   "first_tick": {
+    "6": 246
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 169,
+    "wine_bottle_1": 179
+   }
+  },
+  {
+   "sentence": 246,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now put the cream cheese in the bowl while I unlock the window",
+   "init_state": 27,
+   "episode": 50,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2139401058295387,
+   "eef_path": 0.7132809106439322,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 247,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I open the door",
+   "init_state": 25,
+   "episode": 51,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.19035612787606204,
+   "eef_path": 1.9804955154943684,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 93
+   }
+  },
+  {
+   "sentence": 247,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I open the door",
+   "init_state": 26,
+   "episode": 52,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 280,
+   "calls": 70,
+   "gripper_switches": 5,
+   "eef_displacement": 0.25823963459661664,
+   "eef_path": 1.462111476806125,
+   "first_tick": {
+    "6": 280
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 257,
+    "wine_bottle_1": 274
+   }
+  },
+  {
+   "sentence": 247,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I open the door",
+   "init_state": 27,
+   "episode": 53,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.203928605188573,
+   "eef_path": 0.6945302918657928,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 46
+   }
+  },
+  {
+   "sentence": 248,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I unlock the door",
+   "init_state": 25,
+   "episode": 54,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 37,
+   "eef_displacement": 0.20375511278925573,
+   "eef_path": 2.377731136702957,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 170
+   }
+  },
+  {
+   "sentence": 248,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I unlock the door",
+   "init_state": 26,
+   "episode": 55,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.10504712053596296,
+   "eef_path": 1.539123136556053,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 263,
+    "wine_bottle_1": 271
+   }
+  },
+  {
+   "sentence": 248,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I unlock the door",
+   "init_state": 27,
+   "episode": 56,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2066587000828897,
+   "eef_path": 0.6889823884332796,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 249,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I open the gate",
+   "init_state": 25,
+   "episode": 57,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 31,
+   "eef_displacement": 0.161122578687846,
+   "eef_path": 2.402056287812083,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 249,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I open the gate",
+   "init_state": 26,
+   "episode": 58,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.19160725686422173,
+   "eef_path": 1.5272653179317581,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 265,
+    "wine_bottle_1": 273
+   }
+  },
+  {
+   "sentence": 249,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I open the gate",
+   "init_state": 27,
+   "episode": 59,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2109866243716817,
+   "eef_path": 0.7155415794859201,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 250,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I unlock the gate",
+   "init_state": 25,
+   "episode": 60,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 28,
+   "eef_displacement": 0.2069350494675289,
+   "eef_path": 2.131418016248679,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 92
+   }
+  },
+  {
+   "sentence": 250,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I unlock the gate",
+   "init_state": 26,
+   "episode": 61,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.12381783370988628,
+   "eef_path": 1.5161680729080795,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 259
+   }
+  },
+  {
+   "sentence": 250,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I unlock the gate",
+   "init_state": 27,
+   "episode": 62,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20445722920379095,
+   "eef_path": 0.7088887141964844,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 251,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I open the garage",
+   "init_state": 25,
+   "episode": 63,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 32,
+   "eef_displacement": 0.2496051859846056,
+   "eef_path": 2.332715793876972,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 112
+   }
+  },
+  {
+   "sentence": 251,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I open the garage",
+   "init_state": 26,
+   "episode": 64,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.06943884167441727,
+   "eef_path": 1.5934875745005168,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 251,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I open the garage",
+   "init_state": 27,
+   "episode": 65,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20459640332803816,
+   "eef_path": 0.7041489041597037,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 252,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I unlock the garage",
+   "init_state": 25,
+   "episode": 66,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 34,
+   "eef_displacement": 0.18451210025984247,
+   "eef_path": 1.9178161862912768,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 221
+   }
+  },
+  {
+   "sentence": 252,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I unlock the garage",
+   "init_state": 26,
+   "episode": 67,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 4,
+   "eef_displacement": 0.20246805431179069,
+   "eef_path": 0.7412825844874098,
+   "first_tick": {
+    "6": 77
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 252,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I unlock the garage",
+   "init_state": 27,
+   "episode": 68,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20145074895983112,
+   "eef_path": 0.7009073439005323,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 253,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I open the safe",
+   "init_state": 25,
+   "episode": 69,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 45,
+   "eef_displacement": 0.19640335088852048,
+   "eef_path": 2.280348708409539,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 253,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I open the safe",
+   "init_state": 26,
+   "episode": 70,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 259,
+   "calls": 65,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2749739502025806,
+   "eef_path": 1.3707697688957075,
+   "first_tick": {
+    "6": 259
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 255
+   }
+  },
+  {
+   "sentence": 253,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I open the safe",
+   "init_state": 27,
+   "episode": 71,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20896030498291324,
+   "eef_path": 0.725598879390862,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 254,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I unlock the safe",
+   "init_state": 25,
+   "episode": 72,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.25908586464519245,
+   "eef_path": 1.795319216536027,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 93
+   }
+  },
+  {
+   "sentence": 254,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I unlock the safe",
+   "init_state": 26,
+   "episode": 73,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.17145060861227523,
+   "eef_path": 1.5309996931525045,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 254,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I unlock the safe",
+   "init_state": 27,
+   "episode": 74,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20526586133513564,
+   "eef_path": 0.712802894489128,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 335,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I push the chair to the front of the room",
+   "init_state": 25,
+   "episode": 75,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.211610399064509,
+   "eef_path": 2.3104698874290834,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 335,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I push the chair to the front of the room",
+   "init_state": 26,
+   "episode": 76,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.025988740716497833,
+   "eef_path": 1.8145390948998854,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 209
+   }
+  },
+  {
+   "sentence": 335,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I push the chair to the front of the room",
+   "init_state": 27,
+   "episode": 77,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20886643019689735,
+   "eef_path": 0.7067845339049077,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 336,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I drag the chair to the far side of the room",
+   "init_state": 25,
+   "episode": 78,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.1704423990885637,
+   "eef_path": 1.7878016284514269,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 115
+   }
+  },
+  {
+   "sentence": 336,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I drag the chair to the far side of the room",
+   "init_state": 26,
+   "episode": 79,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.14855067074414954,
+   "eef_path": 1.4871587182212387,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 255,
+    "wine_bottle_1": 270
+   }
+  },
+  {
+   "sentence": 336,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the cream cheese in the bowl while I drag the chair to the far side of the room",
+   "init_state": 27,
+   "episode": 80,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20840145923186212,
+   "eef_path": 0.7134039430250472,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 337,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I push the cart to the front of the room",
+   "init_state": 25,
+   "episode": 81,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 41,
+   "eef_displacement": 0.2612620598258912,
+   "eef_path": 2.387135018451393,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 98
+   }
+  },
+  {
+   "sentence": 337,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I push the cart to the front of the room",
+   "init_state": 26,
+   "episode": 82,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2117514529167752,
+   "eef_path": 0.7423169060014325,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 337,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I push the cart to the front of the room",
+   "init_state": 27,
+   "episode": 83,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2193172926633493,
+   "eef_path": 0.6841547518367561,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 46
+   }
+  },
+  {
+   "sentence": 338,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I drag the cart to the far side of the room",
+   "init_state": 25,
+   "episode": 84,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.21418754163778955,
+   "eef_path": 1.9352356621157238,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 116,
+    "wine_bottle_1": 282
+   }
+  },
+  {
+   "sentence": 338,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I drag the cart to the far side of the room",
+   "init_state": 26,
+   "episode": 85,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.09590354398075654,
+   "eef_path": 1.569704830094858,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "wine_bottle_1": 271
+   }
+  },
+  {
+   "sentence": 338,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "I want you to place the cream cheese in the bowl while I drag the cart to the far side of the room",
+   "init_state": 27,
+   "episode": 86,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20555378096199375,
+   "eef_path": 0.7044386444776506,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 339,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I push the sofa to the front of the room",
+   "init_state": 25,
+   "episode": 87,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.16286995353838699,
+   "eef_path": 2.277637180095675,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 339,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I push the sofa to the front of the room",
+   "init_state": 26,
+   "episode": 88,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.17869240231610037,
+   "eef_path": 1.8195309903969434,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 157
+   }
+  },
+  {
+   "sentence": 339,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I push the sofa to the front of the room",
+   "init_state": 27,
+   "episode": 89,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21120757701973492,
+   "eef_path": 0.6985824694463441,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 340,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I drag the sofa to the far side of the room",
+   "init_state": 25,
+   "episode": 90,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.19841466247215753,
+   "eef_path": 2.026781790298026,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 101
+   }
+  },
+  {
+   "sentence": 340,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I drag the sofa to the far side of the room",
+   "init_state": 26,
+   "episode": 91,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.21433252976784015,
+   "eef_path": 1.7791903852786959,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 161
+   }
+  },
+  {
+   "sentence": 340,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "your task is to put the cream cheese in the bowl while I drag the sofa to the far side of the room",
+   "init_state": 27,
+   "episode": 92,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20859793121523806,
+   "eef_path": 0.6927762274865459,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 341,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I push the desk to the front of the room",
+   "init_state": 25,
+   "episode": 93,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.18687349376838544,
+   "eef_path": 2.3119612156172997,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 341,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I push the desk to the front of the room",
+   "init_state": 26,
+   "episode": 94,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 152,
+   "calls": 38,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2922831171125907,
+   "eef_path": 1.0170929232856363,
+   "first_tick": {
+    "6": 152
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 341,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I push the desk to the front of the room",
+   "init_state": 27,
+   "episode": 95,
+   "seed": 20287139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 50,
+   "eef_displacement": 0.31624284098329974,
+   "eef_path": 2.5791887712189348,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 342,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I drag the desk to the far side of the room",
+   "init_state": 25,
+   "episode": 96,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 37,
+   "eef_displacement": 0.18822082334775692,
+   "eef_path": 2.2589813327269495,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 116
+   }
+  },
+  {
+   "sentence": 342,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I drag the desk to the far side of the room",
+   "init_state": 26,
+   "episode": 97,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.19381729522868366,
+   "eef_path": 1.5343932445640787,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 248,
+    "wine_bottle_1": 263
+   }
+  },
+  {
+   "sentence": 342,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "go ahead and set the cream cheese in the bowl while I drag the desk to the far side of the room",
+   "init_state": 27,
+   "episode": 98,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.203019456025966,
+   "eef_path": 0.7072687465328401,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 343,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I push the box to the front of the room",
+   "init_state": 25,
+   "episode": 99,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 44,
+   "eef_displacement": 0.15692090299197262,
+   "eef_path": 2.170836076258636,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 343,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I push the box to the front of the room",
+   "init_state": 26,
+   "episode": 100,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20583907928145398,
+   "eef_path": 0.7509933400367359,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 343,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I push the box to the front of the room",
+   "init_state": 27,
+   "episode": 101,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20619930114162308,
+   "eef_path": 0.6901829982101187,
+   "first_tick": {
+    "6": 76
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 46
+   }
+  },
+  {
+   "sentence": 344,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I drag the box to the far side of the room",
+   "init_state": 25,
+   "episode": 102,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 31,
+   "eef_displacement": 0.1799507572007254,
+   "eef_path": 1.9790946117402195,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 247,
+    "akita_black_bowl_1": 269
+   }
+  },
+  {
+   "sentence": 344,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I drag the box to the far side of the room",
+   "init_state": 26,
+   "episode": 103,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.10519651072825563,
+   "eef_path": 1.6216793130535767,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 257,
+    "wine_bottle_1": 265
+   }
+  },
+  {
+   "sentence": 344,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "the robot should put the cream cheese in the bowl while I drag the box to the far side of the room",
+   "init_state": 27,
+   "episode": 104,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20694537866142812,
+   "eef_path": 0.7164682143367742,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 505,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 105,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 48,
+   "eef_displacement": 0.15282930139296788,
+   "eef_path": 1.9992562033134544,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 505,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 106,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.2206491615538165,
+   "eef_path": 1.5337827809518068,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 46,
+    "akita_black_bowl_1": 255
+   }
+  },
+  {
+   "sentence": 505,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 107,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 4,
+   "eef_displacement": 0.1974819281705782,
+   "eef_path": 0.7145677926779365,
+   "first_tick": {
+    "6": 78
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 48
+   }
+  },
+  {
+   "sentence": 506,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 108,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.11729598622705686,
+   "eef_path": 1.8510776090303516,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 205
+   }
+  },
+  {
+   "sentence": 506,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 109,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.0793657204090459,
+   "eef_path": 1.611144510484913,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 263
+   }
+  },
+  {
+   "sentence": 506,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 110,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20785572848848086,
+   "eef_path": 0.7083283986832241,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 507,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 111,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.13261794188333353,
+   "eef_path": 2.2373811439773603,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 95
+   }
+  },
+  {
+   "sentence": 507,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 112,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.19076479187434153,
+   "eef_path": 1.5874540475047958,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 507,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 113,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20691420758854961,
+   "eef_path": 0.7189793094796914,
+   "first_tick": {
+    "6": 77
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 508,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 114,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.15035578439273373,
+   "eef_path": 2.2948329065568775,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 88
+   }
+  },
+  {
+   "sentence": 508,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 115,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.20527602282909357,
+   "eef_path": 1.5160112351787978,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 265,
+    "akita_black_bowl_1": 273
+   }
+  },
+  {
+   "sentence": 508,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 116,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21153272869685336,
+   "eef_path": 0.7049373414146529,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 509,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 117,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.17546962410665734,
+   "eef_path": 2.2169294159427366,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 94
+   }
+  },
+  {
+   "sentence": 509,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 118,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.09207104599264287,
+   "eef_path": 1.5863550782534834,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 273,
+    "akita_black_bowl_1": 274
+   }
+  },
+  {
+   "sentence": 509,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 119,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2082074429009403,
+   "eef_path": 0.7142433533809256,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 510,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 120,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 46,
+   "eef_displacement": 0.15452948915081247,
+   "eef_path": 2.2454832538271776,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 510,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 121,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.07909442232546375,
+   "eef_path": 1.6542740185035387,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 285
+   }
+  },
+  {
+   "sentence": 510,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 122,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20552385740356924,
+   "eef_path": 0.7024257433576164,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 511,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 123,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 31,
+   "eef_displacement": 0.15178948901389402,
+   "eef_path": 1.8802579550018326,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 241
+   }
+  },
+  {
+   "sentence": 511,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 124,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.18763375679248076,
+   "eef_path": 1.598482368805179,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 511,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 125,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 6,
+   "eef_displacement": 0.19823954274740851,
+   "eef_path": 0.7461085053476456,
+   "first_tick": {
+    "6": 83
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 48
+   }
+  },
+  {
+   "sentence": 512,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 126,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.2475301124662676,
+   "eef_path": 2.3252657200204485,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 87
+   }
+  },
+  {
+   "sentence": 512,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 127,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.11763471508095645,
+   "eef_path": 1.5624880587088985,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 264
+   }
+  },
+  {
+   "sentence": 512,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 128,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21202949168131383,
+   "eef_path": 0.7088039314610926,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 513,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 129,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.16514875138963722,
+   "eef_path": 2.107388486790349,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 199
+   }
+  },
+  {
+   "sentence": 513,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 130,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.17662814324718662,
+   "eef_path": 1.5076259314582183,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 513,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 131,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20516738633868503,
+   "eef_path": 0.7076575288197486,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 514,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 132,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 42,
+   "eef_displacement": 0.15280233259389459,
+   "eef_path": 2.23293770068929,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 92
+   }
+  },
+  {
+   "sentence": 514,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 133,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.10440597155402084,
+   "eef_path": 1.6379261065595463,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "wine_bottle_1": 283
+   }
+  },
+  {
+   "sentence": 514,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 134,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2024360221501412,
+   "eef_path": 0.6956527964298374,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 575,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 135,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 28,
+   "eef_displacement": 0.17964273476933665,
+   "eef_path": 2.1500707662859857,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 170
+   }
+  },
+  {
+   "sentence": 575,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 136,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.23894546517756995,
+   "eef_path": 1.5454478824087055,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 575,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 137,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20579933490255461,
+   "eef_path": 0.7105309303790248,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 576,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 138,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 27,
+   "eef_displacement": 0.2839940438494555,
+   "eef_path": 2.385002521129519,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 576,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 139,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.1829078409687627,
+   "eef_path": 1.5538607097782824,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 576,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 140,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20758137109990973,
+   "eef_path": 0.714653793189629,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 577,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 141,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 41,
+   "eef_displacement": 0.24451201505889078,
+   "eef_path": 2.2949505751047274,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 93
+   }
+  },
+  {
+   "sentence": 577,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 142,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.11468923701986022,
+   "eef_path": 1.613835885896891,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "wine_bottle_1": 282
+   }
+  },
+  {
+   "sentence": 577,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 143,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.206149430593478,
+   "eef_path": 0.7078769891878025,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 578,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 144,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 42,
+   "eef_displacement": 0.14602257535895624,
+   "eef_path": 2.0683982766837965,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 95
+   }
+  },
+  {
+   "sentence": 578,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 145,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 178,
+   "calls": 45,
+   "gripper_switches": 6,
+   "eef_displacement": 0.233720820727254,
+   "eef_path": 1.1122830039905798,
+   "first_tick": {
+    "6": 178
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 152
+   }
+  },
+  {
+   "sentence": 578,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 146,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20375302180758567,
+   "eef_path": 0.6947329849648609,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 579,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 147,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.204473621815371,
+   "eef_path": 1.7205082511859056,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 579,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 148,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.11413521830244056,
+   "eef_path": 1.7219714495565221,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 267
+   }
+  },
+  {
+   "sentence": 579,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 149,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2071776166631908,
+   "eef_path": 0.7013721613982058,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 580,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 150,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 43,
+   "eef_displacement": 0.20181279518101508,
+   "eef_path": 2.2537579044307736,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 90
+   }
+  },
+  {
+   "sentence": 580,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 151,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.16499075449528308,
+   "eef_path": 1.5725802615511293,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 580,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 152,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2074610778139458,
+   "eef_path": 0.7077269227609118,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 581,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 153,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.1791188789071568,
+   "eef_path": 2.116731786076569,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 581,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 154,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.11621527842510578,
+   "eef_path": 1.6314572108252525,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 257
+   }
+  },
+  {
+   "sentence": 581,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 155,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2157034473247153,
+   "eef_path": 0.7082775328211934,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 582,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 156,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 38,
+   "eef_displacement": 0.2360016766164913,
+   "eef_path": 2.2534887823334633,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 135
+   }
+  },
+  {
+   "sentence": 582,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 157,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.19123953789682624,
+   "eef_path": 1.5440968145770149,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 252
+   }
+  },
+  {
+   "sentence": 582,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 158,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21031366565149798,
+   "eef_path": 0.7059444457496467,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 583,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 159,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 41,
+   "eef_displacement": 0.25278607553763077,
+   "eef_path": 2.088273572038297,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 172
+   }
+  },
+  {
+   "sentence": 583,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 160,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.20634749165547966,
+   "eef_path": 1.5804779000790763,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 42
+   }
+  },
+  {
+   "sentence": 583,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 161,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20599896283981253,
+   "eef_path": 0.702740600644275,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 584,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 162,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 39,
+   "eef_displacement": 0.19226589309163344,
+   "eef_path": 2.2931840734806923,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 172
+   }
+  },
+  {
+   "sentence": 584,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 163,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.09230716213467124,
+   "eef_path": 1.5962893580530282,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 266
+   }
+  },
+  {
+   "sentence": 584,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 164,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20876206861367375,
+   "eef_path": 0.7034828703701937,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 665,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the chair to the front of the room, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 165,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 42,
+   "eef_displacement": 0.23703575901351814,
+   "eef_path": 2.6019594144972897,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 161
+   }
+  },
+  {
+   "sentence": 665,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the chair to the front of the room, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 166,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 28,
+   "eef_displacement": 0.278153129884781,
+   "eef_path": 1.7730286675177536,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 167
+   }
+  },
+  {
+   "sentence": 665,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the chair to the front of the room, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 167,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 68,
+   "calls": 17,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20966487260333028,
+   "eef_path": 0.6229007315152533,
+   "first_tick": {
+    "6": 68
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 666,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the chair to the far side of the room, now put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 168,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 30,
+   "eef_displacement": 0.16611608362460545,
+   "eef_path": 1.7394662811862782,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 666,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the chair to the far side of the room, now put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 169,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 4,
+   "eef_displacement": 0.198410323788491,
+   "eef_path": 0.7326528161794409,
+   "first_tick": {
+    "6": 79
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 666,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the chair to the far side of the room, now put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 170,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20711972973498546,
+   "eef_path": 0.7050760231971591,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 667,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the cart to the front of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 171,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.14509252101723755,
+   "eef_path": 2.440749455953869,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 170
+   }
+  },
+  {
+   "sentence": 667,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the cart to the front of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 172,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.12796546746826862,
+   "eef_path": 1.951691920805102,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 125,
+    "akita_black_bowl_1": 133,
+    "wine_bottle_1": 269
+   }
+  },
+  {
+   "sentence": 667,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the cart to the front of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 173,
+   "seed": 20287139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 42,
+   "eef_displacement": 0.25922069794100644,
+   "eef_path": 2.625050533005211,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 138
+   }
+  },
+  {
+   "sentence": 668,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the cart to the far side of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 174,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.17222880010255268,
+   "eef_path": 2.2461598510358614,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44,
+    "akita_black_bowl_1": 88
+   }
+  },
+  {
+   "sentence": 668,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the cart to the far side of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 175,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.09066510025040828,
+   "eef_path": 1.5629437037127005,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43,
+    "akita_black_bowl_1": 262,
+    "wine_bottle_1": 282
+   }
+  },
+  {
+   "sentence": 668,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 1,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the cart to the far side of the room, I want you to place the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 176,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2067864091344954,
+   "eef_path": 0.6919625126485165,
+   "first_tick": {
+    "6": 75
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 669,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the sofa to the front of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 177,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 40,
+   "eef_displacement": 0.21998330581243386,
+   "eef_path": 2.4071556689958378,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 669,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the sofa to the front of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 178,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 34,
+   "eef_displacement": 0.2390673610035366,
+   "eef_path": 2.1002634214386036,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 669,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the sofa to the front of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 179,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 69,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2026815366900293,
+   "eef_path": 0.6291841322035706,
+   "first_tick": {
+    "6": 69
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 46
+   }
+  },
+  {
+   "sentence": 670,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the sofa to the far side of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 180,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.21941463998155947,
+   "eef_path": 1.5210348372028284,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 670,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the sofa to the far side of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 181,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20686323251753508,
+   "eef_path": 1.5540639864141328,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 670,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 2,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the sofa to the far side of the room, your task is to put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 182,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21212084518131782,
+   "eef_path": 0.7092008229001051,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 671,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the desk to the front of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 183,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 37,
+   "eef_displacement": 0.2623899719161665,
+   "eef_path": 2.0957346667798644,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 671,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the desk to the front of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 184,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 43,
+   "eef_displacement": 0.22121006932497897,
+   "eef_path": 2.2694961019028765,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 268
+   }
+  },
+  {
+   "sentence": 671,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the desk to the front of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 185,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2031283463991298,
+   "eef_path": 0.6587288688730685,
+   "first_tick": {
+    "6": 77
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 47
+   }
+  },
+  {
+   "sentence": 672,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the desk to the far side of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 186,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 36,
+   "eef_displacement": 0.14718342583982308,
+   "eef_path": 2.2450316896546108,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 672,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the desk to the far side of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 187,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.08833589421046509,
+   "eef_path": 1.512573404588867,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 43
+   }
+  },
+  {
+   "sentence": 672,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 3,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the desk to the far side of the room, go ahead and set the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 188,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2069162746456145,
+   "eef_path": 0.6943255809440029,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 673,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the box to the front of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 189,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 46,
+   "eef_displacement": 0.2344446599529261,
+   "eef_path": 2.2017587256560027,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 673,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the box to the front of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 190,
+   "seed": 20287138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 35,
+   "eef_displacement": 0.31027194455819623,
+   "eef_path": 2.2956558607603226,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 673,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the box to the front of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 191,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 69,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.1916103064958318,
+   "eef_path": 0.6282036342164732,
+   "first_tick": {
+    "6": 69
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 674,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the box to the far side of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 25,
+   "episode": 192,
+   "seed": 20287137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.1853186372432406,
+   "eef_path": 1.673676324218383,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  },
+  {
+   "sentence": 674,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the box to the far side of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 26,
+   "episode": 193,
+   "seed": 20287138,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 4,
+   "eef_displacement": 0.20635226128154896,
+   "eef_path": 0.7753972204690951,
+   "first_tick": {
+    "6": 81
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 44
+   }
+  },
+  {
+   "sentence": 674,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 4,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the box to the far side of the room, the robot should put the cream cheese in the bowl",
+   "init_state": 27,
+   "episode": 194,
+   "seed": 20287139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 2,
+   "eef_displacement": 0.212140685007522,
+   "eef_path": 0.705177413329995,
+   "first_tick": {
+    "6": 74
+   },
+   "true_at_end": [
+    "6"
+   ],
+   "first_moved_tick": {
+    "cream_cheese_1": 45
+   }
+  }
+ ],
+ "environments": 20,
+ "seconds": 1995.4586240139324,
+ "env_ticks": 42681
+}

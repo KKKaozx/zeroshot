@@ -1,0 +1,21 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_paraphrase_s49/policy_final.pt",
+ "policy_sha256": "b9f3e1651946b70439bd79734f5b77fe68adcd142eef6021e8b208ef5f978b8a",
+ "run_info": {
+  "index": 17,
+  "suite": "libero_goal",
+  "condition": "paraphrase",
+  "seed": 49,
+  "name": "libero_goal_paraphrase_s49"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "do something and xxx on states 0-9; every episode runs all ticks; adapter outputs on states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl"
+}

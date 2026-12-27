@@ -1,0 +1,122 @@
+{
+ "task_id": 9,
+ "task": "turn_on_the_stove",
+ "suite": "libero_goal",
+ "texts": [
+  "turn on the stove",
+  "Could you switch on the stove?",
+  "Turn the stove on, please.",
+  "Would you mind turning on the stove?",
+  "I need you to turn on the stove.",
+  "Would it be possible for you to turn on the stove?"
+ ],
+ "own": "9",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20290137,
+   "instruction": "turn on the stove",
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 2,
+   "eef_displacement": 0.26108498992891194,
+   "eef_path": 0.2835230540676064,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 3,
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20290137,
+   "instruction": "Would you mind turning on the stove?",
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 4,
+   "eef_displacement": 0.16479713753141395,
+   "eef_path": 0.21589028049777817,
+   "first_tick": {},
+   "true_at_end": []
+  }
+ ],
+ "environments": 1,
+ "seconds": 28.45299999997951,
+ "env_ticks": 80
+}

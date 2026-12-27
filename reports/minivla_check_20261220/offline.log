@@ -1,0 +1,75 @@
+12/20 [23:22:34] WARNING  | >> From                       module_wrapper.py:149
+                          D:\ntu_related\dissertation\Zer                      
+                          o_shot\training_cache\vla_adapt                      
+                          er_env\lib\site-packages\keras\                      
+                          src\losses.py:2976: The name                         
+                          tf.losses.sparse_softmax_cross_                      
+                          entropy is deprecated. Please                        
+                          use                                                  
+                          tf.compat.v1.losses.sparse_soft                      
+                          max_cross_entropy instead.                           
+                                                                               
+12/20 [23:22:44] INFO     | >> [*] Loading from local checkpoint    load.py:144
+                          path                                                 
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Base vlm:                        load.py:196
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                 INFO     | >> [*] Found Config =>> Loading &       load.py:205
+                          Freezing                                             
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          with:                                                
+                                       Vision Backbone =>>                     
+                          dinosiglip-vit-so-224px                              
+                                       LLM Backbone    =>>                     
+                          qwen25-0_5b-extra                                    
+                                       Arch Specifier  =>>                     
+                          no-align+fused-gelu-mlp                              
+                                       Checkpoint Path =>>                     
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Loading Vision Backbone          load.py:220
+                          dinosiglip-vit-so-224px                              
+12/20 [23:22:49] INFO     | >> [*] Loading Pretrained LLM           load.py:228
+                          qwen25-0_5b-extra via HF Transformers                
+                 INFO     | >>     |=> Building empty qwen2.5   base_llm.py:134
+                          LLM from                                             
+                          `D:\ntu_related\dissertation\Zero_sho                
+                          t\training_cache\minivla_20261220\qwe                
+                          n25_0_5b`                                            
+12/20 [23:22:55] INFO     | >>     |=> Loading qwen2.5 (Fast)   base_llm.py:156
+                          Tokenizer via the AutoTokenizer API                  
+Added 256 extra tokens.
+                 INFO     | >> [*] Loading VQ VAE for   action_tokenizer.py:132
+                          Action Tokenization from                             
+                          vq\pretrain_vq+mx-libero_90+f                        
+                          ach-7+ng-7+nemb-128+nlatent-5                        
+                          12\config.json...                                    
+                 INFO     | >> [*] Found VQ VAE         action_tokenizer.py:135
+                          parameters:                                          
+                          <vqvae.vqvae.VqVae object at                         
+                          0x000001C149162710>                                  
+                 INFO     | >> [*] Loading VLA                      load.py:241
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          from Checkpoint                                      
+loaded 35 s, 1.25 billion parameters
+open the top drawer of the cabinet 52 s
+put the black bowl in the middle on the plate 103 s
+close the bottom drawer of the cabinet 153 s
+put the wine bottle in the bottom drawer of the cabinet 203 s
+close the top drawer of the cabinet 250 s
+put the black bowl on top of the cabinet 300 s
+put the frying pan on the cabinet shelf 351 s
+put the white bowl on top of the cabinet 404 s
+pick up the alphabet soup and put it in the basket 455 s
+pick up the orange juice and put it in the basket 507 s
+pick up the alphabet soup and put it in the tray 558 s
+pick up the ketchup and put it in the tray 607 s
+flipud  36 frames | position corr 0.917 | mean abs error 0.118 (always zero: 0.311) | gripper agrees 35
+rot180  36 frames | position corr 0.777 | mean abs error 0.191 (always zero: 0.311) | gripper agrees 35
+raw     36 frames | position corr 0.446 | mean abs error 0.288 (always zero: 0.311) | gripper agrees 21
+layers 25 without image (1, 44, 896) with image (1, 556, 896) same last token changes by 25.013370513916016

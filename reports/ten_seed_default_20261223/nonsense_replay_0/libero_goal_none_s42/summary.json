@@ -1,0 +1,38 @@
+{
+ "policy": "D:\\ntu_related\\dissertation\\Zero_shot\\reports\\libero_four_conditions_smoke_20261112\\chunk_v2\\straight\\libero_goal_none_s42\\policy_final.pt",
+ "policy_sha256": "667224f28bc5795c340693f0ed7b70ca9a4ed18b9356886956e3f626348cb55c",
+ "run_info": {
+  "index": 36,
+  "suite": "libero_goal",
+  "condition": "none",
+  "seed": 42,
+  "name": "libero_goal_none_s42"
+ },
+ "update": 60,
+ "suite": "libero_goal",
+ "episode_rule": "do something and xxx on states 0-9; every episode runs all ticks; adapter outputs on states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 1,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "glfw",
+ "run": "libero_goal_none_s42",
+ "tasks_done": 1,
+ "complete": false,
+ "episodes": 1,
+ "first_completed_task": {
+  "do something": {
+   "0": 1
+  },
+  "xxx": {}
+ },
+ "first_moved": {
+  "do something": {
+   "wooden_cabinet_1:1": 1
+  },
+  "xxx": {}
+ },
+ "max_frame_diff": 0
+}

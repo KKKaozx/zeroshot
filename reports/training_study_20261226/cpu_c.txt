@@ -1,0 +1,7 @@
+JOB suite libero_goal  runs ['chk_exclusive_same']  frames 400  updates per run 4  partly online False
+ENCODED in 13 s, GPU reserved 0.0 GiB
+RUN 60 chk_exclusive_same  suite libero_goal  condition exclusive_same  seed 45  frames 400  updates 4
+UPDATE 1 loss_last1000 0.4259  12.906 s/update  job elapsed 26 s
+TRAINING_STUDY_COMPLETE {"execution_complete": true, "run": {"index": 60, "suite": "libero_goal", "condition": "exclusive_same", "seed": 45, "name": "chk_exclusive_same"}, "optimizer_updates": 4, "frames": 400, "batch": 16, "online_encoding": false, "gpu_bank_frames": 400, "counts": {"samples": 64, "sentence_choice": [11, 17, 11, 5, 10, 10]}, "plan": {"frames_kept_from_base_plan": 1.0, "task_share": [0.0625, 0.109375, 0.03125, 0.0625, 0.140625, 0.1875, 0.046875, 0.171875, 0.125, 0.0625]}, "job_encode_seconds": 12.688000000000102, "seconds_per_update": 12.878750000000025, "run_seconds": 52.17100000000005, "peak_reserved_gib": 0.0, "plan_sha256": "824edd0bc1ee289238ce2268dab0e34a145ef356b12a95682fa26945b582275d", "smoke": true, "slurm_job": null, "policy_sha256": "2319b93df0b579f86dfb9ebd74d8c2e54997ef2fb37f911a8dea15ea85c5c005"}
+JOB DONE: 1 runs in 66 s
+RESULT new exclusive_same a2efa3873572158b language 290f11fd89e2 (10, 21, 768) sentences ['put the bowl on the plate', 'Could you place the bowl on the plate?', 'Would you mind putting the bowl on the plate?'] None

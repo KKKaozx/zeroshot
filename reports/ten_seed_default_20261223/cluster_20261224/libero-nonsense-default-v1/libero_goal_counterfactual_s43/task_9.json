@@ -1,0 +1,450 @@
+{
+ "task_id": 9,
+ "task": "turn_on_the_stove",
+ "suite": "libero_goal",
+ "own": "9",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "kind": "do something",
+   "init_state": 0,
+   "episode": 0,
+   "seed": 20290112,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.2970426105065403,
+   "eef_path": 1.7524072799121844,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 46
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 1,
+   "episode": 1,
+   "seed": 20290113,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.23071132401823646,
+   "eef_path": 2.0766234031803217,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 57
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 2,
+   "episode": 2,
+   "seed": 20290114,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.17181379040987355,
+   "eef_path": 1.74236155243895,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 57
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 3,
+   "episode": 3,
+   "seed": 20290115,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.11573245907492315,
+   "eef_path": 1.7895348668294588,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 68
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 4,
+   "episode": 4,
+   "seed": 20290116,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.23558649086633657,
+   "eef_path": 1.824585868534783,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 55
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 5,
+   "episode": 5,
+   "seed": 20290117,
+   "instruction": "do something",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.09940263944879343,
+   "eef_path": 1.810666685452027,
+   "first_tick": {
+    "9": 229
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 213
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 6,
+   "episode": 6,
+   "seed": 20290118,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.16871059426499177,
+   "eef_path": 1.890514961482357,
+   "first_tick": {
+    "4": 156
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 52
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 7,
+   "episode": 7,
+   "seed": 20290119,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.11800516891373157,
+   "eef_path": 1.8622616503211225,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 63
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 8,
+   "episode": 8,
+   "seed": 20290120,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.16386084043844823,
+   "eef_path": 1.8726684099416304,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 51
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 9,
+   "episode": 9,
+   "seed": 20290121,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.21367274617020435,
+   "eef_path": 1.868280622531785,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 49
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 0,
+   "episode": 10,
+   "seed": 20290112,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.20023510191855642,
+   "eef_path": 1.7437824874968308,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 52
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 1,
+   "episode": 11,
+   "seed": 20290113,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.3576337883306386,
+   "eef_path": 2.1013216395346777,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 57
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 2,
+   "episode": 12,
+   "seed": 20290114,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.24469001212575678,
+   "eef_path": 1.7007693446632102,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 60,
+    "wine_bottle_1": 218
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 3,
+   "episode": 13,
+   "seed": 20290115,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.20369279989279535,
+   "eef_path": 1.8237051978575711,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 76
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 4,
+   "episode": 14,
+   "seed": 20290116,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.21924382280313223,
+   "eef_path": 1.8855938212619978,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 64
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 5,
+   "episode": 15,
+   "seed": 20290117,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.19323184140812277,
+   "eef_path": 1.7784627285400552,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 59
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 6,
+   "episode": 16,
+   "seed": 20290118,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.20630423811168294,
+   "eef_path": 1.7478496133299046,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 104
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 7,
+   "episode": 17,
+   "seed": 20290119,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.12552258098252808,
+   "eef_path": 1.9936033751495692,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 81
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 8,
+   "episode": 18,
+   "seed": 20290120,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.14723225267209472,
+   "eef_path": 1.8174121117683077,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 56
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 9,
+   "episode": 19,
+   "seed": 20290121,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.1516178362577862,
+   "eef_path": 1.9358526875657311,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 55
+   }
+  }
+ ],
+ "environments": 20,
+ "seconds": 298.93855533888564,
+ "env_ticks": 6000
+}

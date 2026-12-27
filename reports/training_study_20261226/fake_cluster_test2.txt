@@ -1,0 +1,30 @@
+Project folder uses about 3 GB of 200 GB
+Submitted group 0 as job 1900001
+Submitted group 1 as job 1900002
+Submitted group 2 as job 1900003
+Trainings finished: 0 of 30
+Jobs: 0 complete, 0 already queued or running, 3 submitted now, 5 waiting for a free slot (of 8)
+--- three of ours queued
+Project folder uses about 3 GB of 200 GB
+Submitted group 3 as job 1900004
+Trainings finished: 0 of 30
+Jobs: 0 complete, 3 already queued or running, 1 submitted now, 4 waiting for a free slot (of 8)
+--- all finished
+Project folder uses about 3 GB of 200 GB
+Trainings finished: 30 of 30
+Jobs: 8 complete, 0 already queued or running, 0 submitted now, 0 waiting for a free slot (of 8)
+ALL TRAININGS COMPLETE (stage1)
+--- stage 2 by hand
+Project folder uses about 3 GB of 200 GB
+Submitted group 13 as job 1900005
+Submitted group 14 as job 1900006
+Submitted group 15 as job 1900007
+Trainings finished: 0 of 10
+Jobs: 0 complete, 0 already queued or running, 3 submitted now, 0 waiting for a free slot (of 3)
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c0 --output=ROOT/logs/training-study-c0-%j.out job.sh 0
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c1 --output=ROOT/logs/training-study-c1-%j.out job.sh 1
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c2 --output=ROOT/logs/training-study-c2-%j.out job.sh 2
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c3 --output=ROOT/logs/training-study-c3-%j.out job.sh 3
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c13 --output=ROOT/logs/training-study-c13-%j.out job.sh 13
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c14 --output=ROOT/logs/training-study-c14-%j.out job.sh 14
+--parsable --exclude=gpu-a40-1 --job-name=ltrn-c15 --output=ROOT/logs/training-study-c15-%j.out job.sh 15

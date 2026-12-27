@@ -1,0 +1,18 @@
+共 2 个回合，还剩 2 个。随时可以按 Ctrl+C 停止，重新运行就接着跑。
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: D:\ntu_related\dissertation\Zero_shot\training_cache\vla_adapter_ckpt\LIBERO-Goal-Pro\config.json.back.20261225_175947
+Updated config.json at: D:\ntu_related\dissertation\Zero_shot\training_cache\vla_adapter_ckpt\LIBERO-Goal-Pro\config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+12-25 18:00  已完成 1/2  每回合 9.2 秒  预计还要 0.0 小时  (状态 5 任务 6)
+12-25 18:00  已完成 2/2  每回合 7.1 秒  预计还要 0.0 小时  (状态 5 任务 6)
+ALL_DONE
+本次跑了 2 个回合，0.3 分钟

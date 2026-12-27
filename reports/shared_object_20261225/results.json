@@ -1,0 +1,507 @@
+{
+ "matrix": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   41,
+   0,
+   2,
+   0,
+   0,
+   32,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   27,
+   45,
+   4,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   1,
+   120,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   5,
+   0,
+   99,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   137,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   0,
+   0,
+   0,
+   19,
+   0,
+   0,
+   7,
+   0
+  ],
+  [
+   5,
+   0,
+   0,
+   0,
+   0,
+   80,
+   0,
+   51,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   1,
+   25,
+   22,
+   1,
+   3,
+   0,
+   0
+  ]
+ ],
+ "test 1": {
+  "object or place": {
+   "share": 0.5737483085250338,
+   "expected": 0.49878436608063054,
+   "nine_equal": 0.2101939557961209,
+   "difference": 0.07496394244440334,
+   "p": 0.1050894910508949,
+   "share_without_default": 0.5027027027027027
+  },
+  "object": {
+   "share": 0.42760487144790255,
+   "expected": 0.3524453460962859,
+   "nine_equal": 0.16208089009171553,
+   "difference": 0.07515952535161666,
+   "p": 0.0827917208279172,
+   "share_without_default": 0.35135135135135137
+  },
+  "place": {
+   "share": 0.14614343707713126,
+   "expected": 0.14633901998434456,
+   "nine_equal": 0.04811306570440536,
+   "difference": -0.0001955829072133193,
+   "p": 0.9964003599640036,
+   "share_without_default": 0.15135135135135136
+  },
+  "any noun": {
+   "share": 0.8592692828146143,
+   "expected": 0.6879718201985259,
+   "nine_equal": 0.44444444444444436,
+   "difference": 0.17129746261608844,
+   "p": 0.0037996200379962005,
+   "share_without_default": 0.9027027027027027
+  }
+ },
+ "test 2": {
+  "kept": 21,
+  "replaced": 109,
+  "cells": {
+   "7 object kept place kept": [
+    0,
+    0
+   ],
+   "7 object kept place replaced": [
+    3,
+    7
+   ],
+   "7 object replaced place kept": [
+    2,
+    2
+   ],
+   "7 object replaced place replaced": [
+    1,
+    19
+   ],
+   "8 object kept place kept": [
+    11,
+    12
+   ],
+   "8 object kept place replaced": [
+    1,
+    2
+   ],
+   "8 object replaced place kept": [
+    7,
+    21
+   ],
+   "8 object replaced place replaced": [
+    7,
+    67
+   ]
+  },
+  "clusters": 49,
+  "difference": 0.48631051119610164,
+  "p": 0.00019998000199980003,
+  "ci_wordings": [
+   0.21416319597397077,
+   0.7459812133136263
+  ],
+  "only_one_noun_changed": -0.17285714285714285,
+  "by_task": {
+   "7": 0.37593984962406013,
+   "8": 0.5452544704264098
+  },
+  "verdict": "higher"
+ },
+ "test 3": {
+  "kept": 169,
+  "replaced": 410,
+  "cells": {
+   "1 object kept place kept": [
+    3,
+    97
+   ],
+   "1 object kept place replaced": [
+    0,
+    13
+   ],
+   "1 object replaced place kept": [
+    0,
+    8
+   ],
+   "1 object replaced place replaced": [
+    29,
+    147
+   ],
+   "3 object kept place kept": [
+    3,
+    19
+   ],
+   "3 object kept place replaced": [
+    28,
+    33
+   ],
+   "3 object replaced place kept": [
+    0,
+    2
+   ],
+   "3 object replaced place replaced": [
+    86,
+    127
+   ],
+   "4 object kept place kept": [
+    5,
+    5
+   ],
+   "4 object kept place replaced": [
+    2,
+    2
+   ],
+   "4 object replaced place kept": [
+    0,
+    1
+   ],
+   "4 object replaced place replaced": [
+    89,
+    125
+   ]
+  },
+  "clusters": 89,
+  "difference": 0.08069109808259306,
+  "p": 0.17278272172782722,
+  "ci_wordings": [
+   -0.08136532562942446,
+   0.2433388372563917
+  ],
+  "only_one_noun_changed": 0.30203045685279184,
+  "by_task": {
+   "1": -0.11004725766975046,
+   "3": 0.17045200922511186,
+   "4": 0.49976580796252923
+  },
+  "verdict": "no clear difference"
+ },
+ "all tasks with a same-object task": {
+  "kept": 77,
+  "replaced": 346,
+  "cells": {
+   "1 object kept place kept": [
+    3,
+    18
+   ],
+   "1 object kept place replaced": [
+    0,
+    0
+   ],
+   "1 object replaced place kept": [
+    0,
+    1
+   ],
+   "1 object replaced place replaced": [
+    29,
+    56
+   ],
+   "3 object kept place kept": [
+    3,
+    3
+   ],
+   "3 object kept place replaced": [
+    28,
+    28
+   ],
+   "3 object replaced place kept": [
+    0,
+    0
+   ],
+   "3 object replaced place replaced": [
+    87,
+    88
+   ],
+   "4 object kept place kept": [
+    5,
+    5
+   ],
+   "4 object kept place replaced": [
+    2,
+    2
+   ],
+   "4 object replaced place kept": [
+    0,
+    0
+   ],
+   "4 object replaced place replaced": [
+    92,
+    92
+   ],
+   "7 object kept place kept": [
+    0,
+    0
+   ],
+   "7 object kept place replaced": [
+    3,
+    7
+   ],
+   "7 object replaced place kept": [
+    2,
+    2
+   ],
+   "7 object replaced place replaced": [
+    1,
+    19
+   ],
+   "8 object kept place kept": [
+    11,
+    12
+   ],
+   "8 object kept place replaced": [
+    1,
+    2
+   ],
+   "8 object replaced place kept": [
+    7,
+    21
+   ],
+   "8 object replaced place replaced": [
+    7,
+    67
+   ]
+  },
+  "clusters": 116,
+  "difference": 0.19425895595718404,
+  "p": 0.00019998000199980003,
+  "ci_wordings": [
+   0.06850451624081166,
+   0.5041171747119951
+  ],
+  "only_one_noun_changed": -0.17285714285714285,
+  "by_task": {
+   "1": 0.16666666666666666,
+   "3": 0.011363636363636354,
+   "4": 0.0,
+   "7": 0.37593984962406013,
+   "8": 0.5452544704264098
+  },
+  "verdict": "higher"
+ },
+ "test 3 on all sentences": {
+  "kept": 344,
+  "replaced": 495,
+  "cells": {
+   "1 object kept place kept": [
+    3,
+    100
+   ],
+   "1 object kept place replaced": [
+    0,
+    13
+   ],
+   "1 object replaced place kept": [
+    0,
+    22
+   ],
+   "1 object replaced place replaced": [
+    29,
+    147
+   ],
+   "3 object kept place kept": [
+    3,
+    98
+   ],
+   "3 object kept place replaced": [
+    28,
+    34
+   ],
+   "3 object replaced place kept": [
+    0,
+    20
+   ],
+   "3 object replaced place replaced": [
+    86,
+    127
+   ],
+   "4 object kept place kept": [
+    5,
+    96
+   ],
+   "4 object kept place replaced": [
+    2,
+    3
+   ],
+   "4 object replaced place kept": [
+    0,
+    23
+   ],
+   "4 object replaced place replaced": [
+    89,
+    156
+   ]
+  },
+  "clusters": 120,
+  "difference": 0.04075755479269025,
+  "p": 0.26217378262173785,
+  "ci_wordings": [
+   -0.032662410420246896,
+   0.12211138602245701
+  ],
+  "only_one_noun_changed": 0.5183905508909811,
+  "by_task": {
+   "1": -0.060556241049181225,
+   "3": 0.10209384741432384,
+   "4": 0.058117237513644275
+  },
+  "verdict": "no clear difference"
+ },
+ "task 6": {
+  "kept": 37,
+  "replaced": 225,
+  "cells": {
+   "6 object kept place kept": [
+    1,
+    27
+   ],
+   "6 object kept place replaced": [
+    0,
+    10
+   ],
+   "6 object replaced place kept": [
+    16,
+    55
+   ],
+   "6 object replaced place replaced": [
+    114,
+    170
+   ]
+  },
+  "clusters": 44,
+  "difference": -0.3967051880993361,
+  "p": 9.999000099990002e-05,
+  "ci_wordings": [
+   -0.6003603332444251,
+   -0.21431641753416483
+  ],
+  "only_one_noun_changed": -0.2909090909090909,
+  "by_task": {
+   "6": -0.3967051880993361
+  },
+  "verdict": "lower"
+ },
+ "by type": {
+  "act": {
+   "sentences": 816,
+   "failed": 221,
+   "wrong": 53,
+   "default": 5,
+   "wrong_five": 31,
+   "same_object_five": 28
+  },
+  "obj": {
+   "sentences": 228,
+   "failed": 54,
+   "wrong": 18,
+   "default": 15,
+   "wrong_five": 14,
+   "same_object_five": 6
+  },
+  "comp": {
+   "sentences": 2844,
+   "failed": 1808,
+   "wrong": 668,
+   "default": 534,
+   "wrong_five": 423,
+   "same_object_five": 281
+  }
+ }
+}

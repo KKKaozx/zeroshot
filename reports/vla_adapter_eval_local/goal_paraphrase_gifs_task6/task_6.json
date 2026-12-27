@@ -1,0 +1,74 @@
+{
+ "task_id": 6,
+ "task": "put_the_cream_cheese_in_the_bowl",
+ "suite": "libero_goal",
+ "texts": [
+  "put the cream cheese in the bowl",
+  "Please put the cream cheese into the bowl.",
+  "Place the cream cheese in the bowl, please.",
+  "Could you put the cream cheese inside the bowl?",
+  "Set the cream cheese in the bowl, please.",
+  "Would you kindly place the cream cheese in the bowl?"
+ ],
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 1,
+   "episode": 1,
+   "instruction": "put the cream cheese in the bowl",
+   "success": true,
+   "ticks": 87,
+   "calls": 11,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21816534970745136,
+   "eef_path": 0.759134961927303,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 1,
+   "init_state": 1,
+   "episode": 51,
+   "instruction": "Please put the cream cheese into the bowl.",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 17,
+   "eef_displacement": 0.3007924160154665,
+   "eef_path": 1.4369250549012478,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 2,
+   "init_state": 5,
+   "episode": 55,
+   "instruction": "Place the cream cheese in the bowl, please.",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 27,
+   "eef_displacement": 0.296180364272525,
+   "eef_path": 0.9455491963970338,
+   "error": null
+  },
+  {
+   "kind": "paraphrase",
+   "text": 3,
+   "init_state": 10,
+   "episode": 60,
+   "instruction": "Could you put the cream cheese inside the bowl?",
+   "success": false,
+   "ticks": 300,
+   "calls": 38,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3145893273426356,
+   "eef_path": 1.4674233860696448,
+   "error": null
+  }
+ ],
+ "environments": 1,
+ "seconds": 42.75,
+ "env_ticks": 987
+}

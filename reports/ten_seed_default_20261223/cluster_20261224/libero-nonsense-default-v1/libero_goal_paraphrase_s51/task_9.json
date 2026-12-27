@@ -1,0 +1,425 @@
+{
+ "task_id": 9,
+ "task": "turn_on_the_stove",
+ "suite": "libero_goal",
+ "own": "9",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "kind": "do something",
+   "init_state": 0,
+   "episode": 0,
+   "seed": 20290112,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.10302793872866339,
+   "eef_path": 1.5932443795680784,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "do something",
+   "init_state": 1,
+   "episode": 1,
+   "seed": 20290113,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.2726739459278839,
+   "eef_path": 1.1040352746311717,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 161
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 2,
+   "episode": 2,
+   "seed": 20290114,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.15855344145025202,
+   "eef_path": 2.0329441760418065,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 239
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 3,
+   "episode": 3,
+   "seed": 20290115,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.26103707622008937,
+   "eef_path": 1.038863549091995,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "do something",
+   "init_state": 4,
+   "episode": 4,
+   "seed": 20290116,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.21989827977428575,
+   "eef_path": 0.970461438729776,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "do something",
+   "init_state": 5,
+   "episode": 5,
+   "seed": 20290117,
+   "instruction": "do something",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.25130829820644945,
+   "eef_path": 1.4271901642079212,
+   "first_tick": {
+    "9": 152
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 89
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 6,
+   "episode": 6,
+   "seed": 20290118,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.1583353534811068,
+   "eef_path": 1.0337113204068673,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "do something",
+   "init_state": 7,
+   "episode": 7,
+   "seed": 20290119,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.3533610728353644,
+   "eef_path": 1.0531200488726777,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "do something",
+   "init_state": 8,
+   "episode": 8,
+   "seed": 20290120,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.3148589349719459,
+   "eef_path": 1.0849666171849957,
+   "first_tick": {
+    "7": 265
+   },
+   "true_at_end": [
+    "7"
+   ],
+   "first_moved_tick": {
+    "wine_bottle_1": 172
+   }
+  },
+  {
+   "kind": "do something",
+   "init_state": 9,
+   "episode": 9,
+   "seed": 20290121,
+   "instruction": "do something",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.23054725599072085,
+   "eef_path": 1.0120992427466475,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 144
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 0,
+   "episode": 10,
+   "seed": 20290112,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.17257353406386797,
+   "eef_path": 1.2236598209658887,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 1,
+   "episode": 11,
+   "seed": 20290113,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.24971502413268867,
+   "eef_path": 0.9674254960134614,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 2,
+   "episode": 12,
+   "seed": 20290114,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.21456769795958922,
+   "eef_path": 1.1310195911711656,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 3,
+   "episode": 13,
+   "seed": 20290115,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.23570321295243044,
+   "eef_path": 1.0376976990069269,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 4,
+   "episode": 14,
+   "seed": 20290116,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.3002200590345547,
+   "eef_path": 0.9129628662849213,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 5,
+   "episode": 15,
+   "seed": 20290117,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 1,
+   "eef_displacement": 0.29423165303145615,
+   "eef_path": 1.17218887982487,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 166
+   }
+  },
+  {
+   "kind": "xxx",
+   "init_state": 6,
+   "episode": 16,
+   "seed": 20290118,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.3932752797671192,
+   "eef_path": 1.155525666309772,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 7,
+   "episode": 17,
+   "seed": 20290119,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.2795606002175343,
+   "eef_path": 1.2282458943579069,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 8,
+   "episode": 18,
+   "seed": 20290120,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.2913448094825998,
+   "eef_path": 1.1022467036013792,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "xxx",
+   "init_state": 9,
+   "episode": 19,
+   "seed": 20290121,
+   "instruction": "xxx",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 1,
+   "eef_displacement": 0.2606174552107334,
+   "eef_path": 1.060125803261574,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 138
+   }
+  }
+ ],
+ "environments": 20,
+ "seconds": 299.96501484210603,
+ "env_ticks": 6000
+}

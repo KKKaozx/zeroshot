@@ -1,0 +1,30 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_object_paraphrase_s44/policy_final.pt",
+ "policy_sha256": "d61bc24c76ff30d6c997a9f8f9f135f24f4b5f8d9779b2a09a3f9ec05dc6066c",
+ "run_info": {
+  "index": 29,
+  "suite": "libero_object",
+  "condition": "paraphrase",
+  "seed": 44,
+  "name": "libero_object_paraphrase_s44"
+ },
+ "update": 60000,
+ "suite": "libero_object",
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "empty_input_ids": [
+  49406,
+  49407
+ ],
+ "max_ticks": 280,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "seed_rule": "same as evaluate_four_conditions original episodes",
+ "mujoco_gl": "egl"
+}

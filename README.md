@@ -1,7 +1,7 @@
 # Zero-shot robotic manipulation with vision-language models
 
 Dissertation implementation using a frozen CLIP backbone, cross-attention adapter,
-and conditional diffusion action decoder. Last progress update: **2026-10-17**.
+and conditional diffusion action decoder. Last progress update: **2026-12-27**.
 
 Read the [verified status as of 15 October](docs/STATUS_20261015.md) first.
 It distinguishes completed results from the limits of the end-to-end Bridge logic audit.
@@ -15,6 +15,18 @@ Latest status (14 November 2026, within-LIBERO four language-augmentation condit
 [plan and decisions](docs/LIBERO_FOUR_CONDITIONS_PLAN_20261108.md),
 [seed-42 results check](docs/LIBERO_FOUR_CONDITIONS_L10_CHECK_20261113.md),
 [published RT-1/CLIPort numbers](docs/PUBLISHED_RT1_CLIPORT_LIBERO_20261113.md).
+
+Latest status (27 December 2026, what language-conditioned policies do when a paraphrase fails, LIBERO):
+
+- LIBERO-Para with the released VLA-Adapter: when a paraphrase makes the policy perform another task, 75% of the paraphrases
+  end in one default task (bowl on the cabinet), mostly not the most similar one
+  ([results](docs/COMPETING_TASK_RESULTS_20261222_en.md), [noun test](docs/NOUN_TEST_RESULTS_20261227_en.md)).
+- Phrase test on 20 own models: "on top of" sends the robot to the cabinet task in 36.2% of the episodes, against 1.0% with "onto";
+  three other phrases show no effect ([results](docs/PHRASE_TEST_RESULTS_OWN_20261227_en.md), [protocol](docs/PHRASE_TEST_PROTOCOL_20261225_en.md)).
+- Protocols fixed before their results: [training study](docs/TRAINING_STUDY_PROTOCOL_20261225_en.md) and its [revision](docs/TRAINING_STUDY_REVISION_20261227_en.md),
+  [clause test](docs/CLAUSE_TEST_PROTOCOL_20261227_en.md), [second setting with MiniVLA](docs/SECOND_SETTING_PROTOCOL_V3_20261227_en.md).
+- Cluster packages are in `deployment/`, analysis programs in `tools/`, per-episode results in `reports/`.
+  Weights, datasets, films and files over 1 MB are kept locally.
 
 **Active reference: Bridge405-demo model207558.** At the user's request, later
 improvement branches are parked. Reuse the existing checkpoint and pinned recipe;

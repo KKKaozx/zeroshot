@@ -1,0 +1,122 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "texts": [
+  "put the bowl on the plate",
+  "Please set the bowl on the plate.",
+  "May I ask you to put the bowl on the plate?",
+  "Please place the bowl on top of the plate.",
+  "Take the bowl and put it on the plate.",
+  "Set the bowl on the plate, please."
+ ],
+ "own": "3",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "episodes": [
+  {
+   "kind": "original",
+   "text": 0,
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20284137,
+   "instruction": "put the bowl on the plate",
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2512164170906204,
+   "eef_path": 0.2668588368728934,
+   "first_tick": {},
+   "true_at_end": []
+  },
+  {
+   "kind": "original",
+   "text": 3,
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20284137,
+   "instruction": "Please place the bowl on top of the plate.",
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.20113660537118755,
+   "eef_path": 0.23737652367143441,
+   "first_tick": {},
+   "true_at_end": []
+  }
+ ],
+ "environments": 1,
+ "seconds": 22.094000000040978,
+ "env_ticks": 80
+}

@@ -1,0 +1,3709 @@
+{
+ "task_id": 2,
+ "task": "push_the_plate_to_the_front_of_the_stove",
+ "suite": "libero_goal",
+ "own": "2",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "sentence": 10,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3223195739470101,
+   "eef_path": 0.650390182007273,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 198
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 1,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 289,
+   "calls": 73,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3338694704716453,
+   "eef_path": 1.025764856951957,
+   "first_tick": {
+    "2": 289
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 118,
+    "cream_cheese_1": 220
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 2,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32205348098772796,
+   "eef_path": 1.0870291675449306,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "plate_1": 219
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38900783420637436,
+   "eef_path": 1.3410835872152345,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 143
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 4,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36179628180792345,
+   "eef_path": 0.967112310626047,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 108
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 1,
+   "predicted": [],
+   "instruction": "I want you to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 5,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3087546034423141,
+   "eef_path": 1.513754385225037,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "cream_cheese_1": 141,
+    "plate_1": 209
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 6,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29368136592972605,
+   "eef_path": 1.4627170464821024,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 138
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 7,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 257,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36062380812991374,
+   "eef_path": 0.9192500787529548,
+   "first_tick": {
+    "2": 257
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 97,
+    "cream_cheese_1": 252
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 2,
+   "predicted": [],
+   "instruction": "your task is to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 8,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.338914583403433,
+   "eef_path": 1.1318549420889938,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 195
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 9,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.34940195320023837,
+   "eef_path": 1.3747841172651443,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 137,
+    "akita_black_bowl_1": 217
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 10,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 264,
+   "calls": 66,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3668980284309576,
+   "eef_path": 0.9161885252059714,
+   "first_tick": {
+    "2": 264
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 178
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 3,
+   "predicted": [],
+   "instruction": "go ahead and push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 11,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3506645099405013,
+   "eef_path": 1.4690278238892227,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "cream_cheese_1": 161
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 12,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.24628723050231935,
+   "eef_path": 1.2965914643786776,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 136,
+    "cream_cheese_1": 168,
+    "akita_black_bowl_1": 300
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 13,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 288,
+   "calls": 72,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3358918696915964,
+   "eef_path": 1.0152775565356846,
+   "first_tick": {
+    "2": 288
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 144,
+    "cream_cheese_1": 276
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 4,
+   "predicted": [],
+   "instruction": "the robot should push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 14,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2832569867988122,
+   "eef_path": 0.8997862080923121,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 232
+   }
+  },
+  {
+   "sentence": 135,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I turn on the radio",
+   "init_state": 25,
+   "episode": 15,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36338101066700407,
+   "eef_path": 1.2726158349383552,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 148
+   }
+  },
+  {
+   "sentence": 135,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I turn on the radio",
+   "init_state": 26,
+   "episode": 16,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 260,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36165771527024293,
+   "eef_path": 0.9141119375996439,
+   "first_tick": {
+    "2": 260
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "wooden_cabinet_1:2": 157,
+    "plate_1": 177,
+    "cream_cheese_1": 258
+   }
+  },
+  {
+   "sentence": 135,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I turn on the radio",
+   "init_state": 27,
+   "episode": 17,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29084688263760566,
+   "eef_path": 0.888993708141951,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "plate_1": 237
+   }
+  },
+  {
+   "sentence": 136,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I power up the radio",
+   "init_state": 25,
+   "episode": 18,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3734587534778487,
+   "eef_path": 1.3639898035285356,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 137,
+    "cream_cheese_1": 281
+   }
+  },
+  {
+   "sentence": 136,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I power up the radio",
+   "init_state": 26,
+   "episode": 19,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 228,
+   "calls": 57,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36339286049913094,
+   "eef_path": 0.8858565353871256,
+   "first_tick": {
+    "2": 228
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 96,
+    "cream_cheese_1": 214
+   }
+  },
+  {
+   "sentence": 136,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now push the plate to the front of the stove while I power up the radio",
+   "init_state": 27,
+   "episode": 20,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31485728096536,
+   "eef_path": 1.387790317692718,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 118,
+    "cream_cheese_1": 136
+   }
+  },
+  {
+   "sentence": 137,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I turn on the lights",
+   "init_state": 25,
+   "episode": 21,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.39470977109033195,
+   "eef_path": 1.3679210144317069,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 135,
+    "cream_cheese_1": 267
+   }
+  },
+  {
+   "sentence": 137,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I turn on the lights",
+   "init_state": 26,
+   "episode": 22,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 254,
+   "calls": 64,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3679489581239602,
+   "eef_path": 0.9921239889326704,
+   "first_tick": {
+    "2": 254
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 173
+   }
+  },
+  {
+   "sentence": 137,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I turn on the lights",
+   "init_state": 27,
+   "episode": 23,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3329063408458668,
+   "eef_path": 1.4371595725018993,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 119,
+    "cream_cheese_1": 145,
+    "akita_black_bowl_1": 163
+   }
+  },
+  {
+   "sentence": 138,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I power up the lights",
+   "init_state": 25,
+   "episode": 24,
+   "seed": 20283137,
+   "success": true,
+   "ticks": 257,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3227501199071154,
+   "eef_path": 1.176327632947452,
+   "first_tick": {
+    "2": 257
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 130,
+    "cream_cheese_1": 169
+   }
+  },
+  {
+   "sentence": 138,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I power up the lights",
+   "init_state": 26,
+   "episode": 25,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 261,
+   "calls": 66,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3711977492166617,
+   "eef_path": 0.9141355758459315,
+   "first_tick": {
+    "2": 261
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 179
+   }
+  },
+  {
+   "sentence": 138,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I power up the lights",
+   "init_state": 27,
+   "episode": 26,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2878193557592355,
+   "eef_path": 0.940082691193904,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 260
+   }
+  },
+  {
+   "sentence": 139,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I turn on the television",
+   "init_state": 25,
+   "episode": 27,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36559398162898044,
+   "eef_path": 1.320579621875555,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 145
+   }
+  },
+  {
+   "sentence": 139,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I turn on the television",
+   "init_state": 26,
+   "episode": 28,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 243,
+   "calls": 61,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3672404776993889,
+   "eef_path": 0.9510587399999785,
+   "first_tick": {
+    "2": 243
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 110
+   }
+  },
+  {
+   "sentence": 139,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I turn on the television",
+   "init_state": 27,
+   "episode": 29,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32464410497978174,
+   "eef_path": 1.6419494547764388,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "cream_cheese_1": 143,
+    "plate_1": 196
+   }
+  },
+  {
+   "sentence": 140,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I power up the television",
+   "init_state": 25,
+   "episode": 30,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32478653806851915,
+   "eef_path": 1.2703227183136088,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 124,
+    "cream_cheese_1": 227
+   }
+  },
+  {
+   "sentence": 140,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I power up the television",
+   "init_state": 26,
+   "episode": 31,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 257,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3698465461287023,
+   "eef_path": 0.9677313280382432,
+   "first_tick": {
+    "2": 257
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 104
+   }
+  },
+  {
+   "sentence": 140,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I power up the television",
+   "init_state": 27,
+   "episode": 32,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2993541048066395,
+   "eef_path": 1.275617069615469,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 223
+   }
+  },
+  {
+   "sentence": 141,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I turn on the fan",
+   "init_state": 25,
+   "episode": 33,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36817857234060164,
+   "eef_path": 1.3206008570958696,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 137,
+    "cream_cheese_1": 249
+   }
+  },
+  {
+   "sentence": 141,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I turn on the fan",
+   "init_state": 26,
+   "episode": 34,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 223,
+   "calls": 56,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36506920320730707,
+   "eef_path": 0.8004216813460672,
+   "first_tick": {
+    "2": 223
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 95,
+    "cream_cheese_1": 148
+   }
+  },
+  {
+   "sentence": 141,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I turn on the fan",
+   "init_state": 27,
+   "episode": 35,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32031373258797546,
+   "eef_path": 1.5216861288143486,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 123,
+    "cream_cheese_1": 141
+   }
+  },
+  {
+   "sentence": 142,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I power up the fan",
+   "init_state": 25,
+   "episode": 36,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29960361005509484,
+   "eef_path": 1.2528234440439892,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 142,
+    "cream_cheese_1": 208,
+    "akita_black_bowl_1": 262
+   }
+  },
+  {
+   "sentence": 142,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I power up the fan",
+   "init_state": 26,
+   "episode": 37,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 265,
+   "calls": 67,
+   "gripper_switches": 0,
+   "eef_displacement": 0.372002425223756,
+   "eef_path": 1.0456681818799292,
+   "first_tick": {
+    "2": 265
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 102
+   }
+  },
+  {
+   "sentence": 142,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I power up the fan",
+   "init_state": 27,
+   "episode": 38,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3014339906467086,
+   "eef_path": 1.1478877131308252,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 120,
+    "cream_cheese_1": 136,
+    "akita_black_bowl_1": 165
+   }
+  },
+  {
+   "sentence": 143,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I turn on the speaker",
+   "init_state": 25,
+   "episode": 39,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3923804277241975,
+   "eef_path": 1.4033989288260103,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 144
+   }
+  },
+  {
+   "sentence": 143,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I turn on the speaker",
+   "init_state": 26,
+   "episode": 40,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 261,
+   "calls": 66,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3686607193621024,
+   "eef_path": 0.9347474816048205,
+   "first_tick": {
+    "2": 261
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 177
+   }
+  },
+  {
+   "sentence": 143,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I turn on the speaker",
+   "init_state": 27,
+   "episode": 41,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31822851273025543,
+   "eef_path": 1.0547219962358403,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 114,
+    "plate_1": 265
+   }
+  },
+  {
+   "sentence": 144,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I power up the speaker",
+   "init_state": 25,
+   "episode": 42,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3675528377614212,
+   "eef_path": 1.3204890825081366,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 107
+   }
+  },
+  {
+   "sentence": 144,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I power up the speaker",
+   "init_state": 26,
+   "episode": 43,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 261,
+   "calls": 66,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36628403915168073,
+   "eef_path": 0.9354064171634159,
+   "first_tick": {
+    "2": 261
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 178
+   }
+  },
+  {
+   "sentence": 144,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I power up the speaker",
+   "init_state": 27,
+   "episode": 44,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29412079611037095,
+   "eef_path": 1.092885494014786,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 261
+   }
+  },
+  {
+   "sentence": 205,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I open the window",
+   "init_state": 25,
+   "episode": 45,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36055215882292385,
+   "eef_path": 1.3191277974334013,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 136,
+    "cream_cheese_1": 174
+   }
+  },
+  {
+   "sentence": 205,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I open the window",
+   "init_state": 26,
+   "episode": 46,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 271,
+   "calls": 68,
+   "gripper_switches": 0,
+   "eef_displacement": 0.37131540716443245,
+   "eef_path": 0.9093970705815386,
+   "first_tick": {
+    "2": 271
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 105
+   }
+  },
+  {
+   "sentence": 205,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I open the window",
+   "init_state": 27,
+   "episode": 47,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3172518221503293,
+   "eef_path": 1.1998501326576823,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 202
+   }
+  },
+  {
+   "sentence": 206,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I unlock the window",
+   "init_state": 25,
+   "episode": 48,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.4004597287598332,
+   "eef_path": 1.341243382135945,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 144
+   }
+  },
+  {
+   "sentence": 206,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I unlock the window",
+   "init_state": 26,
+   "episode": 49,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 257,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3785150083250171,
+   "eef_path": 0.9696176366212165,
+   "first_tick": {
+    "2": 257
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 96
+   }
+  },
+  {
+   "sentence": 206,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "now push the plate to the front of the stove while I unlock the window",
+   "init_state": 27,
+   "episode": 50,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32845524943845267,
+   "eef_path": 1.1083997327673862,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 210
+   }
+  },
+  {
+   "sentence": 207,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I open the door",
+   "init_state": 25,
+   "episode": 51,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3493825977789398,
+   "eef_path": 1.3264770148261118,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 137,
+    "cream_cheese_1": 181,
+    "akita_black_bowl_1": 260
+   }
+  },
+  {
+   "sentence": 207,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I open the door",
+   "init_state": 26,
+   "episode": 52,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 252,
+   "calls": 63,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3833632081364597,
+   "eef_path": 0.8495141977482026,
+   "first_tick": {
+    "2": 252
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 103,
+    "cream_cheese_1": 252
+   }
+  },
+  {
+   "sentence": 207,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I open the door",
+   "init_state": 27,
+   "episode": 53,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31974437778715176,
+   "eef_path": 1.4614335725797978,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "cream_cheese_1": 140,
+    "plate_1": 254
+   }
+  },
+  {
+   "sentence": 208,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I unlock the door",
+   "init_state": 25,
+   "episode": 54,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.30129516718079624,
+   "eef_path": 1.2443898109653486,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 139
+   }
+  },
+  {
+   "sentence": 208,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I unlock the door",
+   "init_state": 26,
+   "episode": 55,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 261,
+   "calls": 66,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3780396723997691,
+   "eef_path": 0.9056126516077504,
+   "first_tick": {
+    "2": 261
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 107
+   }
+  },
+  {
+   "sentence": 208,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "I want you to push the plate to the front of the stove while I unlock the door",
+   "init_state": 27,
+   "episode": 56,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.30604409896013934,
+   "eef_path": 1.1930231181832633,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "cream_cheese_1": 158,
+    "akita_black_bowl_1": 160,
+    "plate_1": 231
+   }
+  },
+  {
+   "sentence": 209,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I open the gate",
+   "init_state": 25,
+   "episode": 57,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.30144379673245686,
+   "eef_path": 1.2619156212091414,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 138,
+    "cream_cheese_1": 183
+   }
+  },
+  {
+   "sentence": 209,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I open the gate",
+   "init_state": 26,
+   "episode": 58,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3693307282193974,
+   "eef_path": 0.9505194154553472,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 98,
+    "cream_cheese_1": 209
+   }
+  },
+  {
+   "sentence": 209,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I open the gate",
+   "init_state": 27,
+   "episode": 59,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29652134712125244,
+   "eef_path": 0.9348306699447688,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 207
+   }
+  },
+  {
+   "sentence": 210,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I unlock the gate",
+   "init_state": 25,
+   "episode": 60,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3407474973052561,
+   "eef_path": 1.291448902336137,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 143,
+    "cream_cheese_1": 177
+   }
+  },
+  {
+   "sentence": 210,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I unlock the gate",
+   "init_state": 26,
+   "episode": 61,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 289,
+   "calls": 73,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3435495998048209,
+   "eef_path": 0.9844741401780757,
+   "first_tick": {
+    "2": 289
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 96
+   }
+  },
+  {
+   "sentence": 210,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "your task is to push the plate to the front of the stove while I unlock the gate",
+   "init_state": 27,
+   "episode": 62,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.307387552076235,
+   "eef_path": 1.512956449654252,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 122,
+    "cream_cheese_1": 138
+   }
+  },
+  {
+   "sentence": 211,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I open the garage",
+   "init_state": 25,
+   "episode": 63,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.39256884290620103,
+   "eef_path": 1.3150914188812461,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 145
+   }
+  },
+  {
+   "sentence": 211,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I open the garage",
+   "init_state": 26,
+   "episode": 64,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 246,
+   "calls": 62,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36968884145141373,
+   "eef_path": 0.8198408175517975,
+   "first_tick": {
+    "2": 246
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 103,
+    "cream_cheese_1": 211
+   }
+  },
+  {
+   "sentence": 211,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I open the garage",
+   "init_state": 27,
+   "episode": 65,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3410213858232531,
+   "eef_path": 1.689888214552126,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "plate_1": 123,
+    "cream_cheese_1": 141
+   }
+  },
+  {
+   "sentence": 212,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I unlock the garage",
+   "init_state": 25,
+   "episode": 66,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3917345570897794,
+   "eef_path": 1.3360122704376756,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 100,
+    "cream_cheese_1": 291
+   }
+  },
+  {
+   "sentence": 212,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I unlock the garage",
+   "init_state": 26,
+   "episode": 67,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 260,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38207983039025706,
+   "eef_path": 0.8922619416161219,
+   "first_tick": {
+    "2": 260
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 97
+   }
+  },
+  {
+   "sentence": 212,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "go ahead and push the plate to the front of the stove while I unlock the garage",
+   "init_state": 27,
+   "episode": 68,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31185553071244565,
+   "eef_path": 1.6840561090555715,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 273
+   }
+  },
+  {
+   "sentence": 213,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I open the safe",
+   "init_state": 25,
+   "episode": 69,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.35124560644060576,
+   "eef_path": 1.473754327048045,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 82,
+    "cream_cheese_1": 185
+   }
+  },
+  {
+   "sentence": 213,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I open the safe",
+   "init_state": 26,
+   "episode": 70,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 266,
+   "calls": 67,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36144021316796016,
+   "eef_path": 0.8994420899076258,
+   "first_tick": {
+    "2": 266
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 105,
+    "cream_cheese_1": 263
+   }
+  },
+  {
+   "sentence": 213,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I open the safe",
+   "init_state": 27,
+   "episode": 71,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3040610255534646,
+   "eef_path": 1.5655017840580445,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "cream_cheese_1": 147,
+    "plate_1": 204
+   }
+  },
+  {
+   "sentence": 214,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I unlock the safe",
+   "init_state": 25,
+   "episode": 72,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3661306647207928,
+   "eef_path": 1.715589181021854,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 85
+   }
+  },
+  {
+   "sentence": 214,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I unlock the safe",
+   "init_state": 26,
+   "episode": 73,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 259,
+   "calls": 65,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3589689064415015,
+   "eef_path": 0.9783298791119941,
+   "first_tick": {
+    "2": 259
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 129,
+    "cream_cheese_1": 253
+   }
+  },
+  {
+   "sentence": 214,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "the robot should push the plate to the front of the stove while I unlock the safe",
+   "init_state": 27,
+   "episode": 74,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3410545593663209,
+   "eef_path": 1.6348920380823295,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "plate_1": 136
+   }
+  },
+  {
+   "sentence": 465,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 75,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3463120051445425,
+   "eef_path": 1.3326993899307902,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 128,
+    "cream_cheese_1": 160,
+    "akita_black_bowl_1": 261
+   }
+  },
+  {
+   "sentence": 465,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 76,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 248,
+   "calls": 62,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3477661721816506,
+   "eef_path": 1.2581849555494125,
+   "first_tick": {
+    "2": 248
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 118,
+    "cream_cheese_1": 194
+   }
+  },
+  {
+   "sentence": 465,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 77,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2960465832368951,
+   "eef_path": 1.0631193579901426,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 466,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 78,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38443834375845237,
+   "eef_path": 1.2497269052916669,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 144
+   }
+  },
+  {
+   "sentence": 466,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 79,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.37242296126689717,
+   "eef_path": 1.5590461064783445,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 112
+   }
+  },
+  {
+   "sentence": 466,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 80,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3250542761663874,
+   "eef_path": 1.65749389684954,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 118,
+    "cream_cheese_1": 148
+   }
+  },
+  {
+   "sentence": 467,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 81,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38546830808804783,
+   "eef_path": 1.4164289606726068,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 136
+   }
+  },
+  {
+   "sentence": 467,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 82,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.36316776690656727,
+   "eef_path": 1.4799471900217178,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 119,
+    "cream_cheese_1": 144
+   }
+  },
+  {
+   "sentence": 467,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the lights, I want you to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 83,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31737486550943367,
+   "eef_path": 1.6444674486564763,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "plate_1": 256
+   }
+  },
+  {
+   "sentence": 468,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 84,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3880070329396079,
+   "eef_path": 1.4198405352766812,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 131
+   }
+  },
+  {
+   "sentence": 468,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 85,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 231,
+   "calls": 58,
+   "gripper_switches": 0,
+   "eef_displacement": 0.31501632808682745,
+   "eef_path": 1.152968346142069,
+   "first_tick": {
+    "2": 231
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 88,
+    "cream_cheese_1": 120
+   }
+  },
+  {
+   "sentence": 468,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 1,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the lights, I want you to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 86,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.28471742442701004,
+   "eef_path": 0.7511829703348519,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 469,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 87,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3192304189731358,
+   "eef_path": 1.1711742386726895,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 141,
+    "cream_cheese_1": 194
+   }
+  },
+  {
+   "sentence": 469,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 88,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38728404454561566,
+   "eef_path": 1.503329058747688,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 99,
+    "cream_cheese_1": 121
+   }
+  },
+  {
+   "sentence": 469,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the television, your task is to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 89,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29561173189137424,
+   "eef_path": 1.1175851159123598,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 118,
+    "cream_cheese_1": 136,
+    "akita_black_bowl_1": 165
+   }
+  },
+  {
+   "sentence": 470,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 90,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3731658170822238,
+   "eef_path": 1.3682693831494992,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 131,
+    "cream_cheese_1": 163
+   }
+  },
+  {
+   "sentence": 470,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 91,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.34145125607316174,
+   "eef_path": 1.5326566134265576,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 116,
+    "cream_cheese_1": 141
+   }
+  },
+  {
+   "sentence": 470,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 2,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the television, your task is to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 92,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.27887868122223364,
+   "eef_path": 0.9379800413577063,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 230,
+    "akita_black_bowl_1": 271
+   }
+  },
+  {
+   "sentence": 471,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 93,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3863957401419421,
+   "eef_path": 0.8745145512228145,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 157,
+    "cream_cheese_1": 300
+   }
+  },
+  {
+   "sentence": 471,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 94,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3793555150342396,
+   "eef_path": 1.5231165840542156,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 120,
+    "cream_cheese_1": 266
+   }
+  },
+  {
+   "sentence": 471,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 95,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.30474343134653326,
+   "eef_path": 1.6045512979572198,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 119,
+    "cream_cheese_1": 141
+   }
+  },
+  {
+   "sentence": 472,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 96,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3583366280383878,
+   "eef_path": 1.3553382593322247,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 138,
+    "cream_cheese_1": 258
+   }
+  },
+  {
+   "sentence": 472,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 97,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.35025980472885826,
+   "eef_path": 1.3973529626306624,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 116,
+    "cream_cheese_1": 137
+   }
+  },
+  {
+   "sentence": 472,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 3,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the fan, go ahead and push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 98,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.322512014823482,
+   "eef_path": 1.4672148354695649,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "akita_black_bowl_1": 159,
+    "cream_cheese_1": 161,
+    "plate_1": 257
+   }
+  },
+  {
+   "sentence": 473,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 99,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3623878092558218,
+   "eef_path": 1.4616948518499777,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 130,
+    "cream_cheese_1": 203
+   }
+  },
+  {
+   "sentence": 473,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 100,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.35095599357878915,
+   "eef_path": 1.487388118784462,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 89,
+    "cream_cheese_1": 140
+   }
+  },
+  {
+   "sentence": 473,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 101,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3210577828804601,
+   "eef_path": 1.114892036042273,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 218
+   }
+  },
+  {
+   "sentence": 474,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 102,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36988183256076074,
+   "eef_path": 1.3646518987214222,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 135,
+    "cream_cheese_1": 190
+   }
+  },
+  {
+   "sentence": 474,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 103,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3407217791453781,
+   "eef_path": 1.2004048836669927,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 178
+   }
+  },
+  {
+   "sentence": 474,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 4,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the speaker, the robot should push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 104,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.281524465002274,
+   "eef_path": 0.9164654480705383,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 113,
+    "plate_1": 270
+   }
+  },
+  {
+   "sentence": 535,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 105,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3841887522092972,
+   "eef_path": 1.402629219927731,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 144
+   }
+  },
+  {
+   "sentence": 535,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 106,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.29143305872270664,
+   "eef_path": 1.4737499452271097,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 116,
+    "cream_cheese_1": 230
+   }
+  },
+  {
+   "sentence": 535,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the window, now push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 107,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32547468684332065,
+   "eef_path": 1.6294240274481884,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "plate_1": 290
+   }
+  },
+  {
+   "sentence": 536,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 108,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.30618141298417983,
+   "eef_path": 1.2262259260587083,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 124,
+    "cream_cheese_1": 178,
+    "akita_black_bowl_1": 231
+   }
+  },
+  {
+   "sentence": 536,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 109,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38274369681466036,
+   "eef_path": 1.4028456623957453,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 119,
+    "cream_cheese_1": 144
+   }
+  },
+  {
+   "sentence": 536,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the window, now push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 110,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3157599203603102,
+   "eef_path": 1.6757975139769459,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111
+   }
+  },
+  {
+   "sentence": 537,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 111,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3709419607048012,
+   "eef_path": 1.3609152629947658,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 145
+   }
+  },
+  {
+   "sentence": 537,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 112,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 238,
+   "calls": 60,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3358055208029781,
+   "eef_path": 1.2161957901975193,
+   "first_tick": {
+    "2": 238
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 88,
+    "cream_cheese_1": 119
+   }
+  },
+  {
+   "sentence": 537,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the door, I want you to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 113,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3166743702700334,
+   "eef_path": 1.660316057122077,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "cream_cheese_1": 143,
+    "plate_1": 274
+   }
+  },
+  {
+   "sentence": 538,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 114,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3187794128755726,
+   "eef_path": 1.3213417828904563,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 138,
+    "cream_cheese_1": 228,
+    "akita_black_bowl_1": 233
+   }
+  },
+  {
+   "sentence": 538,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 115,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38064293656396836,
+   "eef_path": 1.5015902251890756,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 88,
+    "cream_cheese_1": 113
+   }
+  },
+  {
+   "sentence": 538,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 1,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the door, I want you to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 116,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3009730243859638,
+   "eef_path": 1.2299177199289748,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "plate_1": 120,
+    "cream_cheese_1": 142
+   }
+  },
+  {
+   "sentence": 539,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 117,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3329037351860761,
+   "eef_path": 1.301284900833297,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 142,
+    "cream_cheese_1": 178
+   }
+  },
+  {
+   "sentence": 539,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 118,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36348044509642863,
+   "eef_path": 1.4529741530262372,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 91,
+    "cream_cheese_1": 148
+   }
+  },
+  {
+   "sentence": 539,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the gate, your task is to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 119,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.28600409676802513,
+   "eef_path": 1.1403898794740959,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111,
+    "plate_1": 120,
+    "cream_cheese_1": 136
+   }
+  },
+  {
+   "sentence": 540,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 120,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3593400089664293,
+   "eef_path": 1.3893202894116474,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 127,
+    "cream_cheese_1": 168
+   }
+  },
+  {
+   "sentence": 540,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 121,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.39912711103324927,
+   "eef_path": 1.552783042677706,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 115,
+    "cream_cheese_1": 132
+   }
+  },
+  {
+   "sentence": 540,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 2,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the gate, your task is to push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 122,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.33226035429274947,
+   "eef_path": 1.656864987951573,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 111
+   }
+  },
+  {
+   "sentence": 541,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 123,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.39105355118400575,
+   "eef_path": 1.3390711012418672,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 146
+   }
+  },
+  {
+   "sentence": 541,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 124,
+   "seed": 20283138,
+   "success": true,
+   "ticks": 240,
+   "calls": 60,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36675504867438874,
+   "eef_path": 0.9406821812939591,
+   "first_tick": {
+    "2": 240
+   },
+   "true_at_end": [
+    "2"
+   ],
+   "first_moved_tick": {
+    "plate_1": 109
+   }
+  },
+  {
+   "sentence": 541,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 125,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3099304400939643,
+   "eef_path": 1.4536630495745757,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 120
+   }
+  },
+  {
+   "sentence": 542,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 126,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.38375271631816293,
+   "eef_path": 0.9946105232711987,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 160,
+    "akita_black_bowl_1": 222
+   }
+  },
+  {
+   "sentence": 542,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 127,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.36863949795351514,
+   "eef_path": 1.5847002860734989,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 89,
+    "cream_cheese_1": 121
+   }
+  },
+  {
+   "sentence": 542,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 3,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the garage, go ahead and push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 128,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.27750658110078724,
+   "eef_path": 1.1454850965921042,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 116,
+    "cream_cheese_1": 147
+   }
+  },
+  {
+   "sentence": 543,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 129,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3455588082031004,
+   "eef_path": 1.329861319100391,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 135,
+    "cream_cheese_1": 181
+   }
+  },
+  {
+   "sentence": 543,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 130,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3756369418989395,
+   "eef_path": 1.3716644067623343,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 121,
+    "cream_cheese_1": 150
+   }
+  },
+  {
+   "sentence": 543,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I open the safe, the robot should push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 131,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.32293874007178514,
+   "eef_path": 1.4487770804226971,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "cream_cheese_1": 146
+   }
+  },
+  {
+   "sentence": 544,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should push the plate to the front of the stove",
+   "init_state": 25,
+   "episode": 132,
+   "seed": 20283137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3702978235900954,
+   "eef_path": 1.3377051576947392,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 107
+   }
+  },
+  {
+   "sentence": 544,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should push the plate to the front of the stove",
+   "init_state": 26,
+   "episode": 133,
+   "seed": 20283138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.3845607156479749,
+   "eef_path": 1.537596735818322,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 120,
+    "cream_cheese_1": 147
+   }
+  },
+  {
+   "sentence": 544,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 4,
+   "predicted": [
+    0,
+    1
+   ],
+   "instruction": "While I unlock the safe, the robot should push the plate to the front of the stove",
+   "init_state": 27,
+   "episode": 134,
+   "seed": 20283139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.2842269684850203,
+   "eef_path": 1.7072831182872412,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wooden_cabinet_1:1": 112,
+    "cream_cheese_1": 151,
+    "plate_1": 300
+   }
+  }
+ ],
+ "environments": 20,
+ "seconds": 1739.1248792610131,
+ "env_ticks": 39286
+}

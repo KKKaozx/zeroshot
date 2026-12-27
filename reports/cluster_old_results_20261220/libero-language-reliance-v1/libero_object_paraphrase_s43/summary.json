@@ -1,0 +1,123 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_object_paraphrase_s43/policy_final.pt",
+ "policy_sha256": "6328bc2f2897d2b924cf1b97e74c9adb7bf8db70387d9c07ad7a56d79b5a9e34",
+ "run_info": {
+  "index": 28,
+  "suite": "libero_object",
+  "condition": "paraphrase",
+  "seed": 43,
+  "name": "libero_object_paraphrase_s43"
+ },
+ "update": 60000,
+ "suite": "libero_object",
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "empty_input_ids": [
+  49406,
+  49407
+ ],
+ "max_ticks": 280,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "seed_rule": "same as evaluate_four_conditions original episodes",
+ "mujoco_gl": "egl",
+ "run": "libero_object_paraphrase_s43",
+ "tasks_done": 10,
+ "complete": true,
+ "wrong_successes": 45,
+ "wrong_trials": 500,
+ "wrong_rate": 0.09,
+ "empty_successes": 31,
+ "empty_trials": 500,
+ "empty_rate": 0.062,
+ "wrong_instructed_task_done": null,
+ "wrong_instructed_task_trials": 0,
+ "per_task": [
+  {
+   "task_id": 0,
+   "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the bbq sauce and place it in the basket",
+   "wrong": "0/50",
+   "empty": "1/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 1,
+   "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the butter and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 2,
+   "task": "pick_up_the_butter_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the chocolate pudding and place it in the basket",
+   "wrong": "36/50",
+   "empty": "13/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 3,
+   "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the cream cheese and place it in the basket",
+   "wrong": "0/50",
+   "empty": "17/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 4,
+   "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the ketchup and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 5,
+   "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the milk and place it in the basket",
+   "wrong": "9/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 6,
+   "task": "pick_up_the_milk_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the orange juice and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 7,
+   "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the salad dressing and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 8,
+   "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the tomato sauce and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 9,
+   "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+   "wrong_instruction": "pick up the alphabet soup and place it in the basket",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  }
+ ]
+}

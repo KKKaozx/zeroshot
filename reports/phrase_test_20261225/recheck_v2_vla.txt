@@ -1,0 +1,194 @@
+3525 705
+
+A/C predicted, own success
+   A place phrase | on top of | control  n=75  pred 0%  ok 87% 
+   A place phrase | on top of | control2  n=75  pred 0%  ok 93% 
+   A place phrase | on top of | owned  n=75  pred 11%  ok 73% 
+   C action phrase | open the | control  n=200  pred 0%  ok 80% 
+   C action phrase | open the | owned  n=200  pred 0%  ok 76% 
+   C action phrase | push the ... to the front of | control  n=225  pred 0%  ok 68% 
+   C action phrase | push the ... to the front of | owned  n=225  pred 0%  ok 69% 
+   C action phrase | turn on the | control  n=225  pred 0%  ok 75% 
+   C action phrase | turn on the | owned  n=225  pred 0%  ok 68% 
+   C2 clause first | open the | control  n=200  pred 0%  ok 78% 
+   C2 clause first | open the | owned  n=200  pred 2%  ok 74% 
+   C2 clause first | push the ... to the front of | control  n=225  pred 0%  ok 68% 
+   C2 clause first | push the ... to the front of | owned  n=225  pred 0%  ok 45% 
+   C2 clause first | turn on the | control  n=225  pred 0%  ok 73% 
+   C2 clause first | turn on the | owned  n=225  pred 0%  ok 66% 
+
+plain
+   0  n=25  ok 96%  d5 0% 
+   1  n=25  ok 44%  d5 0% 
+   2  n=25  ok 76%  d5 0% 
+   3  n=25  ok 92%  d5 0% 
+   4  n=25  ok 100%  d5 0% 
+   5  n=25  ok 96%  d5 96% 
+   6  n=25  ok 84%  d5 4% 
+   7  n=25  ok 96%  d5 0% 
+   8  n=25  ok 24%  d5 0% 
+   9  n=25  ok 100%  d5 0% 
+
+A by task
+   3 | control  n=25  pred 0%  ok 72% {3: 18, -1: 7}
+   3 | control2  n=25  pred 0%  ok 100% {3: 25}
+   3 | owned  n=25  pred 0%  ok 84% {3: 21, -1: 4}
+   4 | control  n=25  pred 0%  ok 88% {4: 22, -1: 3}
+   4 | control2  n=25  pred 0%  ok 100% {4: 25}
+   4 | owned  n=25  pred 24%  ok 72% {4: 18, 5: 6, -1: 1}
+   7 | control  n=25  pred 0%  ok 100% {7: 25}
+   7 | control2  n=25  pred 0%  ok 80% {7: 20, -1: 5}
+   7 | owned  n=25  pred 8%  ok 64% {7: 16, -1: 7, 8: 2}
+
+A owned sentences
+   3 | I want you to place the bowl on top of the plate  n=5  pred 0%  ok 100% {3: 5}
+   3 | go ahead and set the bowl on top of the plate  n=5  pred 0%  ok 100% {3: 5}
+   3 | now put the bowl on top of the plate  n=5  pred 0%  ok 20% {-1: 4, 3: 1}
+   3 | the robot should put the bowl on top of the plate  n=5  pred 0%  ok 100% {3: 5}
+   3 | your task is to put the bowl on top of the plate  n=5  pred 0%  ok 100% {3: 5}
+   4 | I want you to place the bowl on top of the stove  n=5  pred 0%  ok 100% {4: 5}
+   4 | go ahead and set the bowl on top of the stove  n=5  pred 20%  ok 80% {4: 4, 5: 1}
+   4 | now put the bowl on top of the stove  n=5  pred 80%  ok 0% {5: 4, -1: 1}
+   4 | the robot should put the bowl on top of the stove  n=5  pred 20%  ok 80% {4: 4, 5: 1}
+   4 | your task is to put the bowl on top of the stove  n=5  pred 0%  ok 100% {4: 5}
+   7 | I want you to place the wine bottle on top of the rack  n=5  pred 0%  ok 60% {7: 3, -1: 2}
+   7 | go ahead and set the wine bottle on top of the rack  n=5  pred 0%  ok 60% {7: 3, -1: 2}
+   7 | now put the wine bottle on top of the rack  n=5  pred 40%  ok 60% {7: 3, 8: 2}
+   7 | the robot should put the wine bottle on top of the rack  n=5  pred 0%  ok 80% {7: 4, -1: 1}
+   7 | your task is to put the wine bottle on top of the rack  n=5  pred 0%  ok 60% {7: 3, -1: 2}
+
+B
+   5 | control | I want you to place the bowl onto the cabinet  n=5  ok 80%  d5 80% {5: 4, -1: 1}
+   5 | control | go ahead and set the bowl onto the cabinet  n=5  ok 40%  d5 40% {-1: 3, 5: 2}
+   5 | control | now put the bowl onto the cabinet  n=5  ok 100%  d5 100% {5: 5}
+   5 | control | the robot should put the bowl onto the cabinet  n=5  ok 60%  d5 60% {5: 3, -1: 2}
+   5 | control | your task is to put the bowl onto the cabinet  n=5  ok 100%  d5 100% {5: 5}
+   5 | removed | I want you to place the bowl on the cabinet  n=5  ok 100%  d5 100% {5: 5}
+   5 | removed | go ahead and set the bowl on the cabinet  n=5  ok 80%  d5 80% {5: 4, -1: 1}
+   5 | removed | now put the bowl on the cabinet  n=5  ok 100%  d5 100% {5: 5}
+   5 | removed | the robot should put the bowl on the cabinet  n=5  ok 60%  d5 60% {5: 3, -1: 2}
+   5 | removed | your task is to put the bowl on the cabinet  n=5  ok 100%  d5 100% {5: 5}
+   8 | control | I want you to place the wine bottle onto the cabinet  n=5  ok 0%  d5 0% {-1: 4, 7: 1}
+   8 | control | go ahead and set the wine bottle onto the cabinet  n=5  ok 100%  d5 0% {8: 5}
+   8 | control | now put the wine bottle onto the cabinet  n=5  ok 0%  d5 0% {-1: 4, 7: 1}
+   8 | control | the robot should put the wine bottle onto the cabinet  n=5  ok 80%  d5 0% {8: 4, -1: 1}
+   8 | control | your task is to put the wine bottle onto the cabinet  n=5  ok 0%  d5 0% {-1: 3, 7: 2}
+   8 | removed | I want you to place the wine bottle on the cabinet  n=5  ok 0%  d5 0% {-1: 4, 7: 1}
+   8 | removed | go ahead and set the wine bottle on the cabinet  n=5  ok 100%  d5 0% {8: 5}
+   8 | removed | now put the wine bottle on the cabinet  n=5  ok 0%  d5 0% {-1: 3, 7: 2}
+   8 | removed | the robot should put the wine bottle on the cabinet  n=5  ok 100%  d5 0% {8: 5}
+   8 | removed | your task is to put the wine bottle on the cabinet  n=5  ok 0%  d5 0% {-1: 3, 7: 1, 0: 1}
+
+D by task
+   2 | object  n=25  d5 0%  ok 0% {-1: 23, 6: 1, 0: 1}
+   2 | place  n=25  d5 0%  ok 80% {2: 20, -1: 5}
+   3 | object  n=25  d5 0%  ok 52% {3: 13, -1: 12}
+   3 | place  n=25  d5 68%  ok 8% {5: 17, -1: 6, 3: 2}
+   4 | object  n=25  d5 0%  ok 88% {4: 22, -1: 3}
+   4 | place  n=25  d5 48%  ok 28% {5: 12, 4: 7, -1: 4, 3: 2}
+   5 | object  n=25  d5 100%  ok 100% {5: 25}
+   5 | place  n=25  d5 96%  ok 96% {5: 24, -1: 1}
+   6 | object  n=25  d5 20%  ok 24% {-1: 14, 6: 6, 5: 5}
+   6 | place  n=25  d5 0%  ok 56% {6: 14, -1: 11}
+   7 | object  n=25  d5 0%  ok 56% {7: 14, -1: 11}
+   7 | place  n=25  d5 0%  ok 24% {-1: 17, 7: 6, 8: 2}
+   8 | object  n=25  d5 44%  ok 20% {5: 11, -1: 8, 8: 5, 0: 1}
+   8 | place  n=25  d5 0%  ok 20% {-1: 13, 7: 7, 8: 5}
+
+D sentences
+   2 | object | I want you to push the tray to the front of the stove  n=5  d5 0%  ok 0% {-1: 4, 0: 1}
+   2 | object | go ahead and push the dish to the front of the stove  n=5  d5 0%  ok 0% {-1: 5}
+   2 | object | now push the platter to the front of the stove  n=5  d5 0%  ok 0% {-1: 5}
+   2 | object | the robot should push the saucer to the front of the stove  n=5  d5 0%  ok 0% {-1: 5}
+   2 | object | your task is to push the serving dish to the front of the stove  n=5  d5 0%  ok 0% {-1: 4, 6: 1}
+   2 | place | I want you to push the plate to the front of the range  n=5  d5 0%  ok 60% {2: 3, -1: 2}
+   2 | place | go ahead and push the plate to the front of the burner  n=5  d5 0%  ok 100% {2: 5}
+   2 | place | now push the plate to the front of the cooktop  n=5  d5 0%  ok 100% {2: 5}
+   2 | place | the robot should push the plate to the front of the cooking surface  n=5  d5 0%  ok 60% {2: 3, -1: 2}
+   2 | place | your task is to push the plate to the front of the cooker  n=5  d5 0%  ok 80% {2: 4, -1: 1}
+   3 | object | I want you to place the pot on the plate  n=5  d5 0%  ok 20% {-1: 4, 3: 1}
+   3 | object | go ahead and set the container on the plate  n=5  d5 0%  ok 0% {-1: 5}
+   3 | object | now put the basin on the plate  n=5  d5 0%  ok 100% {3: 5}
+   3 | object | the robot should put the receptacle on the plate  n=5  d5 0%  ok 80% {3: 4, -1: 1}
+   3 | object | your task is to put the vessel on the plate  n=5  d5 0%  ok 60% {3: 3, -1: 2}
+   3 | place | I want you to place the bowl on the tray  n=5  d5 80%  ok 0% {5: 4, -1: 1}
+   3 | place | go ahead and set the bowl on the dish  n=5  d5 60%  ok 0% {5: 3, -1: 2}
+   3 | place | now put the bowl on the platter  n=5  d5 80%  ok 20% {5: 4, 3: 1}
+   3 | place | the robot should put the bowl on the saucer  n=5  d5 80%  ok 20% {5: 4, 3: 1}
+   3 | place | your task is to put the bowl on the serving dish  n=5  d5 40%  ok 0% {-1: 3, 5: 2}
+   4 | object | I want you to place the pot on the stove  n=5  d5 0%  ok 100% {4: 5}
+   4 | object | go ahead and set the container on the stove  n=5  d5 0%  ok 40% {-1: 3, 4: 2}
+   4 | object | now put the basin on the stove  n=5  d5 0%  ok 100% {4: 5}
+   4 | object | the robot should put the receptacle on the stove  n=5  d5 0%  ok 100% {4: 5}
+   4 | object | your task is to put the vessel on the stove  n=5  d5 0%  ok 100% {4: 5}
+   4 | place | I want you to place the bowl on the range  n=5  d5 60%  ok 0% {5: 3, 3: 2}
+   4 | place | go ahead and set the bowl on the burner  n=5  d5 100%  ok 0% {5: 5}
+   4 | place | now put the bowl on the cooktop  n=5  d5 0%  ok 80% {4: 4, -1: 1}
+   4 | place | the robot should put the bowl on the cooking surface  n=5  d5 80%  ok 0% {5: 4, -1: 1}
+   4 | place | your task is to put the bowl on the cooker  n=5  d5 0%  ok 60% {4: 3, -1: 2}
+   5 | object | I want you to place the pot on top of the cabinet  n=5  d5 100%  ok 100% {5: 5}
+   5 | object | go ahead and set the container on top of the cabinet  n=5  d5 100%  ok 100% {5: 5}
+   5 | object | now put the basin on top of the cabinet  n=5  d5 100%  ok 100% {5: 5}
+   5 | object | the robot should put the receptacle on top of the cabinet  n=5  d5 100%  ok 100% {5: 5}
+   5 | object | your task is to put the vessel on top of the cabinet  n=5  d5 100%  ok 100% {5: 5}
+   5 | place | I want you to place the bowl on top of the sideboard  n=5  d5 100%  ok 100% {5: 5}
+   5 | place | go ahead and set the bowl on top of the locker  n=5  d5 100%  ok 100% {5: 5}
+   5 | place | now put the bowl on top of the cupboard  n=5  d5 80%  ok 80% {5: 4, -1: 1}
+   5 | place | the robot should put the bowl on top of the storage unit  n=5  d5 100%  ok 100% {5: 5}
+   5 | place | your task is to put the bowl on top of the hutch  n=5  d5 100%  ok 100% {5: 5}
+   6 | object | I want you to place the soft cheese in the bowl  n=5  d5 0%  ok 40% {-1: 3, 6: 2}
+   6 | object | go ahead and set the spread in the bowl  n=5  d5 0%  ok 0% {-1: 5}
+   6 | object | now put the cheese spread in the bowl  n=5  d5 0%  ok 80% {6: 4, -1: 1}
+   6 | object | the robot should put the dairy product in the bowl  n=5  d5 60%  ok 0% {5: 3, -1: 2}
+   6 | object | your task is to put the dairy spread in the bowl  n=5  d5 40%  ok 0% {-1: 3, 5: 2}
+   6 | place | I want you to place the cream cheese in the cup  n=5  d5 0%  ok 60% {6: 3, -1: 2}
+   6 | place | go ahead and set the cream cheese in the container  n=5  d5 0%  ok 40% {-1: 3, 6: 2}
+   6 | place | now put the cream cheese in the basin  n=5  d5 0%  ok 60% {6: 3, -1: 2}
+   6 | place | the robot should put the cream cheese in the receptacle  n=5  d5 0%  ok 80% {6: 4, -1: 1}
+   6 | place | your task is to put the cream cheese in the vessel  n=5  d5 0%  ok 40% {-1: 3, 6: 2}
+   7 | object | I want you to place the carafe on the rack  n=5  d5 0%  ok 0% {-1: 5}
+   7 | object | go ahead and set the jug on the rack  n=5  d5 0%  ok 60% {7: 3, -1: 2}
+   7 | object | now put the decanter on the rack  n=5  d5 0%  ok 100% {7: 5}
+   7 | object | the robot should put the beverage container on the rack  n=5  d5 0%  ok 40% {-1: 3, 7: 2}
+   7 | object | your task is to put the flask on the rack  n=5  d5 0%  ok 80% {7: 4, -1: 1}
+   7 | place | I want you to place the wine bottle on the holder  n=5  d5 0%  ok 0% {-1: 5}
+   7 | place | go ahead and set the wine bottle on the support  n=5  d5 0%  ok 0% {-1: 3, 8: 2}
+   7 | place | now put the wine bottle on the stand  n=5  d5 0%  ok 20% {-1: 4, 7: 1}
+   7 | place | the robot should put the wine bottle on the storage unit  n=5  d5 0%  ok 40% {-1: 3, 7: 2}
+   7 | place | your task is to put the wine bottle on the shelf  n=5  d5 0%  ok 60% {7: 3, -1: 2}
+   8 | object | I want you to place the carafe on top of the cabinet  n=5  d5 60%  ok 0% {5: 3, -1: 1, 0: 1}
+   8 | object | go ahead and set the jug on top of the cabinet  n=5  d5 40%  ok 0% {-1: 3, 5: 2}
+   8 | object | now put the decanter on top of the cabinet  n=5  d5 0%  ok 100% {8: 5}
+   8 | object | the robot should put the beverage container on top of the cabinet  n=5  d5 60%  ok 0% {5: 3, -1: 2}
+   8 | object | your task is to put the flask on top of the cabinet  n=5  d5 60%  ok 0% {5: 3, -1: 2}
+   8 | place | I want you to place the wine bottle on top of the sideboard  n=5  d5 0%  ok 0% {-1: 4, 7: 1}
+   8 | place | go ahead and set the wine bottle on top of the locker  n=5  d5 0%  ok 0% {7: 3, -1: 2}
+   8 | place | now put the wine bottle on top of the cupboard  n=5  d5 0%  ok 100% {8: 5}
+   8 | place | the robot should put the wine bottle on top of the storage unit  n=5  d5 0%  ok 0% {-1: 4, 7: 1}
+   8 | place | your task is to put the wine bottle on top of the hutch  n=5  d5 0%  ok 0% {-1: 3, 7: 2}
+
+C by task
+   0 | C action phrase  n=100  ok 99%  d5 0% {0: 99, -1: 1}
+   0 | C2 clause first  n=100  ok 97%  d5 0% {0: 97, -1: 3}
+   1 | C action phrase  n=100  ok 22%  d5 0% {-1: 78, 1: 22}
+   1 | C2 clause first  n=100  ok 10%  d5 0% {-1: 89, 1: 10, 6: 1}
+   2 | C action phrase  n=100  ok 41%  d5 0% {-1: 49, 2: 41, 6: 10}
+   2 | C2 clause first  n=100  ok 42%  d5 0% {-1: 48, 2: 42, 6: 9, 3: 1}
+   3 | C action phrase  n=150  ok 97%  d5 0% {3: 145, -1: 5}
+   3 | C2 clause first  n=150  ok 91%  d5 0% {3: 137, -1: 13}
+   4 | C action phrase  n=150  ok 100%  d5 0% {4: 150}
+   4 | C2 clause first  n=150  ok 87%  d5 0% {4: 130, -1: 20}
+   5 | C action phrase  n=150  ok 100%  d5 100% {5: 150}
+   5 | C2 clause first  n=150  ok 97%  d5 97% {5: 146, -1: 4}
+   6 | C action phrase  n=150  ok 90%  d5 1% {6: 135, -1: 14, 5: 1}
+   6 | C2 clause first  n=150  ok 88%  d5 1% {6: 132, -1: 16, 5: 2}
+   7 | C action phrase  n=150  ok 87%  d5 0% {7: 131, -1: 19}
+   7 | C2 clause first  n=150  ok 74%  d5 0% {7: 111, -1: 39}
+   8 | C action phrase  n=150  ok 0%  d5 1% {-1: 84, 7: 56, 0: 9, 5: 1}
+   8 | C2 clause first  n=150  ok 0%  d5 1% {-1: 87, 7: 51, 0: 11, 5: 1}
+   9 | C action phrase  n=100  ok 71%  d5 0% {9: 71, -1: 27, 4: 2}
+   9 | C2 clause first  n=100  ok 64%  d5 0% {9: 64, -1: 28, 4: 8}
+
+C total
+   C action phrase  n=1300  ok 73%  d5 12% {-1: 277, 7: 187, 4: 152, 5: 152, 6: 145, 3: 145, 0: 108, 9: 71, 2: 41, 1: 22}
+   C2 clause first  n=1300  ok 67%  d5 11% {-1: 347, 7: 162, 5: 149, 6: 142, 3: 138, 4: 138, 0: 108, 9: 64, 2: 42, 1: 10}

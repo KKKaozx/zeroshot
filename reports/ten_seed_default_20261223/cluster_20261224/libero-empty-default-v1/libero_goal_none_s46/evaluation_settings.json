@@ -1,0 +1,21 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_none_s46/policy_final.pt",
+ "policy_sha256": "49db2aa73c4b1d2a2796903e500f08f593e9fd6971c86bd74316f333ff8e1680",
+ "run_info": {
+  "index": 2,
+  "suite": "libero_goal",
+  "condition": "none",
+  "seed": 46,
+  "name": "libero_goal_none_s46"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "empty instruction on states 0-49; every episode runs all ticks",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl"
+}

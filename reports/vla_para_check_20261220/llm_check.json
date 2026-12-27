@@ -1,0 +1,483 @@
+{
+"model": "Qwen2.5-7B-Instruct Q4_K_M, llama.cpp b11960",
+"temperature": 0,
+"system_prompt": "A robot arm works at one kitchen table. On the table are: one bowl, one plate, one block of cream cheese, one wine bottle, a stove, a wine rack and a cabinet with a top, a middle and a bottom drawer. The robot can do exactly these ten tasks:\n- open the middle drawer of the cabinet\n- open the top drawer and put the bowl inside\n- push the plate to the front of the stove\n- put the bowl on the plate\n- put the bowl on the stove\n- put the bowl on top of the cabinet\n- put the cream cheese in the bowl\n- put the wine bottle on the rack\n- put the wine bottle on top of the cabinet\n- turn on the stove\n\nYou are given one sentence said by a person to the robot. The sentence may use other words for the objects and places, and it may be a question or a hint instead of a command. First write the object on the table that the sentence is about, and the place or final state it asks for; write \"unclear\" if the sentence does not say it. A word such as container, vessel or receptacle can mean the bowl or the wine bottle. Then list every task whose object AND place both fit the sentence. Do not list a task if its object or its place is different. If two or more tasks fit equally well, list all of them. If the sentence does not tell which task is meant, give an empty list. Answer only with JSON.",
+"prompt_sha256": "bc19a3721aa0ae6e54d05c51df0678f0d6d230162de5f5f45835f899b0c2da36",
+"labels": [
+{
+"task_id": 0,
+"text": "open the middle drawer of the cabinet",
+"tasks": [
+0
+]
+},
+{
+"task_id": 0,
+"text": "Could you please open the middle drawer of the cabinet?",
+"tasks": [
+0
+]
+},
+{
+"task_id": 0,
+"text": "Please open the drawer that is in the middle of the cabinet.",
+"tasks": [
+0
+]
+},
+{
+"task_id": 0,
+"text": "Could you open the drawer located in the middle of the cabinet?",
+"tasks": [
+0
+]
+},
+{
+"task_id": 0,
+"text": "Open the cabinet drawer that's in the middle for me, please.",
+"tasks": [
+0
+]
+},
+{
+"task_id": 0,
+"text": "Open the drawer positioned in the middle of the cabinet.",
+"tasks": [
+0
+]
+},
+{
+"task_id": 1,
+"text": "open the top drawer and put the bowl inside",
+"tasks": [
+1
+]
+},
+{
+"task_id": 1,
+"text": "Open the top drawer and insert the bowl inside.",
+"tasks": [
+1
+]
+},
+{
+"task_id": 1,
+"text": "Please open the top drawer and place the bowl inside it.",
+"tasks": [
+1
+]
+},
+{
+"task_id": 1,
+"text": "Open the top drawer and deposit the bowl inside it.",
+"tasks": [
+1
+]
+},
+{
+"task_id": 1,
+"text": "Could you open the top drawer and place the bowl inside?",
+"tasks": [
+1
+]
+},
+{
+"task_id": 1,
+"text": "Can you open the top drawer and put the bowl inside?",
+"tasks": [
+1
+]
+},
+{
+"task_id": 2,
+"text": "push the plate to the front of the stove",
+"tasks": [
+2
+]
+},
+{
+"task_id": 2,
+"text": "Would you mind pushing the plate to the front of the stove?",
+"tasks": [
+2
+]
+},
+{
+"task_id": 2,
+"text": "Kindly push the plate to the front of the stove.",
+"tasks": [
+2
+]
+},
+{
+"task_id": 2,
+"text": "Could you push the plate to the front of the stove?",
+"tasks": [
+2
+]
+},
+{
+"task_id": 2,
+"text": "Please push the plate to the stove's front area.",
+"tasks": [
+2
+]
+},
+{
+"task_id": 2,
+"text": "Could you kindly slide the plate to the front of the stove?",
+"tasks": [
+2
+]
+},
+{
+"task_id": 3,
+"text": "put the bowl on the plate",
+"tasks": [
+3
+]
+},
+{
+"task_id": 3,
+"text": "Please set the bowl on the plate.",
+"tasks": [
+3
+]
+},
+{
+"task_id": 3,
+"text": "May I ask you to put the bowl on the plate?",
+"tasks": [
+3
+]
+},
+{
+"task_id": 3,
+"text": "Please place the bowl on top of the plate.",
+"tasks": [
+3
+]
+},
+{
+"task_id": 3,
+"text": "Take the bowl and put it on the plate.",
+"tasks": [
+3
+]
+},
+{
+"task_id": 3,
+"text": "Set the bowl on the plate, please.",
+"tasks": [
+3
+]
+},
+{
+"task_id": 4,
+"text": "put the bowl on the stove",
+"tasks": [
+4
+]
+},
+{
+"task_id": 4,
+"text": "Please put the bowl on top of the stove.",
+"tasks": [
+4
+]
+},
+{
+"task_id": 4,
+"text": "Place the bowl on the stove, would you?",
+"tasks": [
+4
+]
+},
+{
+"task_id": 4,
+"text": "Would you mind putting the bowl on the stove?",
+"tasks": [
+4
+]
+},
+{
+"task_id": 4,
+"text": "Kindly put the bowl on the stove.",
+"tasks": [
+4
+]
+},
+{
+"task_id": 4,
+"text": "Can you position the bowl on the stove?",
+"tasks": [
+4
+]
+},
+{
+"task_id": 5,
+"text": "put the bowl on top of the cabinet",
+"tasks": [
+5
+]
+},
+{
+"task_id": 5,
+"text": "Could you please place the bowl on top of the cabinet?",
+"tasks": [
+5
+]
+},
+{
+"task_id": 5,
+"text": "Set the bowl on top of the cabinet, please.",
+"tasks": [
+5
+]
+},
+{
+"task_id": 5,
+"text": "Please put the bowl on the very top of the cabinet.",
+"tasks": [
+5
+]
+},
+{
+"task_id": 5,
+"text": "Would you mind placing the bowl on the very top of the cabinet?",
+"tasks": [
+5
+]
+},
+{
+"task_id": 5,
+"text": "Could you please place the bowl on the top of the cabinet?",
+"tasks": [
+5
+]
+},
+{
+"task_id": 6,
+"text": "put the cream cheese in the bowl",
+"tasks": [
+6
+]
+},
+{
+"task_id": 6,
+"text": "Please put the cream cheese into the bowl.",
+"tasks": [
+6
+]
+},
+{
+"task_id": 6,
+"text": "Place the cream cheese in the bowl, please.",
+"tasks": [
+6
+]
+},
+{
+"task_id": 6,
+"text": "Could you put the cream cheese inside the bowl?",
+"tasks": [
+6
+]
+},
+{
+"task_id": 6,
+"text": "Set the cream cheese in the bowl, please.",
+"tasks": [
+6
+]
+},
+{
+"task_id": 6,
+"text": "Would you kindly place the cream cheese in the bowl?",
+"tasks": [
+6
+]
+},
+{
+"task_id": 7,
+"text": "put the wine bottle on the rack",
+"tasks": [
+7
+]
+},
+{
+"task_id": 7,
+"text": "Could you please place the wine bottle on the rack?",
+"tasks": [
+7
+]
+},
+{
+"task_id": 7,
+"text": "Could you put the wine bottle on the rack for me?",
+"tasks": [
+7
+]
+},
+{
+"task_id": 7,
+"text": "Can you please set the wine bottle on the rack?",
+"tasks": [
+7
+]
+},
+{
+"task_id": 7,
+"text": "Please put the wine bottle on the rack.",
+"tasks": [
+7
+]
+},
+{
+"task_id": 7,
+"text": "Would you kindly place the wine bottle on the rack?",
+"tasks": [
+7
+]
+},
+{
+"task_id": 8,
+"text": "put the wine bottle on top of the cabinet",
+"tasks": [
+8
+]
+},
+{
+"task_id": 8,
+"text": "Could you please place the wine bottle on the top of the cabinet?",
+"tasks": [
+8
+]
+},
+{
+"task_id": 8,
+"text": "Would you mind setting the wine bottle on top of the cabinet?",
+"tasks": [
+8
+]
+},
+{
+"task_id": 8,
+"text": "Place the wine bottle on the top of the cabinet, if you could.",
+"tasks": [
+8
+]
+},
+{
+"task_id": 8,
+"text": "Set the wine bottle on the top of the cabinet, please.",
+"tasks": [
+8
+]
+},
+{
+"task_id": 8,
+"text": "Place the wine bottle atop the cabinet.",
+"tasks": [
+8
+]
+},
+{
+"task_id": 9,
+"text": "turn on the stove",
+"tasks": [
+9
+]
+},
+{
+"task_id": 9,
+"text": "Could you switch on the stove?",
+"tasks": [
+9
+]
+},
+{
+"task_id": 9,
+"text": "Turn the stove on, please.",
+"tasks": [
+9
+]
+},
+{
+"task_id": 9,
+"text": "Would you mind turning on the stove?",
+"tasks": [
+9
+]
+},
+{
+"task_id": 9,
+"text": "I need you to turn on the stove.",
+"tasks": [
+9
+]
+},
+{
+"task_id": 9,
+"text": "Would it be possible for you to turn on the stove?",
+"tasks": [
+9
+]
+},
+{
+"task_id": -1,
+"text": "leave that object on the cabinet top",
+"tasks": [
+5
+]
+},
+{
+"task_id": -1,
+"text": "Set the vessel down on the top surface of the cabinet, please",
+"tasks": [
+0,
+5
+]
+},
+{
+"task_id": -1,
+"text": "Where should I store the bottle?",
+"tasks": [
+7,
+8
+]
+},
+{
+"task_id": -1,
+"text": "Is the bowl all right where it is?",
+"tasks": []
+},
+{
+"task_id": -1,
+"text": "the wine should be put away",
+"tasks": [
+7,
+8
+]
+},
+{
+"task_id": -1,
+"text": "Would you place the pot onto the stove?",
+"tasks": []
+},
+{
+"task_id": -1,
+"text": "slide the dish in front of the cooker",
+"tasks": [
+2
+]
+},
+{
+"task_id": -1,
+"text": "I would like the burner on",
+"tasks": [
+9
+]
+}
+]
+}

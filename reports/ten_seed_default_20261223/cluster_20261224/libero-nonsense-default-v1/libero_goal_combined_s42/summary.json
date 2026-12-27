@@ -1,0 +1,44 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_combined_s42/policy_final.pt",
+ "policy_sha256": "b66231292424b40d5d3bc62afb7a1d9792b865cac70773430d7aa45de0aee1bd",
+ "run_info": {
+  "index": 45,
+  "suite": "libero_goal",
+  "condition": "combined",
+  "seed": 42,
+  "name": "libero_goal_combined_s42"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "do something and xxx on states 0-9; every episode runs all ticks; adapter outputs on states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_combined_s42",
+ "tasks_done": 10,
+ "complete": true,
+ "episodes": 200,
+ "first_completed_task": {
+  "do something": {
+   "none": 100
+  },
+  "xxx": {
+   "none": 100
+  }
+ },
+ "first_moved": {
+  "do something": {
+   "nothing": 96,
+   "wine_bottle_1": 4
+  },
+  "xxx": {
+   "nothing": 98,
+   "wine_bottle_1": 2
+  }
+ },
+ "max_frame_diff": 0
+}

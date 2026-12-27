@@ -1,0 +1,449 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "own": "3",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "sentence": 15,
+   "part": "plain",
+   "version": "plain",
+   "phrase": "",
+   "carrier": 0,
+   "predicted": [],
+   "instruction": "now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 2,
+   "eef_displacement": 0.16590075598641152,
+   "eef_path": 0.23696396560606414,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 50,
+   "part": "A place phrase",
+   "version": "owned",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 1,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.12015845114295899,
+   "eef_path": 0.23438572850330644,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 51,
+   "part": "A place phrase",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 2,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.22094229167989574,
+   "eef_path": 0.25506669089446493,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 52,
+   "part": "A place phrase",
+   "version": "control2",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on the surface of the plate",
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.16660453451393875,
+   "eef_path": 0.22244916627821332,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 145,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the bowl on the plate while I turn on the radio",
+   "init_state": 25,
+   "episode": 4,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.1777559196466371,
+   "eef_path": 0.23012686132826812,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 146,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "now put the bowl on the plate while I power up the radio",
+   "init_state": 25,
+   "episode": 5,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.17232141401241555,
+   "eef_path": 0.22638727540694034,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 215,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    1
+   ],
+   "instruction": "now put the bowl on the plate while I open the window",
+   "init_state": 25,
+   "episode": 6,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.2170777990743302,
+   "eef_path": 0.25263266668077927,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 216,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    1
+   ],
+   "instruction": "now put the bowl on the plate while I unlock the window",
+   "init_state": 25,
+   "episode": 7,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.21965170986181604,
+   "eef_path": 0.25288879528145275,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 305,
+   "part": "C action phrase",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the bowl on the plate while I push the chair to the front of the room",
+   "init_state": 25,
+   "episode": 8,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.22041745835870527,
+   "eef_path": 0.2541948265341044,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 306,
+   "part": "C action phrase",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "now put the bowl on the plate while I drag the chair to the far side of the room",
+   "init_state": 25,
+   "episode": 9,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.171381929910186,
+   "eef_path": 0.22661966648052972,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 475,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I turn on the radio, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 10,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.1811213383404267,
+   "eef_path": 0.23052113514482736,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 476,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "turn on the",
+   "carrier": 0,
+   "predicted": [
+    9
+   ],
+   "instruction": "While I power up the radio, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 11,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.13913727819361518,
+   "eef_path": 0.235501997268227,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 545,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    1
+   ],
+   "instruction": "While I open the window, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 12,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.20947149224668085,
+   "eef_path": 0.24287741490746378,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 546,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "open the",
+   "carrier": 0,
+   "predicted": [
+    1
+   ],
+   "instruction": "While I unlock the window, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 13,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.16770887294843245,
+   "eef_path": 0.22359832405736257,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 635,
+   "part": "C2 clause first",
+   "version": "owned",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I push the chair to the front of the room, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 14,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.2121794886433618,
+   "eef_path": 0.24680519331193873,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 636,
+   "part": "C2 clause first",
+   "version": "control",
+   "phrase": "push the ... to the front of",
+   "carrier": 0,
+   "predicted": [
+    2
+   ],
+   "instruction": "While I drag the chair to the far side of the room, now put the bowl on the plate",
+   "init_state": 25,
+   "episode": 15,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.21648589718512742,
+   "eef_path": 0.2523871407863532,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  }
+ ],
+ "environments": 2,
+ "seconds": 113.01500000001397,
+ "env_ticks": 640
+}

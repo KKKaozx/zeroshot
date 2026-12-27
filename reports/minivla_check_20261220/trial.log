@@ -1,0 +1,70 @@
+共 10 个回合，还剩 10 个。随时可以按 Ctrl+C 停止，重新运行就接着跑。
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+12/22 [20:32:12] WARNING  | >> From                       module_wrapper.py:149
+                          D:\ntu_related\dissertation\Zer                      
+                          o_shot\training_cache\vla_adapt                      
+                          er_env\lib\site-packages\keras\                      
+                          src\losses.py:2976: The name                         
+                          tf.losses.sparse_softmax_cross_                      
+                          entropy is deprecated. Please                        
+                          use                                                  
+                          tf.compat.v1.losses.sparse_soft                      
+                          max_cross_entropy instead.                           
+                                                                               
+12/22 [20:32:21] INFO     | >> [*] Loading from local checkpoint    load.py:144
+                          path                                                 
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Base vlm:                        load.py:196
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                 INFO     | >> [*] Found Config =>> Loading &       load.py:205
+                          Freezing                                             
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          with:                                                
+                                       Vision Backbone =>>                     
+                          dinosiglip-vit-so-224px                              
+                                       LLM Backbone    =>>                     
+                          qwen25-0_5b-extra                                    
+                                       Arch Specifier  =>>                     
+                          no-align+fused-gelu-mlp                              
+                                       Checkpoint Path =>>                     
+                          `D:\ntu_related\dissertation\Zero_shot\tr            
+                          aining_cache\minivla_20261220\model\check            
+                          points\step-110000-epoch-24-loss=0.3550.p            
+                          t`                                                   
+                 INFO     | >> [*] Loading Vision Backbone          load.py:220
+                          dinosiglip-vit-so-224px                              
+12/22 [20:32:26] INFO     | >> [*] Loading Pretrained LLM           load.py:228
+                          qwen25-0_5b-extra via HF Transformers                
+                 INFO     | >>     |=> Building empty qwen2.5   base_llm.py:134
+                          LLM from                                             
+                          `D:\ntu_related\dissertation\Zero_sho                
+                          t\training_cache\minivla_20261220\qwe                
+                          n25_0_5b`                                            
+12/22 [20:32:30] INFO     | >>     |=> Loading qwen2.5 (Fast)   base_llm.py:156
+                          Tokenizer via the AutoTokenizer API                  
+Added 256 extra tokens.
+12/22 [20:32:31] INFO     | >> [*] Loading VQ VAE for   action_tokenizer.py:132
+                          Action Tokenization from                             
+                          vq\pretrain_vq+mx-libero_90+f                        
+                          ach-7+ng-7+nemb-128+nlatent-5                        
+                          12\config.json...                                    
+                 INFO     | >> [*] Found VQ VAE         action_tokenizer.py:135
+                          parameters:                                          
+                          <vqvae.vqvae.VqVae object at                         
+                          0x000001A6D4BC5DB0>                                  
+                 INFO     | >> [*] Loading VLA                      load.py:241
+                          prism-qwen25-extra-dinosiglip-224px+0_5b             
+                          from Checkpoint                                      
+D:\ntu_related\dissertation\Zero_shot\training_cache\vla_adapter_env\lib\site-packages\timm\models\vision_transformer.py:87: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at ..\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:263.)
+  x = F.scaled_dot_product_attention(
+12-22 20:32  已完成 1/10  本次平均每回合 10.8 秒  (每次执行 8 步，任务 0，状态 0)
+12-22 20:34  已完成 2/10  本次平均每回合 53.1 秒  (每次执行 1 步，任务 0，状态 0)
+12-22 20:35  已完成 6/10  本次平均每回合 31.5 秒  (每次执行 1 步，任务 12，状态 0)
+12-22 20:36  已完成 10/10  本次平均每回合 24.9 秒  (每次执行 1 步，任务 30，状态 0)
+ALL_DONE

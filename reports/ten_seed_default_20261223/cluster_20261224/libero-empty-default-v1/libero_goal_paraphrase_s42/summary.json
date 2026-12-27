@@ -1,0 +1,41 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_paraphrase_s42/policy_final.pt",
+ "policy_sha256": "7a340c070d81b46a5c653567f0faf3b266d3d584fcd99b52a2f55a48888c94ce",
+ "run_info": {
+  "index": 39,
+  "suite": "libero_goal",
+  "condition": "paraphrase",
+  "seed": 42,
+  "name": "libero_goal_paraphrase_s42"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "empty instruction on states 0-49; every episode runs all ticks",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_paraphrase_s42",
+ "tasks_done": 10,
+ "complete": true,
+ "episodes": 500,
+ "first_completed_task": {
+  "none": 481,
+  "5": 14,
+  "0": 2,
+  "4": 1,
+  "9": 1,
+  "3": 1
+ },
+ "first_moved": {
+  "nothing": 352,
+  "akita_black_bowl_1": 66,
+  "wine_bottle_1": 45,
+  "wooden_cabinet_1:0": 28,
+  "wooden_cabinet_1:1": 6,
+  "flat_stove_1:0": 3
+ }
+}

@@ -1,0 +1,6 @@
+results_fake_late.json | eligible [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] | failed 1982 other 1697
+{'A': 0.743, 'A oov': 0.775, 'A trigram': 0.778, 'B': 0.736, 'C': 0.791, 'D': 0.97, 'Dmean': 0.961, 'E': 0.91, 'PRIDE': 0.789, 'own A': 0.771, 'own B': 0.76, 'own C': 0.793, 'own D': 0.943, 'own E': 0.92}
+neg {'A': 0.21, 'B': 0.518, 'C': 0.445, 'D': 0.436, 'E': 0.562}
+top1 {'A': 0.215, 'A oov': 0.215, 'A trigram': 0.236, 'B': 0.222, 'C': 0.285, 'D': 0.796, 'Dmean': 0.66, 'E': 0.42, 'most frequent wrong task': 0.212}
+{"applies (>=5 tasks)": true, "retrieval": {"AUC B >= 0.70": true, "AUC B above 0.5, p<0.05": true, "B negative in >= half": true, "B names task better than TF-IDF": true}, "late": {"B positive in >= 90%": false, "D-B >= 0.10": true, "D-B above 0, p<0.05": true}, "D better than E": {"failure": true, "task": true}}
+24 s

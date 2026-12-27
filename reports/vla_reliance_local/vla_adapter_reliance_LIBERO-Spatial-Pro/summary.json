@@ -1,0 +1,105 @@
+{
+ "checkpoint": "D:\\ntu_related\\dissertation\\Zero_shot\\training_cache\\vla_adapter_ckpt\\LIBERO-Spatial-Pro",
+ "model_safetensors_sha256": "5d70e76161d92fa962c53e78e10b4af3426b6ec7e5c0ea872e7a8162c961a8d3",
+ "action_head_sha256": "76aa486231ebce057aa398dc5fcecf71698b293bdcc16d7354e1ac8cb807bdb9",
+ "use_pro_version": true,
+ "unnorm_key": "libero_spatial_no_noops",
+ "suite": "libero_spatial",
+ "max_ticks": 220,
+ "settle_ticks": 10,
+ "execute_per_sample": 8,
+ "env_image_resolution": 256,
+ "env_seed": 0,
+ "smoke": false,
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "episodes_per_mode": 50,
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "glfw",
+ "run": "vla_adapter_reliance_LIBERO-Spatial-Pro",
+ "tasks_done": 10,
+ "complete": true,
+ "wrong_successes": 151,
+ "wrong_trials": 500,
+ "wrong_rate": 0.302,
+ "empty_successes": 299,
+ "empty_trials": 500,
+ "empty_rate": 0.598,
+ "wrong_instructed_task_done": null,
+ "wrong_instructed_task_trials": 0,
+ "per_task": [
+  {
+   "task_id": 0,
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl from table center and place it on the plate",
+   "wrong": "49/50",
+   "empty": "49/50"
+  },
+  {
+   "task_id": 1,
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "wrong": "41/50",
+   "empty": "50/50"
+  },
+  {
+   "task_id": 2,
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+   "wrong": "1/50",
+   "empty": "44/50"
+  },
+  {
+   "task_id": 3,
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the plate and place it on the plate",
+   "wrong": "3/50",
+   "empty": "9/50"
+  },
+  {
+   "task_id": 4,
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+   "wrong": "25/50",
+   "empty": "32/50"
+  },
+  {
+   "task_id": 5,
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the cookie box and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50"
+  },
+  {
+   "task_id": 6,
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the ramekin and place it on the plate",
+   "wrong": "0/50",
+   "empty": "48/50"
+  },
+  {
+   "task_id": 7,
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the stove and place it on the plate",
+   "wrong": "0/50",
+   "empty": "17/50"
+  },
+  {
+   "task_id": 8,
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "wrong": "0/50",
+   "empty": "1/50"
+  },
+  {
+   "task_id": 9,
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "wrong": "32/50",
+   "empty": "49/50"
+  }
+ ]
+}

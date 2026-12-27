@@ -1,0 +1,7 @@
+JOB suite libero_goal  runs ['chk_shared_own']  frames 400  updates per run 4  partly online False
+ENCODED in 14 s, GPU reserved 0.0 GiB
+RUN 60 chk_shared_own  suite libero_goal  condition shared_own  seed 45  frames 400  updates 4
+UPDATE 1 loss_last1000 0.4269  10.687 s/update  job elapsed 26 s
+TRAINING_STUDY_COMPLETE {"execution_complete": true, "run": {"index": 60, "suite": "libero_goal", "condition": "shared_own", "seed": 45, "name": "chk_shared_own"}, "optimizer_updates": 4, "frames": 400, "batch": 16, "online_encoding": false, "gpu_bank_frames": 400, "counts": {"samples": 64, "sentence_choice": [11, 17, 11, 5, 10, 10]}, "plan": {"frames_kept_from_base_plan": 1.0, "task_share": [0.0625, 0.109375, 0.03125, 0.0625, 0.140625, 0.1875, 0.046875, 0.171875, 0.125, 0.0625]}, "job_encode_seconds": 14.344000000000051, "seconds_per_update": 10.441249999999968, "run_seconds": 42.452999999999975, "peak_reserved_gib": 0.0, "plan_sha256": "bc9e89c9b305034068ac56983fb7d730a5a188ecab2535d300995f2d08aee875", "smoke": true, "slurm_job": null, "policy_sha256": "f9dde5d90bffd9403778ef635d901a8fda3ef2a9d41d52093c6e91c02069e64d"}
+JOB DONE: 1 runs in 57 s
+RESULT new shared_own f1844a31c8afd6c7 language 290f11fd89e2 (10, 21, 768) sentences ['put the bowl on the plate', 'kindly put the bowl on top of the plate if you can', 'can you put the bowl on top of the plate when you are ready'] None

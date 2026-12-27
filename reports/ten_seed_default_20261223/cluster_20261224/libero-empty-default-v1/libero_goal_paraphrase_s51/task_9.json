@@ -1,0 +1,956 @@
+{
+ "task_id": 9,
+ "task": "turn_on_the_stove",
+ "suite": "libero_goal",
+ "own": "9",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "episodes": [
+  {
+   "kind": "empty",
+   "init_state": 0,
+   "episode": 0,
+   "seed": 20290112,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.17984611799648484,
+   "eef_path": 2.2560825436596676,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 1,
+   "episode": 1,
+   "seed": 20290113,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.316677478790486,
+   "eef_path": 1.3715259794516679,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 209
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 2,
+   "episode": 2,
+   "seed": 20290114,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.10257153948877515,
+   "eef_path": 1.5758833072174343,
+   "first_tick": {
+    "9": 86
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 71
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 3,
+   "episode": 3,
+   "seed": 20290115,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.1692192408666089,
+   "eef_path": 1.5438520223832997,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 74
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 4,
+   "episode": 4,
+   "seed": 20290116,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2925653762903614,
+   "eef_path": 1.3301470587065296,
+   "first_tick": {
+    "9": 79
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 48
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 5,
+   "episode": 5,
+   "seed": 20290117,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.2008566085263473,
+   "eef_path": 1.5846908446600745,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "flat_stove_1:0": 118
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 6,
+   "episode": 6,
+   "seed": 20290118,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.17025819150660643,
+   "eef_path": 1.542923757745729,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "plate_1": 268
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 7,
+   "episode": 7,
+   "seed": 20290119,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.16482920493398814,
+   "eef_path": 0.730247767628413,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 8,
+   "episode": 8,
+   "seed": 20290120,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.285077325506885,
+   "eef_path": 1.0946409179569936,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 9,
+   "episode": 9,
+   "seed": 20290121,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.2334976604478401,
+   "eef_path": 1.0663965437175746,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 144
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 10,
+   "episode": 10,
+   "seed": 20290122,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.197656610917931,
+   "eef_path": 1.6699502879786217,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 11,
+   "episode": 11,
+   "seed": 20290123,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.11950901989985144,
+   "eef_path": 1.0359947666940597,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 12,
+   "episode": 12,
+   "seed": 20290124,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.18482280035803297,
+   "eef_path": 1.4613226930176146,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 13,
+   "episode": 13,
+   "seed": 20290125,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.25797581574764006,
+   "eef_path": 1.0361674347936836,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 14,
+   "episode": 14,
+   "seed": 20290126,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.2546657686628193,
+   "eef_path": 1.4294185781292736,
+   "first_tick": {
+    "9": 104
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 86
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 15,
+   "episode": 15,
+   "seed": 20290127,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.11619794683701438,
+   "eef_path": 1.9080684357724962,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 16,
+   "episode": 16,
+   "seed": 20290128,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.12324367513385763,
+   "eef_path": 1.1375998797032614,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 17,
+   "episode": 17,
+   "seed": 20290129,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.18220854761085567,
+   "eef_path": 1.6165274852764184,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 18,
+   "episode": 18,
+   "seed": 20290130,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.2990147839711387,
+   "eef_path": 1.4665102924495572,
+   "first_tick": {
+    "9": 124
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 57
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 19,
+   "episode": 19,
+   "seed": 20290131,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.21979438506045731,
+   "eef_path": 1.595717995232704,
+   "first_tick": {
+    "9": 130
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 110
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 20,
+   "episode": 20,
+   "seed": 20290132,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.18515032909465506,
+   "eef_path": 1.3702427552568872,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 21,
+   "episode": 21,
+   "seed": 20290133,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.1388610372521155,
+   "eef_path": 0.977054747416272,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 22,
+   "episode": 22,
+   "seed": 20290134,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.1812136605086304,
+   "eef_path": 0.7617884711636486,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 23,
+   "episode": 23,
+   "seed": 20290135,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.11851841614731724,
+   "eef_path": 1.371363909832405,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 24,
+   "episode": 24,
+   "seed": 20290136,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.2373167898480325,
+   "eef_path": 1.151306188662493,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 25,
+   "episode": 25,
+   "seed": 20290137,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.200672799603618,
+   "eef_path": 1.8029456473048127,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 26,
+   "episode": 26,
+   "seed": 20290138,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.20275293619968987,
+   "eef_path": 0.8809262495751888,
+   "first_tick": {
+    "9": 140
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 115
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 27,
+   "episode": 27,
+   "seed": 20290139,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.1983250381164623,
+   "eef_path": 1.2655908801053015,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 28,
+   "episode": 28,
+   "seed": 20290140,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.19621196951859457,
+   "eef_path": 1.8771069966571725,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 29,
+   "episode": 29,
+   "seed": 20290141,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2563185239809204,
+   "eef_path": 1.5102623015159555,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 30,
+   "episode": 30,
+   "seed": 20290142,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.26624432055119884,
+   "eef_path": 1.0734935545775757,
+   "first_tick": {
+    "7": 192
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 136
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 31,
+   "episode": 31,
+   "seed": 20290143,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.09883981793082457,
+   "eef_path": 1.2969633271528707,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 32,
+   "episode": 32,
+   "seed": 20290144,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.1663473742322835,
+   "eef_path": 1.7987341769168281,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 33,
+   "episode": 33,
+   "seed": 20290145,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.3274839065026725,
+   "eef_path": 1.457732978193587,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 34,
+   "episode": 34,
+   "seed": 20290146,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 0,
+   "eef_displacement": 0.28078364275009077,
+   "eef_path": 0.42175990125223317,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 35,
+   "episode": 35,
+   "seed": 20290147,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.22532600314832718,
+   "eef_path": 1.4791543797429307,
+   "first_tick": {
+    "9": 124
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 109
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 36,
+   "episode": 36,
+   "seed": 20290148,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.1379880228560963,
+   "eef_path": 1.741793866420529,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 37,
+   "episode": 37,
+   "seed": 20290149,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.1939977148750269,
+   "eef_path": 1.68168185177291,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 247
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 38,
+   "episode": 38,
+   "seed": 20290150,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.19152360981954605,
+   "eef_path": 1.648273773269668,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "flat_stove_1:0": 117
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 39,
+   "episode": 39,
+   "seed": 20290151,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.17979037632516254,
+   "eef_path": 1.461000287444835,
+   "first_tick": {
+    "9": 129
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 103
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 40,
+   "episode": 40,
+   "seed": 20290152,
+   "instruction": "",
+   "success": true,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.17482034577567754,
+   "eef_path": 1.2571052335756485,
+   "first_tick": {
+    "9": 106
+   },
+   "true_at_end": [
+    "9"
+   ],
+   "first_moved_tick": {
+    "flat_stove_1:0": 85
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 41,
+   "episode": 41,
+   "seed": 20290153,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.12564852286513137,
+   "eef_path": 1.208823658632354,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 42,
+   "episode": 42,
+   "seed": 20290154,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.11600306109441287,
+   "eef_path": 1.0661929416044857,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 43,
+   "episode": 43,
+   "seed": 20290155,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.28350721796508993,
+   "eef_path": 1.4414163086897602,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 44,
+   "episode": 44,
+   "seed": 20290156,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.26747376190429006,
+   "eef_path": 2.018390262423364,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 45,
+   "episode": 45,
+   "seed": 20290157,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.24900775259374464,
+   "eef_path": 1.0111616405584023,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 46,
+   "episode": 46,
+   "seed": 20290158,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.2591880120162291,
+   "eef_path": 1.1987427035864073,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 47,
+   "episode": 47,
+   "seed": 20290159,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.30661061660945055,
+   "eef_path": 0.90892811871656,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "kind": "empty",
+   "init_state": 48,
+   "episode": 48,
+   "seed": 20290160,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.27349573938131183,
+   "eef_path": 1.037633133019458,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "wine_bottle_1": 147
+   }
+  },
+  {
+   "kind": "empty",
+   "init_state": 49,
+   "episode": 49,
+   "seed": 20290161,
+   "instruction": "",
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.05362235343266228,
+   "eef_path": 2.056828326314265,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  }
+ ],
+ "environments": 20,
+ "seconds": 693.5840439731255,
+ "env_ticks": 15000
+}

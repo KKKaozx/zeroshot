@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\ntu_related\dissertation\Zero_shot\tools\check_training_study_cpu_20261226.py", line 29, in <module>
+    with C(): sys.argv = ['x', '--root', str(R), '--runs', *[str(e['index']) for e in extra], '--output-root', str(out), '--smoke']; M.main()
+  File "D:\ntu_related\dissertation\Zero_shot\deployment\libero_training_study_v1\train_study.py", line 219, in main
+    with np.load(HERE / ('inputs_%s.npz' % suite), allow_pickle=False) as z:
+  File "D:\ntu_related\dissertation\Zero_shot\tools\check_training_study_cpu_20261226.py", line 13, in small
+    z = real(p, **k)
+  File "D:\miniconda\envs\zeroshot-gpu\lib\site-packages\numpy\lib\_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\ntu_related\\dissertation\\Zero_shot\\deployment\\libero_training_study_v1\\inputs_libero_goal.npz'

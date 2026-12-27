@@ -1,0 +1,123 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_paraphrase_s44/policy_final.pt",
+ "policy_sha256": "9517b3033fecd63959e33ce3ccc82e3e9d5964cfb431a0d53780e3fce510af99",
+ "run_info": {
+  "index": 41,
+  "suite": "libero_goal",
+  "condition": "paraphrase",
+  "seed": 44,
+  "name": "libero_goal_paraphrase_s44"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "empty_input_ids": [
+  49406,
+  49407
+ ],
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "seed_rule": "same as evaluate_four_conditions original episodes",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_paraphrase_s44",
+ "tasks_done": 10,
+ "complete": true,
+ "wrong_successes": 0,
+ "wrong_trials": 500,
+ "wrong_rate": 0.0,
+ "empty_successes": 1,
+ "empty_trials": 500,
+ "empty_rate": 0.002,
+ "wrong_instructed_task_done": 216,
+ "wrong_instructed_task_trials": 500,
+ "per_task": [
+  {
+   "task_id": 0,
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "wrong_instruction": "open the top drawer and put the bowl inside",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 3
+  },
+  {
+   "task_id": 1,
+   "task": "open_the_top_drawer_and_put_the_bowl_inside",
+   "wrong_instruction": "push the plate to the front of the stove",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 7
+  },
+  {
+   "task_id": 2,
+   "task": "push_the_plate_to_the_front_of_the_stove",
+   "wrong_instruction": "put the bowl on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 5
+  },
+  {
+   "task_id": 3,
+   "task": "put_the_bowl_on_the_plate",
+   "wrong_instruction": "put the bowl on the stove",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 45
+  },
+  {
+   "task_id": 4,
+   "task": "put_the_bowl_on_the_stove",
+   "wrong_instruction": "put the bowl on top of the cabinet",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 44
+  },
+  {
+   "task_id": 5,
+   "task": "put_the_bowl_on_top_of_the_cabinet",
+   "wrong_instruction": "put the cream cheese in the bowl",
+   "wrong": "0/50",
+   "empty": "1/50",
+   "wrong_instructed_task_done": 0
+  },
+  {
+   "task_id": 6,
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "wrong_instruction": "put the wine bottle on the rack",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 20
+  },
+  {
+   "task_id": 7,
+   "task": "put_the_wine_bottle_on_the_rack",
+   "wrong_instruction": "put the wine bottle on top of the cabinet",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 31
+  },
+  {
+   "task_id": 8,
+   "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+   "wrong_instruction": "turn on the stove",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 47
+  },
+  {
+   "task_id": 9,
+   "task": "turn_on_the_stove",
+   "wrong_instruction": "open the middle drawer of the cabinet",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": 14
+  }
+ ]
+}

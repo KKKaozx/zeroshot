@@ -1,0 +1,76 @@
+CHUNK 1  job 1821474
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA A40, 46068 MiB, 0 MiB
+JOB suite libero_goal  runs ['goal_exclusive_same_s43', 'goal_exclusive_own_s43', 'goal_shared_same_s43', 'goal_shared_own_s43']  frames 63228  updates per run 60000  partly online False
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights: 100%|█████████▉| 437/439 [00:00<00:00, 4369.70it/s]Loading weights: 100%|██████████| 439/439 [00:00<00:00, 4374.68it/s]
+ENCODING 32 / 63228  0 s
+ENCODING 6432 / 63228  101 s
+ENCODING 12832 / 63228  202 s
+ENCODING 19232 / 63228  304 s
+ENCODING 25632 / 63228  406 s
+ENCODING 32032 / 63228  508 s
+ENCODING 38432 / 63228  610 s
+ENCODING 44832 / 63228  712 s
+ENCODING 51232 / 63228  813 s
+ENCODING 57632 / 63228  915 s
+ENCODED in 1037 s, GPU reserved 31.0 GiB
+RUN 4 goal_exclusive_same_s43  suite libero_goal  condition exclusive_same  seed 43  frames 63228  updates 60000
+/projects/Zeroshot/envs/bridge-diffusion/lib/python3.10/site-packages/torch/autograd/graph.py:825: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at ../aten/src/ATen/native/transformers/cuda/attention_backward.cu:655.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+UPDATE 1 loss_last1000 0.3683  0.676 s/update  job elapsed 1038 s
+UPDATE 10 loss_last1000 0.3352  0.198 s/update  job elapsed 1040 s
+UPDATE 1000 loss_last1000 0.0700  0.145 s/update  job elapsed 1182 s
+UPDATE 2000 loss_last1000 0.0390  0.145 s/update  job elapsed 1327 s
+UPDATE 3000 loss_last1000 0.0343  0.144 s/update  job elapsed 1471 s
+UPDATE 4000 loss_last1000 0.0312  0.144 s/update  job elapsed 1615 s
+UPDATE 5000 loss_last1000 0.0289  0.144 s/update  job elapsed 1760 s
+UPDATE 6000 loss_last1000 0.0288  0.145 s/update  job elapsed 1906 s
+UPDATE 7000 loss_last1000 0.0275  0.145 s/update  job elapsed 2050 s
+UPDATE 8000 loss_last1000 0.0266  0.145 s/update  job elapsed 2194 s
+UPDATE 9000 loss_last1000 0.0267  0.145 s/update  job elapsed 2338 s
+UPDATE 10000 loss_last1000 0.0253  0.145 s/update  job elapsed 2483 s
+UPDATE 11000 loss_last1000 0.0251  0.145 s/update  job elapsed 2628 s
+UPDATE 12000 loss_last1000 0.0250  0.145 s/update  job elapsed 2773 s
+UPDATE 13000 loss_last1000 0.0255  0.145 s/update  job elapsed 2917 s
+UPDATE 14000 loss_last1000 0.0237  0.145 s/update  job elapsed 3061 s
+UPDATE 15000 loss_last1000 0.0232  0.145 s/update  job elapsed 3206 s
+UPDATE 16000 loss_last1000 0.0228  0.145 s/update  job elapsed 3351 s
+UPDATE 17000 loss_last1000 0.0234  0.145 s/update  job elapsed 3496 s
+UPDATE 18000 loss_last1000 0.0227  0.145 s/update  job elapsed 3640 s
+UPDATE 19000 loss_last1000 0.0218  0.145 s/update  job elapsed 3785 s
+UPDATE 20000 loss_last1000 0.0215  0.145 s/update  job elapsed 3929 s
+UPDATE 21000 loss_last1000 0.0224  0.145 s/update  job elapsed 4075 s
+UPDATE 22000 loss_last1000 0.0220  0.145 s/update  job elapsed 4219 s
+UPDATE 23000 loss_last1000 0.0217  0.145 s/update  job elapsed 4364 s
+UPDATE 24000 loss_last1000 0.0209  0.145 s/update  job elapsed 4508 s
+UPDATE 25000 loss_last1000 0.0217  0.145 s/update  job elapsed 4652 s
+UPDATE 26000 loss_last1000 0.0211  0.145 s/update  job elapsed 4798 s
+UPDATE 27000 loss_last1000 0.0210  0.145 s/update  job elapsed 4943 s
+UPDATE 28000 loss_last1000 0.0212  0.145 s/update  job elapsed 5087 s
+UPDATE 29000 loss_last1000 0.0203  0.145 s/update  job elapsed 5231 s
+UPDATE 30000 loss_last1000 0.0208  0.145 s/update  job elapsed 5376 s
+UPDATE 31000 loss_last1000 0.0201  0.145 s/update  job elapsed 5521 s
+UPDATE 32000 loss_last1000 0.0207  0.145 s/update  job elapsed 5666 s
+UPDATE 33000 loss_last1000 0.0207  0.145 s/update  job elapsed 5810 s
+UPDATE 34000 loss_last1000 0.0200  0.145 s/update  job elapsed 5954 s
+UPDATE 35000 loss_last1000 0.0197  0.145 s/update  job elapsed 6098 s
+UPDATE 36000 loss_last1000 0.0199  0.145 s/update  job elapsed 6244 s
+UPDATE 37000 loss_last1000 0.0197  0.145 s/update  job elapsed 6388 s
+UPDATE 38000 loss_last1000 0.0198  0.145 s/update  job elapsed 6532 s
+UPDATE 39000 loss_last1000 0.0196  0.145 s/update  job elapsed 6676 s
+UPDATE 40000 loss_last1000 0.0193  0.145 s/update  job elapsed 6821 s
+UPDATE 41000 loss_last1000 0.0191  0.145 s/update  job elapsed 6967 s
+UPDATE 42000 loss_last1000 0.0191  0.145 s/update  job elapsed 7110 s
+UPDATE 43000 loss_last1000 0.0192  0.145 s/update  job elapsed 7254 s
+UPDATE 44000 loss_last1000 0.0192  0.145 s/update  job elapsed 7397 s
+UPDATE 45000 loss_last1000 0.0192  0.145 s/update  job elapsed 7540 s
+UPDATE 46000 loss_last1000 0.0189  0.145 s/update  job elapsed 7686 s
+UPDATE 47000 loss_last1000 0.0188  0.145 s/update  job elapsed 7830 s
+UPDATE 48000 loss_last1000 0.0190  0.144 s/update  job elapsed 7973 s
+UPDATE 49000 loss_last1000 0.0185  0.144 s/update  job elapsed 8116 s
+UPDATE 50000 loss_last1000 0.0184  0.144 s/update  job elapsed 8260 s
+UPDATE 51000 loss_last1000 0.0193  0.144 s/update  job elapsed 8405 s
+UPDATE 52000 loss_last1000 0.0186  0.144 s/update  job elapsed 8548 s
+UPDATE 53000 loss_last1000 0.0189  0.144 s/update  job elapsed 8691 s
+UPDATE 54000 loss_last1000 0.0186  0.144 s/update  job elapsed 8834 s
+UPDATE 55000 loss_last1000 0.0181  0.144 s/update  job elapsed 8977 s

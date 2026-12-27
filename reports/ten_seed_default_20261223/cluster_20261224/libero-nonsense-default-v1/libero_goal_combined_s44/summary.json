@@ -1,0 +1,52 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_combined_s44/policy_final.pt",
+ "policy_sha256": "1efb533f4d507d77b6a023e62e6bd3aada8d5e9e218777ed23d990a4c88042ad",
+ "run_info": {
+  "index": 47,
+  "suite": "libero_goal",
+  "condition": "combined",
+  "seed": 44,
+  "name": "libero_goal_combined_s44"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "do something and xxx on states 0-9; every episode runs all ticks; adapter outputs on states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_combined_s44",
+ "tasks_done": 10,
+ "complete": true,
+ "episodes": 200,
+ "first_completed_task": {
+  "do something": {
+   "none": 99,
+   "5": 1
+  },
+  "xxx": {
+   "none": 99,
+   "5": 1
+  }
+ },
+ "first_moved": {
+  "do something": {
+   "nothing": 68,
+   "wine_bottle_1": 17,
+   "akita_black_bowl_1": 14,
+   "wooden_cabinet_1:1": 1
+  },
+  "xxx": {
+   "nothing": 57,
+   "akita_black_bowl_1": 14,
+   "wine_bottle_1": 12,
+   "wooden_cabinet_1:1": 9,
+   "wooden_cabinet_1:2": 7,
+   "wooden_cabinet_1:0": 1
+  }
+ },
+ "max_frame_diff": 0
+}

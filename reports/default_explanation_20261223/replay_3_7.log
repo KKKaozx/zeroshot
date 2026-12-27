@@ -1,0 +1,11 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights:  10%|▉         | 43/439 [00:00<00:00, 427.40it/s]Loading weights:  20%|█▉        | 86/439 [00:00<00:01, 238.11it/s]Loading weights:  26%|██▌       | 115/439 [00:00<00:01, 237.63it/s]Loading weights:  32%|███▏      | 142/439 [00:00<00:01, 232.41it/s]Loading weights:  39%|███▊      | 170/439 [00:00<00:01, 236.82it/s]Loading weights:  44%|████▍     | 195/439 [00:00<00:01, 228.12it/s]Loading weights:  50%|████▉     | 219/439 [00:00<00:01, 217.55it/s]Loading weights: 100%|██████████| 439/439 [00:00<00:00, 443.85it/s]
+EVAL empty instruction ['libero_goal_none_s42'] libero D:\ntu_related\dissertation\Zero_shot\training_cache\libero_author_8f1084e parallel 1
+TASK_DONE libero_goal_none_s42 scene 3  completed any task 1/1  16 s  1 envs  0.0523 s/tick
+TASK_DONE libero_goal_none_s42 scene 7  completed any task 1/1  17 s  1 envs  0.0571 s/tick
+RUN_DONE libero_goal_none_s42  first completed task {'3': 1, '7': 1}  first moved {'akita_black_bowl_1': 1, 'wine_bottle_1': 1}  (2/10 scenes)
+EVAL DONE  56 s
+REPLAY 3 put_the_bowl_on_the_plate | success True ticks 300 first_tick {'3': 69} | moved {'akita_black_bowl_1': 45} | mismatches 0
+REPLAY 7 put_the_wine_bottle_on_the_rack | success True ticks 300 first_tick {'7': 171} | moved {'wine_bottle_1': 93} | mismatches 0

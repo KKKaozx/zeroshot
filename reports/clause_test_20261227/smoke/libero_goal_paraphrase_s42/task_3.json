@@ -1,0 +1,221 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "own": "3",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.15935975991461218,
+   "eef_path": 0.2179300651712398,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 1,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.15272816533288378,
+   "eef_path": 0.21631656850330097,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 2,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.15590698360088734,
+   "eef_path": 0.21868328340531795,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 25,
+   "episode": 3,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 1,
+   "eef_displacement": 0.21249312239067336,
+   "eef_path": 0.24732201226423356,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 25,
+   "episode": 4,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.16386870438397466,
+   "eef_path": 0.22302225586960245,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 25,
+   "episode": 5,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 40,
+   "calls": 10,
+   "gripper_switches": 3,
+   "eef_displacement": 0.15744208153319061,
+   "eef_path": 0.2191221713737821,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {}
+  }
+ ],
+ "environments": 1,
+ "seconds": 85.92200000000003,
+ "env_ticks": 240
+}

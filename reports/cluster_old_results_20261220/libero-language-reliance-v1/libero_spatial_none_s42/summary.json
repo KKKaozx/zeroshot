@@ -1,0 +1,123 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_spatial_none_s42/policy_final.pt",
+ "policy_sha256": "f3bc8f61ad444ef51785f7ecae69403ec0fe0854e0773a186557e1bc2290100a",
+ "run_info": {
+  "index": 12,
+  "suite": "libero_spatial",
+  "condition": "none",
+  "seed": 42,
+  "name": "libero_spatial_none_s42"
+ },
+ "update": 60000,
+ "suite": "libero_spatial",
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "empty_input_ids": [
+  49406,
+  49407
+ ],
+ "max_ticks": 220,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "seed_rule": "same as evaluate_four_conditions original episodes",
+ "mujoco_gl": "egl",
+ "run": "libero_spatial_none_s42",
+ "tasks_done": 10,
+ "complete": true,
+ "wrong_successes": 1,
+ "wrong_trials": 500,
+ "wrong_rate": 0.002,
+ "empty_successes": 7,
+ "empty_trials": 500,
+ "empty_rate": 0.014,
+ "wrong_instructed_task_done": null,
+ "wrong_instructed_task_trials": 0,
+ "per_task": [
+  {
+   "task_id": 0,
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl from table center and place it on the plate",
+   "wrong": "0/50",
+   "empty": "2/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 1,
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 2,
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 3,
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the plate and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 4,
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+   "wrong": "1/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 5,
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the cookie box and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 6,
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the ramekin and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 7,
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the stove and place it on the plate",
+   "wrong": "0/50",
+   "empty": "5/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 8,
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  },
+  {
+   "task_id": 9,
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+   "wrong_instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "wrong": "0/50",
+   "empty": "0/50",
+   "wrong_instructed_task_done": null
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+raw episodes give the same matrix; failed 2083 other task 739
+wine tasks, name kept 15 of 21
+wine tasks, name replaced 17 of 109
+
+EXPLORATORY
+by own task: act | obj | comp : failed, other task, default, same object
+0    0   0   0   0 |    2   0   0   0 |   88   0   0   0
+1   43   0   0   0 |    8   0   0   0 |  265  75  32  32
+2   58  17   0   0 |    7   0   0   0 |  283  60  45   0
+3    8   0   0   0 |    6   3   3   3 |  181 119 117 118
+4    4   4   3   3 |    3   2   0   2 |  133  99  96  99
+5    4   1   0   1 |    0   0   0   0 |   24   1   0   0
+6   23   2   2   0 |   13   4   4   0 |  262 132 131   0
+7    7   2   0   1 |    4   0   0   0 |  168  28  19   6
+8   52  25   0  24 |   11   9   8   1 |  250 102  72  26
+9   22   2   0   0 |    0   0   0   0 |  154  52  22   0
+act destinations:
+   8 -> 7 deftly put the wine bottle on top of the cabinet
+   2 -> 6 scoot the plate to the front of the stove
+   8 -> 7 Would you be able to put the wine bottle on top of the cabinet?
+   8 -> 7 Could you put the wine bottle on top of the cabinet for me?
+   8 -> 7 Would you put the wine bottle on top of the cabinet for me?
+   2 -> 4 The plate needs to be at the front of the stove
+   2 -> 4 It would be better if the plate was at the front of the stove
+   2 -> 4 The plate is supposed to be at the front of the stove
+   2 -> 4 I thought the plate would be at the front of the stove
+   2 -> 4 There is room for the plate at the front of the stove
+   2 -> 4 The next step requires the plate to be at the front of the stove
+   4 -> 9 The stove is still clear
+   4 -> 5 The bowl is not in its place yet
+   5 -> 3 The bowl isn't on the cabinet
+   6 -> 5 The bowl is still waiting for the cream cheese
+   8 -> 7 The top of the cabinet is where the wine bottle goes
+   8 -> 0 The wine bottle is still out
+   9 -> 4 We can't cook if the stove is cold
+   9 -> 4 The food is ready to be cooked on the stove
+   2 -> 4 I require the plate to be at the front of the stove
+   2 -> 4 I need the plate to be at the front of the stove
+   2 -> 4 My requirement is for the plate to be at the front of the stove
+   8 -> 7 I need the wine bottle to be put on top of the cabinet
+   8 -> 7 I want the wine bottle to be on top of the cabinet
+   8 -> 7 I need to have the wine bottle on top of the cabinet
+   8 -> 7 Could I get the wine bottle put on top of the cabinet?
+   8 -> 7 Could I have the wine bottle put on top of the cabinet?
+   8 -> 7 Can I get the wine bottle put on top of the cabinet?
+   8 -> 7 Can I have the wine bottle placed on top of the cabinet?
+   2 -> 4 Is the plate supposed to be at the front of the stove?
+   2 -> 4 Is there room for the plate at the front of the stove?
+   2 -> 4 Shouldn't the plate be at the front of the stove?
+   2 -> 4 Do we need that plate to be at the front of the stove?
+   2 -> 4 Is there a reason the plate is not at the front of the stove?
+   2 -> 4 Can the plate be situated at the front of the stove?
+   2 -> 4 Will that plate be used from the front of the stove?
+   4 -> 5 Is the bowl still on the counter?
+   4 -> 5 Do you know where the bowl belongs?
+   6 -> 5 Is the bowl ready for the cream cheese?
+   7 -> 8 Is the wine bottle supposed to be left out?
+   7 -> 0 Where does the wine bottle go?
+   8 -> 7 Is there room for the wine bottle on top of the cabinet?
+   8 -> 7 Is the wine bottle supposed to be on top of the cabinet?
+   8 -> 7 Was the plan to keep the wine bottle on top of the cabinet?
+   8 -> 7 Get the wine bottle, then put it on top of the cabinet
+   8 -> 7 Get the wine bottle. Then put it on top of the cabinet
+   8 -> 7 Get the wine bottle. Put it on top of the cabinet
+   8 -> 7 Pick up the wine bottle. Put it on top of the cabinet
+   8 -> 7 In order to store it, put the wine bottle on top of the cabinet
+   8 -> 7 Put the wine bottle on top of the cabinet so that it is out of the way
+   8 -> 7 To put it away, put the wine bottle on top of the cabinet
+   8 -> 7 Put the wine bottle on top of the cabinet so that it can be kept there
+   8 -> 7 To store the wine bottle, put it on top of the cabinet
+['key', 'task', 'text', 'A', 'B', 'C', 'D', 'Dmean', 'E']
+bowl tasks: PLACE name -> default, failed            kept 11/132 replaced 234/447 | difference -0.324 p 0.0002 | by task {1: -0.06, 3: -0.69, 4: -0.29}
+bowl tasks: PLACE name -> default, all sentences     kept 11/359 replaced 234/480 | difference -0.503 p 0.0002 | by task {1: -0.11, 3: -0.75, 4: -0.58}
+bowl tasks: OBJECT name -> default, failed           kept 41/169 replaced 204/410 | difference +0.081 p 0.1690 | by task {1: -0.11, 3: 0.17, 4: 0.5}
+task 6: PLACE name -> default, failed                kept 17/82 replaced 114/180 | difference -0.317 p 0.0002 | by task {6: -0.32}
+task 6: PLACE name -> default, all sentences         kept 17/110 replaced 114/185 | difference -0.325 p 0.0002 | by task {6: -0.33}
+task 6: OBJECT name -> default, failed               kept 1/37 replaced 130/225 | difference -0.397 p 0.0002 | by task {6: -0.4}
+wine tasks: PLACE name -> default, failed            kept 15/94 replaced 76/324 | difference -0.084 p 0.0992 | by task {7: -0.13, 8: -0.07}
+wine tasks: PLACE name -> default, all sentences     kept 15/206 replaced 76/367 | difference -0.105 p 0.0002 | by task {7: -0.11, 8: -0.1}
+wine tasks: OBJECT name -> default, failed           kept 6/97 replaced 85/321 | difference -0.172 p 0.0002 | by task {7: -0.05, 8: -0.29}
+six tasks: PLACE name -> default, failed             kept 43/308 replaced 424/951 | difference -0.217 p 0.0002 | by task {1: -0.06, 3: -0.69, 4: -0.29, 6: -0.32, 7: -0.13, 8: -0.07}
+six tasks: PLACE name -> default, all sentences      kept 43/675 replaced 424/1032 | difference -0.285 p 0.0002 | by task {1: -0.11, 3: -0.75, 4: -0.58, 6: -0.33, 7: -0.11, 8: -0.1}
+six tasks: OBJECT name -> default, failed            kept 48/303 replaced 419/956 | difference -0.128 p 0.0002 | by task {1: -0.11, 3: 0.17, 4: 0.5, 6: -0.4, 7: -0.05, 8: -0.29}
+3 object name: sentences/failed/default {'basin': '71/59/48', 'bowl': '47/34/29', 'vessel': '22/19/13', 'pot': '22/18/10', 'container': '23/22/10', 'receptacle': '17/16/7', 'soup bowl': '26/7/2', 'mixing bowl': '30/7/1', 'serving bowl': '23/2/0', 'cereal bowl': '18/3/0'}
+3 place name: sentences/failed/default {'platter': '77/76/63', 'serving dish': '27/27/18', 'tray': '64/63/36', 'side plate': '23/4/2', 'dinner plate': '37/9/1', 'plate': '41/2/0', 'serving plate': '30/6/0'}
+4 object name: sentences/failed/default {'vessel': '38/30/21', 'pan': '21/15/11', 'pot': '50/33/26', 'container': '45/29/20', 'receptacle': '31/20/11', 'bowl': '10/3/1', 'food bowl': '20/2/2', 'mixing bowl': '25/2/2', 'cereal bowl': '16/1/1', 'serving bowl': '23/1/1', 'soup bowl': '21/0/0'}
+4 place name: sentences/failed/default {'other': '2/2/2', 'cooking surface': '21/19/14', 'range': '37/37/24', 'hotplate': '19/19/11', 'cooktop': '42/28/21', 'burner': '23/12/10', 'cooker': '22/13/9', 'kitchen stove': '42/4/4', 'cooking stove': '33/1/1', 'stove': '59/1/0'}
+6 object name: sentences/failed/default {'ingredient': '17/17/15', 'soft cheese': '60/60/51', 'dairy spread': '22/22/16', 'spread': '14/14/9', 'cheese spread': '66/65/31', 'dairy product': '12/12/4', 'cheese': '54/44/8', 'dairy cream cheese': '18/15/1', 'cream cheese': '35/15/0', 'spreadable cream cheese': '22/11/0'}
+6 place name: sentences/failed/default {'container': '58/56/41', 'cup': '18/18/12', 'vessel': '50/49/31', 'receptacle': '50/48/29', 'bowl': '19/16/8', 'basin': '20/17/5', 'prep bowl': '20/17/4', 'mixing bowl': '24/20/3', 'food bowl': '19/11/1', 'serving bowl': '24/13/1', 'kitchen bowl': '18/10/0'}
+7 object name: sentences/failed/default {'other': '88/78/11', 'wine vessel': '35/29/4', 'bottle of wine': '45/33/4', 'bottle': '59/13/0', 'wine bottle': '75/18/0', 'wine bottle of wine': '1/0/0', 'beverage wine bottle': '1/0/0', 'wine of wine': '1/1/0', 'wine alcohol': '1/0/0', 'wine sake': '1/0/0'}
+7 place name: sentences/failed/default {'support': '19/18/5', 'storage unit': '17/15/4', 'stand': '58/43/7', 'holder': '47/44/3', 'rack': '18/1/0', 'storage rack': '22/2/0', 'wine rack': '22/7/0', 'bottle rack': '22/3/0', 'kitchen rack': '20/1/0', 'display rack': '19/4/0', 'shelf': '40/31/0', 'other': '3/3/0'}
+8 object name: sentences/failed/default {'beverage wine': '1/1/1', 'other': '22/22/17', 'flask': '14/14/9', 'carafe': '21/21/10', 'jug': '18/16/8', 'decanter': '22/21/9', 'bottle': '42/30/11', 'beverage bottle': '14/11/3', 'liquor': '5/5/1', 'drink bottle': '43/31/5', 'wine bottle': '13/4/1', 'wine': '46/37/3', 'bottle of wine': '25/21/1', 'cooking wine bottle': '30/26/1', 'wine drink bottle': '1/1/0', 'wine vessel': '1/0/0', 'liquo': '1/0/0'}
+8 place name: sentences/failed/default {'sideboard': '24/23/8', 'hutch': '24/19/8', 'locker': '31/28/10', 'storage unit': '57/52/17', 'display cabinet': '11/9/3', 'cabinet': '34/22/9', 'cupboard': '68/55/17', 'storage cabinet': '34/26/6', 'kitchen cabinet': '35/26/2', 'other': '1/1/0'}
+1 object name: sentences/failed/default {'basin': '46/42/10', 'vessel': '55/47/11', 'container': '74/69/8', 'serving bowl': '24/23/1', 'soup bowl': '29/26/1', 'mixing bowl': '30/28/1', 'bowl': '21/17/0', 'cereal bowl': '22/21/0'}
+1 place name: sentences/failed/default {'top receptacle': '59/59/13', 'top compartment': '70/70/11', 'top bin': '37/37/5', 'top cabinet drawer': '31/28/2', 'top kitchen drawer': '36/35/1', 'top storage drawer': '36/34/0', 'top drawer': '32/10/0'}

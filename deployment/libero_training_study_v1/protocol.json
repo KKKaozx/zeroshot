@@ -1,0 +1,94 @@
+{
+ "format": "libero-training-study-protocol-v1",
+ "date": "2026-12-26",
+ "purpose": "Wording study (2x2 training sentences) and bowl arm (sampling frequency); target-supervised, not zero-shot",
+ "plan": "docs/TRAINING_STUDY_PROTOCOL_20261225_en.md + docs/TRAINING_STUDY_NOTE_20261226_zh.md",
+ "suites": [
+  "libero_goal"
+ ],
+ "conditions": {
+  "exclusive_same": "original + 5 training sentences of set exclusive_same, uniform choice, original actions",
+  "exclusive_own": "original + 5 training sentences of set exclusive_own, uniform choice, original actions",
+  "shared_same": "original + 5 training sentences of set shared_same, uniform choice, original actions",
+  "shared_own": "original + 5 training sentences of set shared_own, uniform choice, original actions",
+  "bowl_less": "original instruction; frames of the four bowl tasks drawn with weight 1/4",
+  "stove_more": "original instruction; frames of turn on the stove drawn with weight 4"
+ },
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51
+ ],
+ "pairing": "same seed = same initial weights, noise and base batch plan as the old none models; wording sets share frames and sentence slot; weighted arms change only the frames that must change (maximal coupling)",
+ "updates": {
+  "libero_goal": 60000
+ },
+ "online_encoding_suites": [],
+ "feature_bank": "Spatial/Object/Goal: all DINO tokens encoded once per job, fp16 on the A40 (30-36 GiB). LIBERO-10: first 66,000 of 137,590 frames encoded once (about 32 GiB), the rest encoded on the fly each update (fp32 then fp16, same numerics)",
+ "demos_per_task": 50,
+ "all_demos_train": true,
+ "target_supervised": true,
+ "zero_shot": false,
+ "checkpoint": "policy_final.pt only; latest.pt every 5000 updates for resume, deleted after completion",
+ "model": {
+  "context_dim": 1024,
+  "text_dim": 768,
+  "adapter_layers": 8,
+  "attention_dim": 512,
+  "heads": 8,
+  "dropout": 0.1,
+  "down_dims": [
+   256,
+   512,
+   1024
+  ],
+  "step_embed_dim": 128
+ },
+ "inputs": "agentview_rgb raw OpenGL 128, flip once, 224 bilinear; CLIP text of the task instruction; 7 joints + 2 fingers standardised",
+ "action_contract": "native_osc_pose7_close_positive_20hz_v1",
+ "observation_alignment": "obs[i] is post action[i], so the first target is action[i+1]",
+ "chunk_size": 16,
+ "execute_before_reobserve": 4,
+ "batch_size": 16,
+ "optimizer": "Adam lr 1e-4, no decay, clip norm 1.0",
+ "dino_assets": "dinov2_large_frozen_assets_20261023",
+ "clip_assets": "baseline_setup/clip-vit-large-patch14-v1",
+ "local_dino_assets": "D:/ntu_related/dissertation/Zero_shot/baselines/dinov2_large_frozen_assets_20261023",
+ "local_clip_assets": "D:/ntu_related/dissertation/hf_cache/models--openai--clip-vit-large-patch14/snapshots/32bd64288804d66eefd0ccbe215aa642df71cc41",
+ "gpu_bank_frames": {},
+ "output_folder": "libero-training-study-v1",
+ "cluster_limits": "QOS msc: at most 5 submitted and 2 running jobs per user, 2 A40s, 40 GiB memory per A40",
+ "sampling_weights": {
+  "bowl_less": [
+   1,
+   0.25,
+   1,
+   0.25,
+   0.25,
+   0.25,
+   1,
+   1,
+   1,
+   1
+  ],
+  "stove_more": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   4
+  ]
+ }
+}

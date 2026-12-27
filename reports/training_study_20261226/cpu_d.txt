@@ -1,0 +1,7 @@
+JOB suite libero_goal  runs ['chk_paraphrase']  frames 400  updates per run 4  partly online False
+ENCODED in 13 s, GPU reserved 0.0 GiB
+RUN 28 chk_paraphrase  suite libero_goal  condition paraphrase  seed 45  frames 400  updates 4
+UPDATE 1 loss_last1000 0.4259  13.297 s/update  job elapsed 27 s  cf 0.000
+LIBERO_FOUR_CONDITIONS_COMPLETE {"execution_complete": true, "run": {"index": 28, "suite": "libero_goal", "condition": "paraphrase", "seed": 45, "name": "chk_paraphrase"}, "optimizer_updates": 4, "frames": 400, "batch": 16, "online_encoding": false, "gpu_bank_frames": 400, "p_counterfactual": 0.2, "counts": {"samples": 64, "counterfactual": 0, "paraphrase_choice": [11, 17, 11, 5, 10, 10]}, "counterfactual_fraction": 0.0, "job_encode_seconds": 13.187999999999874, "seconds_per_update": 13.043000000000006, "run_seconds": 52.922000000000025, "peak_reserved_gib": 0.0, "plan_sha256": "9210049fb472bb0448fa669ec73e55cb5bed701c6588d57ab96dd48a0f343baf", "smoke": true, "slurm_job": null, "policy_sha256": "52ca35519ce845918f97f278287a5667f54f301cce062ebb02fbc1bb7862afd7"}
+JOB DONE: 1 runs in 67 s
+RESULT old paraphrase a2efa3873572158b language 290f11fd89e2 (10, 21, 768) sentences [] None

@@ -1,0 +1,172 @@
+{
+ "policy": "/projects/Zeroshot/runs/libero-4cond-v1/libero_goal_none_s46/policy_final.pt",
+ "policy_sha256": "49db2aa73c4b1d2a2796903e500f08f593e9fd6971c86bd74316f333ff8e1680",
+ "run_info": {
+  "index": 2,
+  "suite": "libero_goal",
+  "condition": "none",
+  "seed": 46,
+  "name": "libero_goal_none_s46"
+ },
+ "update": 60000,
+ "suite": "libero_goal",
+ "episode_rule": "original on states 0-49; each of the 5 held-out wordings on the same states 0-24",
+ "max_ticks": 300,
+ "settle_ticks": 10,
+ "execute_per_sample": 4,
+ "parallel": 20,
+ "smoke": false,
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "egl",
+ "run": "libero_goal_none_s46",
+ "tasks_done": 10,
+ "complete": true,
+ "original_rate": 0.328,
+ "original_trials": 500,
+ "original_rate_states_0_24": 0.332,
+ "paraphrase_rate": 0.192,
+ "paraphrase_trials": 1250,
+ "goal_check_mismatches": 0,
+ "per_task": [
+  {
+   "task_id": 0,
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "original_rate": 0.34,
+   "original_rate_states_0_24": 0.32,
+   "paraphrase_rate": 0.376,
+   "per_wording": [
+    0.24,
+    0.36,
+    0.48,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "task_id": 1,
+   "task": "open_the_top_drawer_and_put_the_bowl_inside",
+   "original_rate": 0.0,
+   "original_rate_states_0_24": 0.0,
+   "paraphrase_rate": 0.0,
+   "per_wording": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "task_id": 2,
+   "task": "push_the_plate_to_the_front_of_the_stove",
+   "original_rate": 0.18,
+   "original_rate_states_0_24": 0.12,
+   "paraphrase_rate": 0.088,
+   "per_wording": [
+    0.08,
+    0.08,
+    0.08,
+    0.04,
+    0.16
+   ]
+  },
+  {
+   "task_id": 3,
+   "task": "put_the_bowl_on_the_plate",
+   "original_rate": 0.52,
+   "original_rate_states_0_24": 0.48,
+   "paraphrase_rate": 0.288,
+   "per_wording": [
+    0.24,
+    0.36,
+    0.0,
+    0.44,
+    0.4
+   ]
+  },
+  {
+   "task_id": 4,
+   "task": "put_the_bowl_on_the_stove",
+   "original_rate": 0.6,
+   "original_rate_states_0_24": 0.72,
+   "paraphrase_rate": 0.448,
+   "per_wording": [
+    0.0,
+    0.68,
+    0.52,
+    0.64,
+    0.4
+   ]
+  },
+  {
+   "task_id": 5,
+   "task": "put_the_bowl_on_top_of_the_cabinet",
+   "original_rate": 0.58,
+   "original_rate_states_0_24": 0.56,
+   "paraphrase_rate": 0.36,
+   "per_wording": [
+    0.36,
+    0.48,
+    0.4,
+    0.28,
+    0.28
+   ]
+  },
+  {
+   "task_id": 6,
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "original_rate": 0.14,
+   "original_rate_states_0_24": 0.12,
+   "paraphrase_rate": 0.112,
+   "per_wording": [
+    0.12,
+    0.12,
+    0.04,
+    0.08,
+    0.2
+   ]
+  },
+  {
+   "task_id": 7,
+   "task": "put_the_wine_bottle_on_the_rack",
+   "original_rate": 0.06,
+   "original_rate_states_0_24": 0.04,
+   "paraphrase_rate": 0.0,
+   "per_wording": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "task_id": 8,
+   "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+   "original_rate": 0.22,
+   "original_rate_states_0_24": 0.24,
+   "paraphrase_rate": 0.088,
+   "per_wording": [
+    0.08,
+    0.12,
+    0.08,
+    0.08,
+    0.08
+   ]
+  },
+  {
+   "task_id": 9,
+   "task": "turn_on_the_stove",
+   "original_rate": 0.64,
+   "original_rate_states_0_24": 0.72,
+   "paraphrase_rate": 0.16,
+   "per_wording": [
+    0.04,
+    0.32,
+    0.04,
+    0.16,
+    0.24
+   ]
+  }
+ ]
+}

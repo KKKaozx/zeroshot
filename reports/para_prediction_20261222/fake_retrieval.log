@@ -1,0 +1,6 @@
+results_fake_retrieval.json | eligible [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] | failed 2045 other 1725
+{'A': 0.741, 'A oov': 0.771, 'A trigram': 0.756, 'B': 0.942, 'C': 0.813, 'D': 0.748, 'Dmean': 0.748, 'E': 0.738, 'PRIDE': 0.772, 'own A': 0.775, 'own B': 0.908, 'own C': 0.824, 'own D': 0.773, 'own E': 0.753}
+neg {'A': 0.223, 'B': 0.709, 'C': 0.485, 'D': 0.334, 'E': 0.424}
+top1 {'A': 0.279, 'A oov': 0.279, 'A trigram': 0.317, 'B': 0.83, 'C': 0.328, 'D': 0.189, 'Dmean': 0.169, 'E': 0.18, 'most frequent wrong task': 0.214}
+{"applies (>=5 tasks)": true, "retrieval": {"AUC B >= 0.70": true, "AUC B above 0.5, p<0.05": true, "B negative in >= half": true, "B names task better than TF-IDF": true}, "late": {"B positive in >= 90%": false, "D-B >= 0.10": false, "D-B above 0, p<0.05": false}, "D better than E": {"failure": false, "task": false}}
+23 s

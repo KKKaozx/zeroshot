@@ -1,0 +1,22 @@
+{
+ "checkpoint": "D:\\ntu_related\\dissertation\\Zero_shot\\training_cache\\vla_adapter_ckpt\\LIBERO-Object-Pro",
+ "model_safetensors_sha256": "c83c07b9c1d4b527ba5d0f821b28c340c745f4aec282a4953511d494c536d604",
+ "action_head_sha256": "dd5642994a89f81dfe33cdca460479972548de8eaa26aacdbb3b0a7516b2d723",
+ "use_pro_version": true,
+ "unnorm_key": "libero_object_no_noops",
+ "suite": "libero_object",
+ "max_ticks": 280,
+ "settle_ticks": 10,
+ "execute_per_sample": 8,
+ "env_image_resolution": 256,
+ "env_seed": 0,
+ "smoke": false,
+ "modes": [
+  "wrong",
+  "empty"
+ ],
+ "episodes_per_mode": 50,
+ "wrong_instruction_rule": "task k gets the original instruction of task (k+1) mod 10 of the same suite",
+ "eval_texts_sha256": "f10af7e858816ab89f9a02cceb2f64cc088d843343a28965d3ee6b25c3c3d7b7",
+ "mujoco_gl": "glfw"
+}

@@ -1,0 +1,60 @@
+{
+ "requests": [
+  {
+   "text": "put the ketchup on the plate",
+   "goal": [
+    "on",
+    "ketchup_1",
+    "plate_1"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "dz": 0.02
+  },
+  {
+   "text": "put the ketchup on top of the cabinet",
+   "goal": [
+    "on",
+    "ketchup_1",
+    "white_cabinet_1_top_side"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "dz": 0.02
+  },
+  {
+   "text": "open the bottom drawer of the cabinet",
+   "goal": [
+    "open",
+    "white_cabinet_1_bottom_region"
+   ],
+   "trained_anywhere": true,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "joints": [
+    "white_cabinet_1_bottom_level"
+   ]
+  },
+  {
+   "text": "put the plate on top of the cabinet",
+   "goal": [
+    "on",
+    "plate_1",
+    "white_cabinet_1_top_side"
+   ],
+   "trained_anywhere": false,
+   "true_at_start": 0,
+   "held": 2,
+   "tries": 2,
+   "dz": 0.02
+  }
+ ],
+ "true_at_start": {
+  "KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet": []
+ }
+}

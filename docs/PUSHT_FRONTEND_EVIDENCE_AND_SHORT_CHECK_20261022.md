@@ -53,6 +53,6 @@
 - [原生与项目固定端点对照](PUSHT_FRONTEND_COMPARISON_215999_20261021.md)
 - [冻结空间读出分析](PUSHT_SPATIAL_217660_ANALYSIS_20261021.md)
 - [空间旁路关闭记录](PUSHT_SPATIAL_BYPASS_217820_RESULT_20261022.md)
-- [既有多层FiLM核对](TEACHER_EMAIL6_PRIORITIES_20261020.md)
+- 既有多层FiLM核对
 - 机器可读证据、源SHA与固定演示选择：`reports/pusht_frontend_evidence_review_20261022.json`。
 - 准备脚本：`scripts/prepare_pusht_evidence_review_20261022.py`；只读已有文件并输出方案，不加载模型。

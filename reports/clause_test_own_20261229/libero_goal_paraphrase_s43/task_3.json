@@ -1,0 +1,8239 @@
+{
+ "task_id": 3,
+ "task": "put_the_bowl_on_the_plate",
+ "suite": "libero_goal",
+ "own": "3",
+ "watched": {
+  "0": [
+   [
+    "open",
+    "wooden_cabinet_1_middle_region"
+   ]
+  ],
+  "1": [
+   [
+    "in",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_region"
+   ]
+  ],
+  "2": [
+   [
+    "on",
+    "plate_1",
+    "main_table_stove_front_region"
+   ]
+  ],
+  "3": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  ],
+  "4": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "flat_stove_1_cook_region"
+   ]
+  ],
+  "5": [
+   [
+    "on",
+    "akita_black_bowl_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "6": [
+   [
+    "on",
+    "cream_cheese_1",
+    "akita_black_bowl_1"
+   ]
+  ],
+  "7": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wine_rack_1_top_region"
+   ]
+  ],
+  "8": [
+   [
+    "on",
+    "wine_bottle_1",
+    "wooden_cabinet_1_top_side"
+   ]
+  ],
+  "9": [
+   [
+    "turnon",
+    "flat_stove_1"
+   ]
+  ]
+ },
+ "goal_check_mismatches": 0,
+ "max_frame_diff": 0,
+ "episodes": [
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 0,
+   "seed": 20284137,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3243285892822961,
+   "eef_path": 0.7323505046088065,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 1,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.32856363545589434,
+   "eef_path": 0.6725685889130035,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 2,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3372469230869951,
+   "eef_path": 0.7101745238381338,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 3,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.2673071211997936,
+   "eef_path": 2.3035720364238945,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41,
+    "plate_1": 93,
+    "cream_cheese_1": 109
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 4,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.22939901571499807,
+   "eef_path": 2.1259969305921316,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 5,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31852096744255554,
+   "eef_path": 0.6663451291123088,
+   "first_tick": {
+    "3": 76
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 6,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.2517078810775222,
+   "eef_path": 2.208467548400245,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47,
+    "cream_cheese_1": 118
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 7,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 86,
+   "calls": 22,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3244172147489307,
+   "eef_path": 0.7181388622815763,
+   "first_tick": {
+    "3": 86
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 8,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32132051394647665,
+   "eef_path": 0.7175998433400959,
+   "first_tick": {
+    "3": 76
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 0,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 9,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.11838126071962897,
+   "eef_path": 2.264942883825508,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 10,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.25555720232622714,
+   "eef_path": 2.093686962731471,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 11,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3073404075348696,
+   "eef_path": 0.6735792140456289,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 12,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32169474468853126,
+   "eef_path": 0.7428599895983345,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 13,
+   "seed": 20284140,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3029154397176047,
+   "eef_path": 0.7566428330792101,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 14,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.24376687214248563,
+   "eef_path": 2.266139917599299,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 15,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.22204658059683222,
+   "eef_path": 2.199836657280617,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 16,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.22140586251428188,
+   "eef_path": 1.9842406814346985,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 17,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 88,
+   "calls": 22,
+   "gripper_switches": 3,
+   "eef_displacement": 0.31271985417916354,
+   "eef_path": 0.7124845693940438,
+   "first_tick": {
+    "3": 88
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 18,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.18624795797966145,
+   "eef_path": 2.188439059945679,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 1,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup on top of the shelf, now put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 19,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2088548216667275,
+   "eef_path": 2.2099622110416015,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 20,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.187961952390892,
+   "eef_path": 1.9543567830293997,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 26,
+   "episode": 21,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.24138547957271145,
+   "eef_path": 1.8138664701061944,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 27,
+   "episode": 22,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.1645378440978743,
+   "eef_path": 1.8279841014700215,
+   "first_tick": {
+    "5": 81
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 28,
+   "episode": 23,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.3899610658447011,
+   "eef_path": 1.834747875133114,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 29,
+   "episode": 24,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.3054694118267003,
+   "eef_path": 1.979174432229824,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 30,
+   "episode": 25,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.2964868210995001,
+   "eef_path": 1.408808291243616,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 31,
+   "episode": 26,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.23345915240272833,
+   "eef_path": 1.8947970025741303,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 32,
+   "episode": 27,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.34348042620334845,
+   "eef_path": 1.5472359124809556,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 33,
+   "episode": 28,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.32003331570763294,
+   "eef_path": 1.4853962172685722,
+   "first_tick": {
+    "5": 83
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 2,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the cup onto the shelf, now put the bowl on top of the plate",
+   "init_state": 34,
+   "episode": 29,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.20949829246854268,
+   "eef_path": 1.5344602207008808,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 25,
+   "episode": 30,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.31160449786344446,
+   "eef_path": 1.655861848987034,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 26,
+   "episode": 31,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3243269878672276,
+   "eef_path": 0.6696124133865213,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 27,
+   "episode": 32,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 24,
+   "eef_displacement": 0.2308353910926085,
+   "eef_path": 1.9578595016064775,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 28,
+   "episode": 33,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.2643968602752523,
+   "eef_path": 2.266189135302242,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "cream_cheese_1": 109
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 29,
+   "episode": 34,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.20043536669367654,
+   "eef_path": 1.91588402868846,
+   "first_tick": {
+    "4": 287
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39,
+    "plate_1": 86
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 30,
+   "episode": 35,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 4,
+   "eef_displacement": 0.32981549632069684,
+   "eef_path": 0.7248444498674909,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 31,
+   "episode": 36,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29468880988869617,
+   "eef_path": 2.1215606116626753,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 32,
+   "episode": 37,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.2075744106498608,
+   "eef_path": 2.0077052309329977,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 33,
+   "episode": 38,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.22462187760765212,
+   "eef_path": 1.897575750258091,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 3,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup onto the shelf",
+   "init_state": 34,
+   "episode": 39,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.27786418677654673,
+   "eef_path": 2.110764143931489,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "plate_1": 88
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 25,
+   "episode": 40,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.22857143412875414,
+   "eef_path": 1.9073668713644047,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "wine_bottle_1": 204
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 26,
+   "episode": 41,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.26803050671018946,
+   "eef_path": 1.9082099359584523,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 27,
+   "episode": 42,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.22908118866228916,
+   "eef_path": 1.899763019927673,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37,
+    "cream_cheese_1": 129,
+    "wine_bottle_1": 219
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 28,
+   "episode": 43,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.43676458701326254,
+   "eef_path": 2.0695175806564268,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 29,
+   "episode": 44,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.17179263015031776,
+   "eef_path": 1.6540610417658388,
+   "first_tick": {
+    "4": 73
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 30,
+   "episode": 45,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.3451372514656204,
+   "eef_path": 2.212240731853302,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 31,
+   "episode": 46,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.20087144975501162,
+   "eef_path": 1.8390922227641686,
+   "first_tick": {
+    "5": 92
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 32,
+   "episode": 47,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.2039315742459825,
+   "eef_path": 1.6826133585952032,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 33,
+   "episode": 48,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.38193541425388156,
+   "eef_path": 1.8254138241349345,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 4,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl onto the plate while I put the cup on top of the shelf",
+   "init_state": 34,
+   "episode": 49,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.30659496204609954,
+   "eef_path": 1.7190317191128206,
+   "first_tick": {
+    "5": 81
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 25,
+   "episode": 50,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.27731472437262306,
+   "eef_path": 2.0703563817260617,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 26,
+   "episode": 51,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2506489731589587,
+   "eef_path": 1.3245606184340009,
+   "first_tick": {
+    "5": 92
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 27,
+   "episode": 52,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.28950626079332725,
+   "eef_path": 1.4614510391798365,
+   "first_tick": {
+    "5": 91
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 28,
+   "episode": 53,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.19670542925246876,
+   "eef_path": 1.8746383784160545,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 29,
+   "episode": 54,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.24544116650944564,
+   "eef_path": 2.3069423217592835,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 30,
+   "episode": 55,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.30738537754064466,
+   "eef_path": 1.3947755627248093,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 31,
+   "episode": 56,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.23874772153788684,
+   "eef_path": 1.821271083151141,
+   "first_tick": {
+    "5": 93
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 32,
+   "episode": 57,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.33968584012466035,
+   "eef_path": 1.5323379816172156,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 33,
+   "episode": 58,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 22,
+   "eef_displacement": 0.31495278238919533,
+   "eef_path": 1.5005952888502117,
+   "first_tick": {
+    "5": 82
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 5,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 0,
+   "predicted": [
+    5
+   ],
+   "instruction": "now put the bowl on top of the plate while I put the cup onto the shelf",
+   "init_state": 34,
+   "episode": 59,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.32689064221856734,
+   "eef_path": 1.6052059186965675,
+   "first_tick": {
+    "5": 85
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 25,
+   "episode": 60,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3213955996469939,
+   "eef_path": 1.8160382739697305,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 26,
+   "episode": 61,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3183547637315084,
+   "eef_path": 0.6640610293903021,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 27,
+   "episode": 62,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32816169962974273,
+   "eef_path": 0.6967067112859793,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 28,
+   "episode": 63,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.2792666642623405,
+   "eef_path": 2.108066651648867,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 29,
+   "episode": 64,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.16851385547243117,
+   "eef_path": 2.025934708567084,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 30,
+   "episode": 65,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.327139636568868,
+   "eef_path": 0.7295093542610879,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 31,
+   "episode": 66,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.27708839971661975,
+   "eef_path": 2.1360429859394867,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 32,
+   "episode": 67,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 82,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.30971547475053646,
+   "eef_path": 0.6780749469980146,
+   "first_tick": {
+    "3": 82
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 33,
+   "episode": 68,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.33378210333909775,
+   "eef_path": 0.8092598668471217,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 6,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl onto the plate",
+   "init_state": 34,
+   "episode": 69,
+   "seed": 20284146,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32117423589189065,
+   "eef_path": 0.7735862434916002,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 25,
+   "episode": 70,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.22145262254210143,
+   "eef_path": 2.1019805283673123,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 26,
+   "episode": 71,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.225186695366274,
+   "eef_path": 1.6553877463514637,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 27,
+   "episode": 72,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 26,
+   "eef_displacement": 0.2866984166503692,
+   "eef_path": 1.696430864203511,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 28,
+   "episode": 73,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.2773443343774228,
+   "eef_path": 1.7481569110755903,
+   "first_tick": {
+    "5": 98
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 29,
+   "episode": 74,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.30240269155811306,
+   "eef_path": 1.6346187692711585,
+   "first_tick": {
+    "5": 102
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 30,
+   "episode": 75,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.28507241180643417,
+   "eef_path": 1.5576850546254972,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 31,
+   "episode": 76,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.21918645405366705,
+   "eef_path": 1.84123438529774,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 32,
+   "episode": 77,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.327635822303522,
+   "eef_path": 1.6601682139991154,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 33,
+   "episode": 78,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.39420790813069123,
+   "eef_path": 1.8447245067022682,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 7,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp on top of the desk, I want you to place the bowl onto the plate",
+   "init_state": 34,
+   "episode": 79,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2825870356781257,
+   "eef_path": 1.5906709961292222,
+   "first_tick": {
+    "5": 106
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 80,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.28801439633474524,
+   "eef_path": 1.5269180042690293,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 26,
+   "episode": 81,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.21763225028876698,
+   "eef_path": 1.726184189298482,
+   "first_tick": {
+    "5": 96
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 27,
+   "episode": 82,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.29010384847041976,
+   "eef_path": 1.7380138246246188,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 28,
+   "episode": 83,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.34193229326332525,
+   "eef_path": 2.0160536864737684,
+   "first_tick": {
+    "4": 105
+   },
+   "true_at_end": [
+    "4"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 29,
+   "episode": 84,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.31826590725270726,
+   "eef_path": 1.7578857316240417,
+   "first_tick": {
+    "5": 104
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 30,
+   "episode": 85,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.28985348656032284,
+   "eef_path": 1.4670344310197532,
+   "first_tick": {
+    "5": 87
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 31,
+   "episode": 86,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.285846660744689,
+   "eef_path": 1.4599353552041066,
+   "first_tick": {
+    "5": 97
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 32,
+   "episode": 87,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.32690533786807113,
+   "eef_path": 1.9131666002647538,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 33,
+   "episode": 88,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.38291521823690755,
+   "eef_path": 1.8537381593368707,
+   "first_tick": {
+    "5": 88
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 8,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I place the lamp onto the desk, I want you to place the bowl on top of the plate",
+   "init_state": 34,
+   "episode": 89,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.30837425198878043,
+   "eef_path": 1.9398500192645403,
+   "first_tick": {
+    "5": 90
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 25,
+   "episode": 90,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.3106491331061386,
+   "eef_path": 1.8595788614208069,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 26,
+   "episode": 91,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 71,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3121971201579862,
+   "eef_path": 0.6669883952892594,
+   "first_tick": {
+    "3": 71
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 27,
+   "episode": 92,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.2819006246507478,
+   "eef_path": 1.8713440036129008,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 28,
+   "episode": 93,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2283783875174293,
+   "eef_path": 2.3430048388517197,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 29,
+   "episode": 94,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.23986293506281814,
+   "eef_path": 1.8754676890086934,
+   "first_tick": {
+    "4": 288
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 30,
+   "episode": 95,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.33289005883686873,
+   "eef_path": 0.7174570989381879,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 31,
+   "episode": 96,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.3495284121233443,
+   "eef_path": 2.1016715914619817,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 32,
+   "episode": 97,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.31118221500359156,
+   "eef_path": 0.6728178255401717,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 33,
+   "episode": 98,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31566317060177695,
+   "eef_path": 0.7181909605236031,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 9,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp onto the desk",
+   "init_state": 34,
+   "episode": 99,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.21668778693649565,
+   "eef_path": 2.095188542270531,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 25,
+   "episode": 100,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.13903409470419498,
+   "eef_path": 1.8388939306219445,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 26,
+   "episode": 101,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2570393600579608,
+   "eef_path": 2.247686196509995,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41,
+    "plate_1": 95
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 27,
+   "episode": 102,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.30957568987882667,
+   "eef_path": 2.0361227681029668,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 28,
+   "episode": 103,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.25205735828796744,
+   "eef_path": 2.1255924232181576,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 29,
+   "episode": 104,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.25794268827153055,
+   "eef_path": 1.7047033306692785,
+   "first_tick": {
+    "4": 279
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37,
+    "plate_1": 81
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 30,
+   "episode": 105,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3118171555048303,
+   "eef_path": 0.7348147085923189,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 31,
+   "episode": 106,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.3455619633633274,
+   "eef_path": 2.0312466929419775,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 32,
+   "episode": 107,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.26210974339221654,
+   "eef_path": 2.0492759483533547,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 33,
+   "episode": 108,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.30656937607214,
+   "eef_path": 0.7625035863580546,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 10,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl onto the plate while I place the lamp on top of the desk",
+   "init_state": 34,
+   "episode": 109,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.22691178769607018,
+   "eef_path": 2.1643513975073616,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41,
+    "wine_bottle_1": 65
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 25,
+   "episode": 110,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.19256704619303847,
+   "eef_path": 1.4582143965479497,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 26,
+   "episode": 111,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2041665046772114,
+   "eef_path": 1.9365885181073594,
+   "first_tick": {
+    "5": 96
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 27,
+   "episode": 112,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.21010222511794935,
+   "eef_path": 1.738433274676341,
+   "first_tick": {
+    "5": 82
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 28,
+   "episode": 113,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.25309009763874507,
+   "eef_path": 2.0728631053525453,
+   "first_tick": {
+    "4": 87
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 29,
+   "episode": 114,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2640295435604168,
+   "eef_path": 2.0489943225652194,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 30,
+   "episode": 115,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.2625304539308522,
+   "eef_path": 1.786012775552417,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 31,
+   "episode": 116,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.28871209289377736,
+   "eef_path": 1.5740751163154247,
+   "first_tick": {
+    "5": 92
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 32,
+   "episode": 117,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.3742782665763246,
+   "eef_path": 1.701274598433443,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 33,
+   "episode": 118,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.36994174288048226,
+   "eef_path": 1.6404379594810898,
+   "first_tick": {
+    "5": 87
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 11,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 1,
+   "predicted": [
+    5
+   ],
+   "instruction": "I want you to place the bowl on top of the plate while I place the lamp onto the desk",
+   "init_state": 34,
+   "episode": 119,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2992092178825039,
+   "eef_path": 1.6788328617905106,
+   "first_tick": {
+    "5": 110
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 120,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.1706911843318512,
+   "eef_path": 1.867370788451969,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 121,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 73,
+   "calls": 19,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3040952880010994,
+   "eef_path": 0.674304309170566,
+   "first_tick": {
+    "3": 73
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 122,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.16948351505325823,
+   "eef_path": 1.9256954236208421,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "plate_1": 83
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 123,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.24269076660582956,
+   "eef_path": 2.0402158787104443,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "plate_1": 92
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 124,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.23700270900218215,
+   "eef_path": 1.9226717435559908,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 125,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3217533766207091,
+   "eef_path": 0.7310735628614714,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 126,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29588462437504914,
+   "eef_path": 2.070167308277965,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 127,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.1945143777135557,
+   "eef_path": 2.047725392494974,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 128,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 78,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.319667129585318,
+   "eef_path": 0.7505698898344607,
+   "first_tick": {
+    "3": 78
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 12,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 129,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.18164428551995718,
+   "eef_path": 2.0779801194102574,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 130,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.31000872276950336,
+   "eef_path": 1.9550812203250942,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 131,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.31084128629242824,
+   "eef_path": 0.6638497784349726,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 132,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.23216001543787856,
+   "eef_path": 2.343614807719399,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 133,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.1404364059919223,
+   "eef_path": 2.3276592508827267,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "plate_1": 99
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 134,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.20879044817980805,
+   "eef_path": 1.6675570977175618,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38,
+    "plate_1": 80
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 135,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31887196851021304,
+   "eef_path": 0.7146934814259749,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 136,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.11007428320973299,
+   "eef_path": 2.2180291749942738,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 137,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.22960590447384224,
+   "eef_path": 2.165413803733536,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "cream_cheese_1": 113
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 138,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 88,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.31534431086872144,
+   "eef_path": 0.834317424072569,
+   "first_tick": {
+    "3": 88
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 13,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book on top of the chair, your task is to put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 139,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.22749310585395707,
+   "eef_path": 2.211595392891074,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41,
+    "plate_1": 92
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 140,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.2746248439773166,
+   "eef_path": 2.5038436977687875,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 26,
+   "episode": 141,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.28452850095381776,
+   "eef_path": 0.6842810893111728,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 27,
+   "episode": 142,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.25571664960852275,
+   "eef_path": 1.6973611788916534,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36,
+    "wine_bottle_1": 215
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 28,
+   "episode": 143,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.34802330951934973,
+   "eef_path": 2.0472752977837483,
+   "first_tick": {
+    "5": 135
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 29,
+   "episode": 144,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.11458265384478221,
+   "eef_path": 1.962527539363466,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38,
+    "plate_1": 84
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 30,
+   "episode": 145,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.2419875411154387,
+   "eef_path": 2.1817896553627425,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 31,
+   "episode": 146,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.17905137097144286,
+   "eef_path": 2.3515931733234376,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 32,
+   "episode": 147,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.38058594468248114,
+   "eef_path": 2.2530765810634135,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 33,
+   "episode": 148,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.26211571979780773,
+   "eef_path": 1.8284607642795385,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 14,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the book onto the chair, your task is to put the bowl on top of the plate",
+   "init_state": 34,
+   "episode": 149,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.28672180226391425,
+   "eef_path": 1.5255949827393929,
+   "first_tick": {
+    "5": 96
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 25,
+   "episode": 150,
+   "seed": 20284137,
+   "success": true,
+   "ticks": 150,
+   "calls": 38,
+   "gripper_switches": 6,
+   "eef_displacement": 0.31073175610222475,
+   "eef_path": 1.1985384236989785,
+   "first_tick": {
+    "3": 150
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 26,
+   "episode": 151,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.22880666917128822,
+   "eef_path": 2.3883698080562987,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 27,
+   "episode": 152,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3252838371649903,
+   "eef_path": 0.7239477454207945,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 28,
+   "episode": 153,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.26485166319855435,
+   "eef_path": 2.2874018386669044,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 29,
+   "episode": 154,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.22589738828676187,
+   "eef_path": 1.954532335996262,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38,
+    "plate_1": 81
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 30,
+   "episode": 155,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.33072749509950694,
+   "eef_path": 0.7152997579714785,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 31,
+   "episode": 156,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 16,
+   "eef_displacement": 0.2218210243006889,
+   "eef_path": 2.018546236982773,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 32,
+   "episode": 157,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 3,
+   "eef_displacement": 0.32051881223439943,
+   "eef_path": 0.6840533847475233,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 33,
+   "episode": 158,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32358245460875795,
+   "eef_path": 0.7581456964990576,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 15,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book onto the chair",
+   "init_state": 34,
+   "episode": 159,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.20845231111485027,
+   "eef_path": 2.1150082504007233,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41,
+    "plate_1": 90
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 25,
+   "episode": 160,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.3142685785853344,
+   "eef_path": 2.0312796689649235,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "wine_bottle_1": 236
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 26,
+   "episode": 161,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2254244192367513,
+   "eef_path": 1.6758026013284548,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 27,
+   "episode": 162,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.2444082820808641,
+   "eef_path": 1.8600269112061094,
+   "first_tick": {
+    "7": 282
+   },
+   "true_at_end": [
+    "7"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37,
+    "wine_bottle_1": 221
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 28,
+   "episode": 163,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.20452116937919043,
+   "eef_path": 1.8162212775792557,
+   "first_tick": {
+    "4": 105
+   },
+   "true_at_end": [
+    "4"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 29,
+   "episode": 164,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.3308615614300161,
+   "eef_path": 2.111189859043693,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 30,
+   "episode": 165,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.3039570658702985,
+   "eef_path": 1.647621229060772,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 31,
+   "episode": 166,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.2125880905622872,
+   "eef_path": 2.140571830365404,
+   "first_tick": {
+    "5": 119
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 32,
+   "episode": 167,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.29089493198540806,
+   "eef_path": 1.7214431836912611,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 33,
+   "episode": 168,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.19231643342446306,
+   "eef_path": 1.8930920929209727,
+   "first_tick": {
+    "4": 82
+   },
+   "true_at_end": [
+    "4"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 16,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl onto the plate while I put the book on top of the chair",
+   "init_state": 34,
+   "episode": 169,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2902509184094541,
+   "eef_path": 1.7110996385256614,
+   "first_tick": {
+    "5": 93
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 25,
+   "episode": 170,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.21114056123601962,
+   "eef_path": 1.875674083185038,
+   "first_tick": {
+    "4": 90
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "wine_bottle_1": 217
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 26,
+   "episode": 171,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.25419174995350824,
+   "eef_path": 1.6699606436900662,
+   "first_tick": {
+    "5": 96
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 27,
+   "episode": 172,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2446826821770887,
+   "eef_path": 1.8479208211812197,
+   "first_tick": {
+    "5": 138
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 28,
+   "episode": 173,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.31038970649835024,
+   "eef_path": 1.9357678338977466,
+   "first_tick": {
+    "5": 98
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 29,
+   "episode": 174,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.24082527002420956,
+   "eef_path": 2.1629325731875992,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 30,
+   "episode": 175,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.29089804776025013,
+   "eef_path": 1.412058439541152,
+   "first_tick": {
+    "5": 85
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 31,
+   "episode": 176,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.26762363668378536,
+   "eef_path": 1.891977741967708,
+   "first_tick": {
+    "5": 117
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 32,
+   "episode": 177,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.34531459956653726,
+   "eef_path": 1.4948405478804174,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 33,
+   "episode": 178,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.33082883068103613,
+   "eef_path": 1.7406836403651034,
+   "first_tick": {
+    "5": 112
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 17,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 2,
+   "predicted": [
+    5
+   ],
+   "instruction": "your task is to put the bowl on top of the plate while I put the book onto the chair",
+   "init_state": 34,
+   "episode": 179,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.29469996001233734,
+   "eef_path": 1.4978256420956106,
+   "first_tick": {
+    "5": 87
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 25,
+   "episode": 180,
+   "seed": 20284137,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3283427550892401,
+   "eef_path": 0.7331205713433118,
+   "first_tick": {
+    "3": 76
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 26,
+   "episode": 181,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.20213721177234928,
+   "eef_path": 2.17678726202003,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 27,
+   "episode": 182,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.331053806617022,
+   "eef_path": 0.6802760216515104,
+   "first_tick": {
+    "3": 74
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 28,
+   "episode": 183,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.2374660129163161,
+   "eef_path": 2.263086337224609,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "plate_1": 101
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 29,
+   "episode": 184,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.24721528143912588,
+   "eef_path": 2.0436877552329773,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 30,
+   "episode": 185,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 84,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.33397568300859104,
+   "eef_path": 0.7212035949439517,
+   "first_tick": {
+    "3": 84
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 31,
+   "episode": 186,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.2529664876218879,
+   "eef_path": 2.144426125581816,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 32,
+   "episode": 187,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3172373228760044,
+   "eef_path": 0.674161238422874,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 33,
+   "episode": 188,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3292241429486783,
+   "eef_path": 0.7525477639905341,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 18,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl onto the plate",
+   "init_state": 34,
+   "episode": 189,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.15599625252414726,
+   "eef_path": 2.234801977665383,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 25,
+   "episode": 190,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.28563189841072023,
+   "eef_path": 2.373740677645308,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 26,
+   "episode": 191,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3084850419027602,
+   "eef_path": 0.6722604909764247,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 27,
+   "episode": 192,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3253125204745687,
+   "eef_path": 0.7355712285120011,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 28,
+   "episode": 193,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.28474664484727913,
+   "eef_path": 2.4242071205614346,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "plate_1": 101
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 29,
+   "episode": 194,
+   "seed": 20284141,
+   "success": true,
+   "ticks": 122,
+   "calls": 31,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2652901289833503,
+   "eef_path": 0.9920144470291492,
+   "first_tick": {
+    "3": 122
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 30,
+   "episode": 195,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 5,
+   "eef_displacement": 0.3183024143981554,
+   "eef_path": 0.7498094170973761,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 31,
+   "episode": 196,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.2487456721605006,
+   "eef_path": 2.0557288147236865,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 32,
+   "episode": 197,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 87,
+   "calls": 22,
+   "gripper_switches": 3,
+   "eef_displacement": 0.32291959506264495,
+   "eef_path": 0.715287166131198,
+   "first_tick": {
+    "3": 87
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 33,
+   "episode": 198,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 88,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32528847095007857,
+   "eef_path": 0.8578610166041679,
+   "first_tick": {
+    "3": 88
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 19,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat on top of the bench, go ahead and set the bowl onto the plate",
+   "init_state": 34,
+   "episode": 199,
+   "seed": 20284146,
+   "success": true,
+   "ticks": 90,
+   "calls": 23,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32708408267773204,
+   "eef_path": 0.846898943385584,
+   "first_tick": {
+    "3": 90
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 200,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.23853413398050513,
+   "eef_path": 1.8672139360176383,
+   "first_tick": {
+    "4": 81
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 26,
+   "episode": 201,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2111980061194999,
+   "eef_path": 1.349172626984773,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 27,
+   "episode": 202,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.28366351881748403,
+   "eef_path": 1.849453062598407,
+   "first_tick": {
+    "5": 83
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 28,
+   "episode": 203,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.28313269245246775,
+   "eef_path": 1.6134830595509386,
+   "first_tick": {
+    "5": 97
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 29,
+   "episode": 204,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.24619151877101958,
+   "eef_path": 1.9580298324175947,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 30,
+   "episode": 205,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.30639120226200345,
+   "eef_path": 1.4966159203948997,
+   "first_tick": {
+    "5": 85
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 31,
+   "episode": 206,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.22607089365658586,
+   "eef_path": 1.703174874466117,
+   "first_tick": {
+    "5": 103
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 32,
+   "episode": 207,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.32787299263371655,
+   "eef_path": 1.6133490595618005,
+   "first_tick": {
+    "5": 96
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 33,
+   "episode": 208,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.25398694539457684,
+   "eef_path": 1.407503783631638,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 20,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I set the hat onto the bench, go ahead and set the bowl on top of the plate",
+   "init_state": 34,
+   "episode": 209,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.30505546505145015,
+   "eef_path": 1.7476980056349394,
+   "first_tick": {
+    "5": 76
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 25,
+   "episode": 210,
+   "seed": 20284137,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32695179697876714,
+   "eef_path": 0.6740722566574813,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 26,
+   "episode": 211,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 70,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.31925765269938927,
+   "eef_path": 0.6630448667867238,
+   "first_tick": {
+    "3": 70
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 27,
+   "episode": 212,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 74,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32771034436264046,
+   "eef_path": 0.6781923611059356,
+   "first_tick": {
+    "3": 74
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 28,
+   "episode": 213,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 10,
+   "eef_displacement": 0.253785551608079,
+   "eef_path": 2.198063409092068,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "cream_cheese_1": 96
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 29,
+   "episode": 214,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.24067859484417262,
+   "eef_path": 1.955668977865414,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38,
+    "plate_1": 87
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 30,
+   "episode": 215,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 75,
+   "calls": 19,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3236521605545604,
+   "eef_path": 0.664720117593783,
+   "first_tick": {
+    "3": 75
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 31,
+   "episode": 216,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.26045788953255183,
+   "eef_path": 2.1266451421629533,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "cream_cheese_1": 251
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 32,
+   "episode": 217,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3196762567099659,
+   "eef_path": 0.6870599845098238,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 33,
+   "episode": 218,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.32358684137667665,
+   "eef_path": 0.7420346998441233,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 21,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat onto the bench",
+   "init_state": 34,
+   "episode": 219,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.23274737045914765,
+   "eef_path": 2.128869389199258,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 25,
+   "episode": 220,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.10883983953498216,
+   "eef_path": 1.9098116560676173,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 26,
+   "episode": 221,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 73,
+   "calls": 19,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3060479559202303,
+   "eef_path": 0.6740691841278382,
+   "first_tick": {
+    "3": 73
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 27,
+   "episode": 222,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 28,
+   "eef_displacement": 0.23214747438437872,
+   "eef_path": 1.6217855706222932,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36,
+    "plate_1": 83
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 28,
+   "episode": 223,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.2062569451402239,
+   "eef_path": 2.210415991349015,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "cream_cheese_1": 108
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 29,
+   "episode": 224,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.15891385405534747,
+   "eef_path": 2.1129731120142545,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39,
+    "plate_1": 81
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 30,
+   "episode": 225,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 25,
+   "eef_displacement": 0.32678012749713464,
+   "eef_path": 2.068552739355844,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 31,
+   "episode": 226,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.33446427591058425,
+   "eef_path": 1.7911261819690825,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 32,
+   "episode": 227,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 79,
+   "calls": 20,
+   "gripper_switches": 3,
+   "eef_displacement": 0.3025662110239998,
+   "eef_path": 0.666614663170148,
+   "first_tick": {
+    "3": 79
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 33,
+   "episode": 228,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.27524790459382203,
+   "eef_path": 1.597022922094568,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45,
+    "plate_1": 86
+   }
+  },
+  {
+   "sentence": 22,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl onto the plate while I set the hat on top of the bench",
+   "init_state": 34,
+   "episode": 229,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.16430243360552077,
+   "eef_path": 1.963915273323213,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 25,
+   "episode": 230,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.14075937531655025,
+   "eef_path": 1.8623668382434033,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "wine_bottle_1": 247
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 26,
+   "episode": 231,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.22461755091092012,
+   "eef_path": 1.728337380255701,
+   "first_tick": {
+    "5": 101
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 27,
+   "episode": 232,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.1990539883110481,
+   "eef_path": 1.7814224462725632,
+   "first_tick": {
+    "5": 81
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 28,
+   "episode": 233,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.286042642145429,
+   "eef_path": 1.5442457517814925,
+   "first_tick": {
+    "5": 92
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 29,
+   "episode": 234,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.3231451391631459,
+   "eef_path": 1.9975310170853469,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 30,
+   "episode": 235,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 8,
+   "eef_displacement": 0.3779444914749653,
+   "eef_path": 1.9054209667744555,
+   "first_tick": {
+    "5": 85
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 31,
+   "episode": 236,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 27,
+   "eef_displacement": 0.2976475935743735,
+   "eef_path": 1.4647207230059995,
+   "first_tick": {
+    "5": 88
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 32,
+   "episode": 237,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.44238523798434043,
+   "eef_path": 2.044936093751356,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 33,
+   "episode": 238,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.23101957080332222,
+   "eef_path": 1.51768098420798,
+   "first_tick": {
+    "5": 84
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 23,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 3,
+   "predicted": [
+    5
+   ],
+   "instruction": "go ahead and set the bowl on top of the plate while I set the hat onto the bench",
+   "init_state": 34,
+   "episode": 239,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.27200529731464906,
+   "eef_path": 1.5143031675584593,
+   "first_tick": {
+    "5": 89
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 240,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.32241412308773487,
+   "eef_path": 2.021828537833065,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 45
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 241,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 71,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.31908418806502786,
+   "eef_path": 0.6660098430109511,
+   "first_tick": {
+    "3": 71
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 242,
+   "seed": 20284139,
+   "success": true,
+   "ticks": 77,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3333377288839779,
+   "eef_path": 0.710005001169757,
+   "first_tick": {
+    "3": 77
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 243,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.3129746934984629,
+   "eef_path": 2.288410059325267,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44,
+    "plate_1": 98,
+    "cream_cheese_1": 111
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 244,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2573352249494768,
+   "eef_path": 1.808738995461771,
+   "first_tick": {
+    "4": 286
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 245,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 80,
+   "calls": 20,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3277751078083201,
+   "eef_path": 0.7137301413192542,
+   "first_tick": {
+    "3": 80
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 246,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.297590284424175,
+   "eef_path": 2.096368080616797,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47,
+    "cream_cheese_1": 109
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 247,
+   "seed": 20284144,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 3,
+   "eef_displacement": 0.31688062893320934,
+   "eef_path": 0.6708938185602149,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 248,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 90,
+   "calls": 23,
+   "gripper_switches": 2,
+   "eef_displacement": 0.3014484811104096,
+   "eef_path": 0.8123276154829265,
+   "first_tick": {
+    "3": 90
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 24,
+   "part": "clause first",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 249,
+   "seed": 20284146,
+   "success": true,
+   "ticks": 167,
+   "calls": 42,
+   "gripper_switches": 9,
+   "eef_displacement": 0.2915657100121155,
+   "eef_path": 1.3100960283103726,
+   "first_tick": {
+    "3": 167
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 25,
+   "episode": 250,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.20802503304619707,
+   "eef_path": 1.9849180533788524,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 26,
+   "episode": 251,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2873736130536702,
+   "eef_path": 0.690311018347876,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 27,
+   "episode": 252,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.24372999560696704,
+   "eef_path": 1.9428354000148202,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 28,
+   "episode": 253,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2923852784065051,
+   "eef_path": 2.158174335445975,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 29,
+   "episode": 254,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.2390737239464739,
+   "eef_path": 2.289436565729737,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 30,
+   "episode": 255,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 81,
+   "calls": 21,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3181749085238526,
+   "eef_path": 0.7159704084972607,
+   "first_tick": {
+    "3": 81
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 46
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 31,
+   "episode": 256,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.23085468238312148,
+   "eef_path": 2.3624161450893393,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 32,
+   "episode": 257,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.2749220772187711,
+   "eef_path": 2.0613163187494283,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43,
+    "plate_1": 91
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 33,
+   "episode": 258,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.30645837500139983,
+   "eef_path": 1.9107657896947887,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 25,
+   "part": "clause first",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase on top of the piano, the robot should put the bowl onto the plate",
+   "init_state": 34,
+   "episode": 259,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 1,
+   "eef_displacement": 0.15874175493433632,
+   "eef_path": 2.241484317695324,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 25,
+   "episode": 260,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.319394500036319,
+   "eef_path": 1.9723745337338103,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "wine_bottle_1": 224
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 26,
+   "episode": 261,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.20611333552085245,
+   "eef_path": 1.8266611621010171,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 27,
+   "episode": 262,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.2455506140042798,
+   "eef_path": 1.850289155324941,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 28,
+   "episode": 263,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.3521879802360958,
+   "eef_path": 1.794838889605813,
+   "first_tick": {
+    "5": 97
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 29,
+   "episode": 264,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.33219176018436003,
+   "eef_path": 1.5514760242371466,
+   "first_tick": {
+    "5": 93
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 30,
+   "episode": 265,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.27274470812648416,
+   "eef_path": 1.480728610220007,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 31,
+   "episode": 266,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 17,
+   "eef_displacement": 0.2699867101882547,
+   "eef_path": 1.644507016685876,
+   "first_tick": {
+    "5": 75
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 32,
+   "episode": 267,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.23293418961839243,
+   "eef_path": 1.512491007377284,
+   "first_tick": {
+    "5": 100
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 33,
+   "episode": 268,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 18,
+   "eef_displacement": 0.4180200773156292,
+   "eef_path": 1.8452624447245662,
+   "first_tick": {
+    "5": 92
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 26,
+   "part": "clause first",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "While I put the vase onto the piano, the robot should put the bowl on top of the plate",
+   "init_state": 34,
+   "episode": 269,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 4,
+   "eef_displacement": 0.4328503741421585,
+   "eef_path": 1.8900183098082106,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 25,
+   "episode": 270,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 23,
+   "eef_displacement": 0.3717861089927767,
+   "eef_path": 2.020908828937575,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 46
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 26,
+   "episode": 271,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 71,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.31242371474960595,
+   "eef_path": 0.674040765207242,
+   "first_tick": {
+    "3": 71
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 27,
+   "episode": 272,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 14,
+   "eef_displacement": 0.09820884599625959,
+   "eef_path": 2.041752583164948,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 28,
+   "episode": 273,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.20110644506947273,
+   "eef_path": 1.8881768478714103,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 29,
+   "episode": 274,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.24698831410329045,
+   "eef_path": 2.011773176324199,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38,
+    "plate_1": 79
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 30,
+   "episode": 275,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 83,
+   "calls": 21,
+   "gripper_switches": 2,
+   "eef_displacement": 0.32178477943463585,
+   "eef_path": 0.7239308605734194,
+   "first_tick": {
+    "3": 83
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 44
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 31,
+   "episode": 276,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.08256715568026549,
+   "eef_path": 2.0548038681646994,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 47
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 32,
+   "episode": 277,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.17655557596921365,
+   "eef_path": 1.849478004119948,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42,
+    "plate_1": 94
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 33,
+   "episode": 278,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 76,
+   "calls": 19,
+   "gripper_switches": 1,
+   "eef_displacement": 0.318682744318326,
+   "eef_path": 0.7286650443598908,
+   "first_tick": {
+    "3": 76
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 46
+   }
+  },
+  {
+   "sentence": 27,
+   "part": "clause after",
+   "version": "control",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase onto the piano",
+   "init_state": 34,
+   "episode": 279,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.26747644019008165,
+   "eef_path": 2.145255298418369,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 25,
+   "episode": 280,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.22893844846318678,
+   "eef_path": 2.253867400667681,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 26,
+   "episode": 281,
+   "seed": 20284138,
+   "success": true,
+   "ticks": 72,
+   "calls": 18,
+   "gripper_switches": 2,
+   "eef_displacement": 0.29105400344649973,
+   "eef_path": 0.6835407946104937,
+   "first_tick": {
+    "3": 72
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 27,
+   "episode": 282,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.2564210558650345,
+   "eef_path": 2.44601980533826,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 28,
+   "episode": 283,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.3389042202325514,
+   "eef_path": 2.1231978430384797,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 29,
+   "episode": 284,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.29271657880399793,
+   "eef_path": 2.099268533847642,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 36
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 30,
+   "episode": 285,
+   "seed": 20284142,
+   "success": true,
+   "ticks": 85,
+   "calls": 22,
+   "gripper_switches": 5,
+   "eef_displacement": 0.30712824013146744,
+   "eef_path": 0.7361778252584958,
+   "first_tick": {
+    "3": 85
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 31,
+   "episode": 286,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 15,
+   "eef_displacement": 0.1897533426277738,
+   "eef_path": 2.1155946299188058,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 32,
+   "episode": 287,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 13,
+   "eef_displacement": 0.4035683262508519,
+   "eef_path": 2.0231219572421213,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 43
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 33,
+   "episode": 288,
+   "seed": 20284145,
+   "success": true,
+   "ticks": 87,
+   "calls": 22,
+   "gripper_switches": 1,
+   "eef_displacement": 0.3079278539994538,
+   "eef_path": 0.8373153446144113,
+   "first_tick": {
+    "3": 87
+   },
+   "true_at_end": [
+    "3"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 28,
+   "part": "clause after",
+   "version": "clause",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl onto the plate while I put the vase on top of the piano",
+   "init_state": 34,
+   "episode": 289,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 3,
+   "eef_displacement": 0.1409133318226913,
+   "eef_path": 2.262702523025323,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 42
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 25,
+   "episode": 290,
+   "seed": 20284137,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 9,
+   "eef_displacement": 0.20445085624766865,
+   "eef_path": 1.7790711624965971,
+   "first_tick": {
+    "4": 84
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 41
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 26,
+   "episode": 291,
+   "seed": 20284138,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 2,
+   "eef_displacement": 0.25115495613143574,
+   "eef_path": 1.596201794219289,
+   "first_tick": {
+    "5": 95
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 27,
+   "episode": 292,
+   "seed": 20284139,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 21,
+   "eef_displacement": 0.31261192499337004,
+   "eef_path": 1.5820060235845663,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 28,
+   "episode": 293,
+   "seed": 20284140,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 12,
+   "eef_displacement": 0.23237135041852075,
+   "eef_path": 1.7956919533221203,
+   "first_tick": {
+    "4": 75
+   },
+   "true_at_end": [
+    "4"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 29,
+   "episode": 294,
+   "seed": 20284141,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 5,
+   "eef_displacement": 0.3478754423726563,
+   "eef_path": 1.6854027566057905,
+   "first_tick": {
+    "5": 94
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 37
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 30,
+   "episode": 295,
+   "seed": 20284142,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 11,
+   "eef_displacement": 0.2748105001611472,
+   "eef_path": 2.157918872875221,
+   "first_tick": {},
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 31,
+   "episode": 296,
+   "seed": 20284143,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 20,
+   "eef_displacement": 0.3192786392922576,
+   "eef_path": 1.7947877562662717,
+   "first_tick": {
+    "5": 87
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 39
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 32,
+   "episode": 297,
+   "seed": 20284144,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 7,
+   "eef_displacement": 0.3376760929801449,
+   "eef_path": 1.5492363883607447,
+   "first_tick": {
+    "5": 99
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 35
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 33,
+   "episode": 298,
+   "seed": 20284145,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 19,
+   "eef_displacement": 0.29380931096406543,
+   "eef_path": 1.4807632233467785,
+   "first_tick": {
+    "5": 103
+   },
+   "true_at_end": [],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 38
+   }
+  },
+  {
+   "sentence": 29,
+   "part": "clause after",
+   "version": "command",
+   "phrase": "on top of",
+   "carrier": 4,
+   "predicted": [
+    5
+   ],
+   "instruction": "the robot should put the bowl on top of the plate while I put the vase onto the piano",
+   "init_state": 34,
+   "episode": 299,
+   "seed": 20284146,
+   "success": false,
+   "ticks": 300,
+   "calls": 75,
+   "gripper_switches": 6,
+   "eef_displacement": 0.26102508427100946,
+   "eef_path": 1.4118603139212655,
+   "first_tick": {
+    "5": 86
+   },
+   "true_at_end": [
+    "5"
+   ],
+   "first_moved_tick": {
+    "akita_black_bowl_1": 40
+   }
+  }
+ ],
+ "environments": 20,
+ "seconds": 3355.1557510108687,
+ "env_ticks": 74729
+}

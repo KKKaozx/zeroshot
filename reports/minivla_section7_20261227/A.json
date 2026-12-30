@@ -1,0 +1,657 @@
+{
+ "language representation": {
+  "classes": {
+   "all": {
+    "failures": 1532,
+    "counts": {
+     "nothing": 949,
+     "default task": 270,
+     "same object": 25,
+     "nearest task": 92,
+     "another task": 196
+    },
+    "share": {
+     "nothing": 0.6195,
+     "default task": 0.1762,
+     "same object": 0.0163,
+     "nearest task": 0.0601,
+     "another task": 0.1279
+    },
+    "share_of_wrong_tasks": {
+     "default task": 0.4631,
+     "same object": 0.0429,
+     "nearest task": 0.1578,
+     "another task": 0.3362
+    },
+    "without_order": {
+     "nothing": 0.6195,
+     "default task": 0.1762,
+     "same object": 0.0711,
+     "nearest task": 0.0849,
+     "another task": 0.1279
+    },
+    "interval": {
+     "nothing": [
+      0.5615,
+      0.6783
+     ],
+     "default task": [
+      0.1206,
+      0.2322
+     ],
+     "same object": [
+      0.0007,
+      0.0334
+     ],
+     "nearest task": [
+      0.0337,
+      0.0909
+     ],
+     "another task": [
+      0.0871,
+      0.1698
+     ]
+    }
+   },
+   "scenes with a default task, without its own sentences": {
+    "failures": 932,
+    "counts": {
+     "nothing": 566,
+     "default task": 270,
+     "same object": 24,
+     "nearest task": 36,
+     "another task": 36
+    },
+    "share": {
+     "nothing": 0.6073,
+     "default task": 0.2897,
+     "same object": 0.0258,
+     "nearest task": 0.0386,
+     "another task": 0.0386
+    },
+    "share_of_wrong_tasks": {
+     "default task": 0.7377,
+     "same object": 0.0656,
+     "nearest task": 0.0984,
+     "another task": 0.0984
+    },
+    "without_order": {
+     "nothing": 0.6073,
+     "default task": 0.2897,
+     "same object": 0.1159,
+     "nearest task": 0.0783,
+     "another task": 0.0386
+    }
+   },
+   "by scene": {
+    "K2": {
+     "failures": 154,
+     "counts": {
+      "nothing": 136,
+      "default task": 0,
+      "same object": 1,
+      "nearest task": 2,
+      "another task": 15
+     },
+     "share": {
+      "nothing": 0.8831,
+      "default task": 0.0,
+      "same object": 0.0065,
+      "nearest task": 0.013,
+      "another task": 0.0974
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.0,
+      "same object": 0.0556,
+      "nearest task": 0.1111,
+      "another task": 0.8333
+     },
+     "without_order": {
+      "nothing": 0.8831,
+      "default task": 0.0,
+      "same object": 0.0065,
+      "nearest task": 0.0195,
+      "another task": 0.0974
+     }
+    },
+    "K4": {
+     "failures": 332,
+     "counts": {
+      "nothing": 256,
+      "default task": 51,
+      "same object": 9,
+      "nearest task": 0,
+      "another task": 16
+     },
+     "share": {
+      "nothing": 0.7711,
+      "default task": 0.1536,
+      "same object": 0.0271,
+      "nearest task": 0.0,
+      "another task": 0.0482
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.6711,
+      "same object": 0.1184,
+      "nearest task": 0.0,
+      "another task": 0.2105
+     },
+     "without_order": {
+      "nothing": 0.7711,
+      "default task": 0.1536,
+      "same object": 0.1084,
+      "nearest task": 0.0693,
+      "another task": 0.0482
+     }
+    },
+    "K5": {
+     "failures": 73,
+     "counts": {
+      "nothing": 11,
+      "default task": 57,
+      "same object": 1,
+      "nearest task": 0,
+      "another task": 4
+     },
+     "share": {
+      "nothing": 0.1507,
+      "default task": 0.7808,
+      "same object": 0.0137,
+      "nearest task": 0.0,
+      "another task": 0.0548
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.9194,
+      "same object": 0.0161,
+      "nearest task": 0.0,
+      "another task": 0.0645
+     },
+     "without_order": {
+      "nothing": 0.1507,
+      "default task": 0.7808,
+      "same object": 0.7945,
+      "nearest task": 0.0137,
+      "another task": 0.0548
+     }
+    },
+    "K9": {
+     "failures": 242,
+     "counts": {
+      "nothing": 150,
+      "default task": 54,
+      "same object": 14,
+      "nearest task": 22,
+      "another task": 2
+     },
+     "share": {
+      "nothing": 0.6198,
+      "default task": 0.2231,
+      "same object": 0.0579,
+      "nearest task": 0.0909,
+      "another task": 0.0083
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.587,
+      "same object": 0.1522,
+      "nearest task": 0.2391,
+      "another task": 0.0217
+     },
+     "without_order": {
+      "nothing": 0.6198,
+      "default task": 0.2231,
+      "same object": 0.0579,
+      "nearest task": 0.1446,
+      "another task": 0.0083
+     }
+    },
+    "L2": {
+     "failures": 390,
+     "counts": {
+      "nothing": 236,
+      "default task": 108,
+      "same object": 0,
+      "nearest task": 22,
+      "another task": 24
+     },
+     "share": {
+      "nothing": 0.6051,
+      "default task": 0.2769,
+      "same object": 0.0,
+      "nearest task": 0.0564,
+      "another task": 0.0615
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.7013,
+      "same object": 0.0,
+      "nearest task": 0.1429,
+      "another task": 0.1558
+     },
+     "without_order": {
+      "nothing": 0.6051,
+      "default task": 0.2769,
+      "same object": 0.0,
+      "nearest task": 0.0564,
+      "another task": 0.0615
+     }
+    },
+    "L3": {
+     "failures": 341,
+     "counts": {
+      "nothing": 160,
+      "default task": 0,
+      "same object": 0,
+      "nearest task": 46,
+      "another task": 135
+     },
+     "share": {
+      "nothing": 0.4692,
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.1349,
+      "another task": 0.3959
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.2541,
+      "another task": 0.7459
+     },
+     "without_order": {
+      "nothing": 0.4692,
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.1349,
+      "another task": 0.3959
+     }
+    }
+   }
+  },
+  "going": {
+   "nearest is not the default": {
+    "episodes": 1440,
+    "tasks": 13,
+    "failures": 818,
+    "success": 0.4319,
+    "default, of the failures": 0.3032,
+    "nearest, of the failures": 0.0623,
+    "nothing, of the failures": 0.5856,
+    "default minus nearest, all episodes": {
+     "diff": 0.1468,
+     "interval": [
+      0.0905,
+      0.1907
+     ],
+     "p": 0.001953125,
+     "tasks": 13
+    }
+   },
+   "nearest is the default": {
+    "episodes": 185,
+    "tasks": 3,
+    "failures": 114,
+    "success": 0.3838,
+    "default, of the failures": 0.193,
+    "nearest, of the failures": 0.193,
+    "nothing, of the failures": 0.7632
+   }
+  }
+ },
+ "TF-IDF": {
+  "classes": {
+   "all": {
+    "failures": 1532,
+    "counts": {
+     "nothing": 949,
+     "default task": 270,
+     "same object": 25,
+     "nearest task": 40,
+     "another task": 248
+    },
+    "share": {
+     "nothing": 0.6195,
+     "default task": 0.1762,
+     "same object": 0.0163,
+     "nearest task": 0.0261,
+     "another task": 0.1619
+    },
+    "share_of_wrong_tasks": {
+     "default task": 0.4631,
+     "same object": 0.0429,
+     "nearest task": 0.0686,
+     "another task": 0.4254
+    },
+    "without_order": {
+     "nothing": 0.6195,
+     "default task": 0.1762,
+     "same object": 0.0711,
+     "nearest task": 0.1227,
+     "another task": 0.1619
+    },
+    "interval": {
+     "nothing": [
+      0.5615,
+      0.6783
+     ],
+     "default task": [
+      0.1206,
+      0.2322
+     ],
+     "same object": [
+      0.0007,
+      0.0334
+     ],
+     "nearest task": [
+      0.0086,
+      0.053
+     ],
+     "another task": [
+      0.1187,
+      0.2068
+     ]
+    }
+   },
+   "scenes with a default task, without its own sentences": {
+    "failures": 932,
+    "counts": {
+     "nothing": 566,
+     "default task": 270,
+     "same object": 24,
+     "nearest task": 22,
+     "another task": 50
+    },
+    "share": {
+     "nothing": 0.6073,
+     "default task": 0.2897,
+     "same object": 0.0258,
+     "nearest task": 0.0236,
+     "another task": 0.0536
+    },
+    "share_of_wrong_tasks": {
+     "default task": 0.7377,
+     "same object": 0.0656,
+     "nearest task": 0.0601,
+     "another task": 0.1366
+    },
+    "without_order": {
+     "nothing": 0.6073,
+     "default task": 0.2897,
+     "same object": 0.1159,
+     "nearest task": 0.1813,
+     "another task": 0.0536
+    }
+   },
+   "by scene": {
+    "K2": {
+     "failures": 154,
+     "counts": {
+      "nothing": 136,
+      "default task": 0,
+      "same object": 1,
+      "nearest task": 0,
+      "another task": 17
+     },
+     "share": {
+      "nothing": 0.8831,
+      "default task": 0.0,
+      "same object": 0.0065,
+      "nearest task": 0.0,
+      "another task": 0.1104
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.0,
+      "same object": 0.0556,
+      "nearest task": 0.0,
+      "another task": 0.9444
+     },
+     "without_order": {
+      "nothing": 0.8831,
+      "default task": 0.0,
+      "same object": 0.0065,
+      "nearest task": 0.0065,
+      "another task": 0.1104
+     }
+    },
+    "K4": {
+     "failures": 332,
+     "counts": {
+      "nothing": 256,
+      "default task": 51,
+      "same object": 9,
+      "nearest task": 2,
+      "another task": 14
+     },
+     "share": {
+      "nothing": 0.7711,
+      "default task": 0.1536,
+      "same object": 0.0271,
+      "nearest task": 0.006,
+      "another task": 0.0422
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.6711,
+      "same object": 0.1184,
+      "nearest task": 0.0263,
+      "another task": 0.1842
+     },
+     "without_order": {
+      "nothing": 0.7711,
+      "default task": 0.1536,
+      "same object": 0.1084,
+      "nearest task": 0.0934,
+      "another task": 0.0422
+     }
+    },
+    "K5": {
+     "failures": 73,
+     "counts": {
+      "nothing": 11,
+      "default task": 57,
+      "same object": 1,
+      "nearest task": 0,
+      "another task": 4
+     },
+     "share": {
+      "nothing": 0.1507,
+      "default task": 0.7808,
+      "same object": 0.0137,
+      "nearest task": 0.0,
+      "another task": 0.0548
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.9194,
+      "same object": 0.0161,
+      "nearest task": 0.0,
+      "another task": 0.0645
+     },
+     "without_order": {
+      "nothing": 0.1507,
+      "default task": 0.7808,
+      "same object": 0.7945,
+      "nearest task": 0.3836,
+      "another task": 0.0548
+     }
+    },
+    "K9": {
+     "failures": 242,
+     "counts": {
+      "nothing": 150,
+      "default task": 54,
+      "same object": 14,
+      "nearest task": 20,
+      "another task": 4
+     },
+     "share": {
+      "nothing": 0.6198,
+      "default task": 0.2231,
+      "same object": 0.0579,
+      "nearest task": 0.0826,
+      "another task": 0.0165
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.587,
+      "same object": 0.1522,
+      "nearest task": 0.2174,
+      "another task": 0.0435
+     },
+     "without_order": {
+      "nothing": 0.6198,
+      "default task": 0.2231,
+      "same object": 0.0579,
+      "nearest task": 0.1405,
+      "another task": 0.0165
+     }
+    },
+    "L2": {
+     "failures": 390,
+     "counts": {
+      "nothing": 236,
+      "default task": 108,
+      "same object": 0,
+      "nearest task": 2,
+      "another task": 44
+     },
+     "share": {
+      "nothing": 0.6051,
+      "default task": 0.2769,
+      "same object": 0.0,
+      "nearest task": 0.0051,
+      "another task": 0.1128
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.7013,
+      "same object": 0.0,
+      "nearest task": 0.013,
+      "another task": 0.2857
+     },
+     "without_order": {
+      "nothing": 0.6051,
+      "default task": 0.2769,
+      "same object": 0.0,
+      "nearest task": 0.2,
+      "another task": 0.1128
+     }
+    },
+    "L3": {
+     "failures": 341,
+     "counts": {
+      "nothing": 160,
+      "default task": 0,
+      "same object": 0,
+      "nearest task": 16,
+      "another task": 165
+     },
+     "share": {
+      "nothing": 0.4692,
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.0469,
+      "another task": 0.4839
+     },
+     "share_of_wrong_tasks": {
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.0884,
+      "another task": 0.9116
+     },
+     "without_order": {
+      "nothing": 0.4692,
+      "default task": 0.0,
+      "same object": 0.0,
+      "nearest task": 0.0469,
+      "another task": 0.4839
+     }
+    }
+   }
+  },
+  "going": {
+   "nearest is not the default": {
+    "episodes": 1025,
+    "tasks": 11,
+    "failures": 538,
+    "success": 0.4751,
+    "default, of the failures": 0.2732,
+    "nearest, of the failures": 0.0855,
+    "nothing, of the failures": 0.6022,
+    "default minus nearest, all episodes": {
+     "diff": 0.1269,
+     "interval": [
+      0.0437,
+      0.1518
+     ],
+     "p": 0.005859375,
+     "tasks": 11
+    }
+   },
+   "nearest is the default": {
+    "episodes": 600,
+    "tasks": 7,
+    "failures": 394,
+    "success": 0.3433,
+    "default, of the failures": 0.3122,
+    "nearest, of the failures": 0.3122,
+    "nothing, of the failures": 0.6142
+   }
+  }
+ },
+ "both nouns replaced": {
+  "tasks": 13,
+  "both": 0.3661538461538462,
+  "one": 0.11615384615384615,
+  "diff": 0.24999999999999997,
+  "p": 0.00048828125,
+  "by_task": {
+   "8": [
+    0.52,
+    0.14
+   ],
+   "9": [
+    0.08,
+    0.08
+   ],
+   "10": [
+    0.56,
+    0.0
+   ],
+   "13": [
+    0.56,
+    0.16
+   ],
+   "14": [
+    0.44,
+    0.16
+   ],
+   "16": [
+    0.36,
+    0.03
+   ],
+   "17": [
+    0.4,
+    0.13
+   ],
+   "18": [
+    0.04,
+    0.0
+   ],
+   "19": [
+    0.24,
+    0.12
+   ],
+   "21": [
+    0.52,
+    0.23
+   ],
+   "22": [
+    0.56,
+    0.26
+   ],
+   "24": [
+    0.24,
+    0.15
+   ],
+   "25": [
+    0.24,
+    0.05
+   ]
+  }
+ }
+}

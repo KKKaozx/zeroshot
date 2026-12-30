@@ -1,0 +1,29 @@
+sentences with fewer than five rewrites 0 | kernel variance: demonstrations 500, dimensions 499, shrinkage 0.060
+no information: 0.188
+  S2+S3+S4     mean area 0.072  [0.   0.06 0.13 0.09 0.07 0.   0.11 0.04 0.17 0.04]
+  S2+S3        mean area 0.073  [0.   0.06 0.14 0.1  0.08 0.01 0.11 0.04 0.17 0.03]
+  S1+S2+S3+S4  mean area 0.074  [0.   0.06 0.14 0.09 0.08 0.01 0.11 0.04 0.18 0.03]
+  S1+S2+S3     mean area 0.077  [0.   0.06 0.15 0.11 0.08 0.01 0.11 0.04 0.17 0.03]
+  S3+S4        mean area 0.078  [0.   0.06 0.14 0.1  0.09 0.   0.12 0.05 0.17 0.04]
+  S2+S4        mean area 0.079  [0.   0.08 0.13 0.09 0.07 0.   0.11 0.04 0.2  0.07]
+  S1+S2+S4     mean area 0.080  [0.   0.08 0.14 0.09 0.08 0.   0.11 0.04 0.22 0.04]
+  S1+S3+S4     mean area 0.080  [0.   0.06 0.15 0.11 0.09 0.01 0.12 0.05 0.18 0.03]
+  S2           mean area 0.080  [0.   0.09 0.14 0.09 0.07 0.01 0.12 0.04 0.21 0.05]
+  S1+S2        mean area 0.084  [0.   0.08 0.16 0.11 0.08 0.01 0.11 0.04 0.22 0.04]
+  S3           mean area 0.087  [0.   0.06 0.17 0.14 0.1  0.01 0.13 0.06 0.16 0.03]
+  S1+S3        mean area 0.090  [0.   0.06 0.18 0.15 0.11 0.01 0.12 0.05 0.17 0.03]
+  S1+S4        mean area 0.093  [0.   0.08 0.16 0.12 0.11 0.01 0.13 0.05 0.24 0.05]
+  S1           mean area 0.115  [0.   0.09 0.23 0.19 0.14 0.02 0.14 0.06 0.24 0.05]
+  S4           mean area 0.117  [0.   0.12 0.15 0.12 0.12 0.   0.22 0.08 0.26 0.09]
+  J 0.121   K 0.157
+CHOSEN S2+S3+S4 | best single S2
+leaving out one task: Counter({'S2+S3+S4': 10}) Counter({'S2': 10}) area on the left-out task: set 0.072, single 0.080
+  threshold 5% chosen  0.575: executed 61%, wrong 5.0%, asked in vain 7.9%
+  threshold 5% single  0.524: executed 52%, wrong 4.9%, asked in vain 15.0%
+  threshold 5% S1      0.450: executed 45%, wrong 5.0%, asked in vain 19.6%
+  threshold 5% S2      0.524: executed 52%, wrong 4.9%, asked in vain 15.0%
+  threshold 5% S3      0.562: executed 56%, wrong 5.0%, asked in vain 9.8%
+  threshold 5% S4      0.551: executed 55%, wrong 5.0%, asked in vain 11.6%
+  threshold 5% J       0.485: executed 48%, wrong 5.0%, asked in vain 17.3%
+  threshold 5% K       0.294: executed 29%, wrong 5.0%, asked in vain 32.1%
+all rewrites point to the same task: 34% of the episodes; of the episodes with another task: 17%
